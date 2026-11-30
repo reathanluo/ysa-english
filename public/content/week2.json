@@ -1,0 +1,1792 @@
+{
+ "week": 2,
+ "title": "Back in Shanghai",
+ "days": [
+  {
+   "id": 1,
+   "title": "Monday Again",
+   "emoji": "😩",
+   "place": "Mia's apartment, Shanghai",
+   "teaser": "Mia is back in Shanghai, with jet lag and a suitcase she still hasn't unpacked. Time for a fresh start?",
+   "next": "Next: Apartment Hunting — Mia's landlord has bad news, and she has to find a new home.",
+   "words": [
+    {
+     "w": "jet lag",
+     "ipa": "/ˈdʒet læɡ/",
+     "pos": "n.",
+     "zh": "时差反应",
+     "ex": "I still have terrible jet lag.",
+     "exzh": "我还在倒时差，很难受。"
+    },
+    {
+     "w": "exhausted",
+     "ipa": "/ɪɡˈzɔːstɪd/",
+     "pos": "adj.",
+     "zh": "精疲力竭的",
+     "ex": "She felt exhausted after the long flight.",
+     "exzh": "长途飞行后她累坏了。"
+    },
+    {
+     "w": "unpack",
+     "ipa": "/ʌnˈpæk/",
+     "pos": "v.",
+     "zh": "（从行李中）取出东西",
+     "ex": "I'm going to unpack my suitcase tonight.",
+     "exzh": "我今晚要把行李箱收拾出来。"
+    },
+    {
+     "w": "routine",
+     "ipa": "/ruːˈtiːn/",
+     "pos": "n.",
+     "zh": "日常作息；惯例",
+     "ex": "She wants a healthier morning routine.",
+     "exzh": "她想要一个更健康的早晨作息。"
+    },
+    {
+     "w": "goal",
+     "ipa": "/ɡoʊl/",
+     "pos": "n.",
+     "zh": "目标",
+     "ex": "My goal is to speak English every day.",
+     "exzh": "我的目标是每天说英语。"
+    },
+    {
+     "w": "habit",
+     "ipa": "/ˈhæbɪt/",
+     "pos": "n.",
+     "zh": "习惯",
+     "ex": "Checking my phone in bed is a bad habit.",
+     "exzh": "在床上看手机是个坏习惯。"
+    },
+    {
+     "w": "realistic",
+     "ipa": "/ˌriːəˈlɪstɪk/",
+     "pos": "adj.",
+     "zh": "现实的；切实可行的",
+     "ex": "Let's make a realistic plan.",
+     "exzh": "我们来定一个切实可行的计划吧。"
+    },
+    {
+     "w": "motivated",
+     "ipa": "/ˈmoʊtɪveɪtɪd/",
+     "pos": "adj.",
+     "zh": "有动力的；有干劲的",
+     "ex": "I feel really motivated today!",
+     "exzh": "我今天特别有干劲！"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Mia woke up at 4 a.m. on Monday. Her body still thought she was in Bangkok.",
+       "米娅周一凌晨四点就醒了。她的身体还以为自己在曼谷。"
+      ],
+      [
+       "\"Jet lag,\" she thought. \"Great.\"",
+       "\"时差，\"她心想，\"真棒。\""
+      ],
+      [
+       "Her suitcase was still in the middle of the room. She hadn't even started to unpack.",
+       "她的行李箱还在房间正中间，她连收拾都还没开始。"
+      ]
+     ],
+     "q": {
+      "q": "Why did Mia wake up so early?",
+      "o": [
+       "She still had jet lag",
+       "She had an early meeting",
+       "Her alarm was wrong",
+       "Her neighbour was noisy"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "At breakfast, she thought about her old routine: coffee, phone, work, phone, sleep.",
+       "吃早饭时，她想起自己以前的作息：咖啡、手机、工作、手机、睡觉。"
+      ],
+      [
+       "\"This week is going to be different,\" she decided.",
+       "\"这周会不一样，\"她下定决心。"
+      ],
+      [
+       "She wrote three goals on a sticky note and put it on the fridge.",
+       "她在便利贴上写了三个目标，贴在冰箱上。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia do at breakfast?",
+      "o": [
+       "She wrote three goals on a note",
+       "She went back to sleep",
+       "She called Leo",
+       "She unpacked everything"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Goal one: sleep before midnight. Goal two: walk 6,000 steps a day. Goal three: learn ten English words a day.",
+       "目标一：午夜前睡觉。目标二：每天走六千步。目标三：每天学十个英语单词。"
+      ],
+      [
+       "Then she crossed out \"ten\" and wrote \"five\".",
+       "然后她把\"十\"划掉，写上了\"五\"。"
+      ],
+      [
+       "\"Be realistic,\" she told herself. \"A small habit is better than a big plan.\"",
+       "\"现实一点，\"她对自己说，\"小习惯比大计划强。\""
+      ]
+     ],
+     "q": {
+      "q": "Why did Mia change \"ten\" to \"five\"?",
+      "o": [
+       "She wanted a goal she could really keep",
+       "She made a spelling mistake",
+       "Ten words was too easy",
+       "Leo told her to"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Her phone buzzed. It was a message from Leo.",
+       "她的手机震了一下，是Leo发来的消息。"
+      ],
+      [
+       "\"Back home safely? I'll call you this weekend!\"",
+       "\"安全到家了吗？我这周末给你打电话！\""
+      ],
+      [
+       "Mia smiled. Suddenly she didn't feel so exhausted. She felt motivated.",
+       "米娅笑了。突然间她不觉得那么累了，反而充满了干劲。"
+      ]
+     ],
+     "q": {
+      "q": "How did Leo's message make Mia feel?",
+      "o": [
+       "More motivated",
+       "More tired",
+       "Worried",
+       "Angry"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Future: will vs be going to",
+    "en": "Use <b>be going to</b> for plans you have already decided. Use <b>will</b> for decisions you make at the moment of speaking, for promises and for predictions.",
+    "zh": "be going to：已经决定好的计划。will：说话时临时做的决定、承诺、预测。",
+    "form": [
+     "<code>This week is going to be different.</code> (a decided plan)",
+     "<code>I'll call you this weekend!</code> (a promise)",
+     "<code>The phone is ringing. I'll get it.</code> (decided right now)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I've already bought the tickets. We ___ see a movie tonight.",
+      "o": [
+       "are going to",
+       "will to",
+       "going",
+       "are go"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "It's cold in here. — Oh, ___ close the window.",
+      "o": [
+       "I'll",
+       "I'm going",
+       "I going to",
+       "I closed"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我这个周末要打扫房间。",
+      "ans": "I am going to clean my room this weekend"
+     },
+     {
+      "type": "build",
+      "zh": "我来帮你拿包吧。",
+      "ans": "I will help you with your bags"
+     }
+    ]
+   },
+   "shadow": [
+    "\"Jet lag,\" she thought. \"Great.\"",
+    "This week is going to be different.",
+    "Be realistic.",
+    "A small habit is better than a big plan.",
+    "Back home safely? I'll call you this weekend!"
+   ],
+   "role": {
+    "scene": "A friend calls you on Monday morning and asks about your plans.",
+    "turns": [
+     {
+      "agent": "Hey! Welcome back! How was the flight?",
+      "intent": "说飞行还行，但你还在倒时差",
+      "model": "It was fine, but I still have terrible jet lag."
+     },
+     {
+      "agent": "Oh no. What are you going to do today?",
+      "intent": "说你打算把行李收拾出来，然后早点睡",
+      "model": "I'm going to unpack and go to bed early."
+     },
+     {
+      "agent": "Good idea. Any plans for this week?",
+      "intent": "说你给自己定了几个小目标",
+      "model": "I've set myself a few small goals."
+     },
+     {
+      "agent": "Like what?",
+      "intent": "说比如每天学五个英语单词",
+      "model": "Like learning five English words a day."
+     },
+     {
+      "agent": "That sounds realistic. Good luck!",
+      "intent": "道谢，说你会尽力的",
+      "model": "Thanks! I'll do my best."
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "Apartment Hunting",
+   "emoji": "🏠",
+   "place": "Shanghai",
+   "teaser": "Mia's landlord has bad news: she has two months to find a new home.",
+   "next": "Next: A Cold That Won't Go Away — Mia gets sick, and the doctor has some advice.",
+   "words": [
+    {
+     "w": "rent",
+     "ipa": "/rent/",
+     "pos": "n./v.",
+     "zh": "房租；租",
+     "ex": "The rent here is too high.",
+     "exzh": "这里的房租太贵了。"
+    },
+    {
+     "w": "landlord",
+     "ipa": "/ˈlændlɔːrd/",
+     "pos": "n.",
+     "zh": "房东",
+     "ex": "My landlord is selling the apartment.",
+     "exzh": "我的房东要卖掉这套房子。"
+    },
+    {
+     "w": "deposit",
+     "ipa": "/dɪˈpɑːzɪt/",
+     "pos": "n.",
+     "zh": "押金",
+     "ex": "You need to pay a two-month deposit.",
+     "exzh": "你需要付两个月的押金。"
+    },
+    {
+     "w": "spacious",
+     "ipa": "/ˈspeɪʃəs/",
+     "pos": "adj.",
+     "zh": "宽敞的",
+     "ex": "The living room is bright and spacious.",
+     "exzh": "客厅又亮又宽敞。"
+    },
+    {
+     "w": "convenient",
+     "ipa": "/kənˈviːniənt/",
+     "pos": "adj.",
+     "zh": "方便的",
+     "ex": "It's convenient to live near the metro.",
+     "exzh": "住在地铁附近很方便。"
+    },
+    {
+     "w": "location",
+     "ipa": "/loʊˈkeɪʃn/",
+     "pos": "n.",
+     "zh": "位置",
+     "ex": "The location is perfect.",
+     "exzh": "位置非常好。"
+    },
+    {
+     "w": "furnished",
+     "ipa": "/ˈfɜːrnɪʃt/",
+     "pos": "adj.",
+     "zh": "带家具的",
+     "ex": "Is the apartment furnished?",
+     "exzh": "这套房子带家具吗？"
+    },
+    {
+     "w": "lease",
+     "ipa": "/liːs/",
+     "pos": "n.",
+     "zh": "租约",
+     "ex": "I signed a one-year lease.",
+     "exzh": "我签了一年的租约。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Wednesday, Mia's landlord called. \"I'm sorry, but I'm selling the apartment. You need to move out in two months.\"",
+       "周三，米娅的房东打来电话。\"抱歉，我要卖掉这套房子，你两个月内得搬走。\""
+      ],
+      [
+       "Mia sat down on her suitcase. Moving was the last thing she wanted.",
+       "米娅一屁股坐在行李箱上。搬家是她最不想做的事。"
+      ]
+     ],
+     "q": {
+      "q": "Why does Mia have to move?",
+      "o": [
+       "The landlord is selling the apartment",
+       "The rent went up",
+       "She lost her job",
+       "The building is too old"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On Saturday, she saw two apartments with an agent.",
+       "周六，她跟着中介看了两套房子。"
+      ],
+      [
+       "The first one was cheaper and more spacious, but it was far from the metro.",
+       "第一套更便宜也更宽敞，但离地铁很远。"
+      ],
+      [
+       "The second one was smaller and more expensive, but the location was much more convenient.",
+       "第二套更小也更贵，但位置方便得多。"
+      ]
+     ],
+     "q": {
+      "q": "What was good about the second apartment?",
+      "o": [
+       "Its location",
+       "Its size",
+       "Its price",
+       "Its garden"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Which is better?\" Mia asked the agent.",
+       "\"哪套更好？\"米娅问中介。"
+      ],
+      [
+       "\"That depends. Is a short trip to work more important than a big room?\"",
+       "\"那要看情况。上班路近比房间大更重要吗？\""
+      ],
+      [
+       "Mia thought about her goals. Walking 6,000 steps would be easier if she lived further from the metro. She laughed.",
+       "米娅想到了自己的目标。如果住得离地铁远一点，每天走六千步反而更容易。她笑了。"
+      ]
+     ],
+     "q": {
+      "q": "Why did Mia laugh?",
+      "o": [
+       "Living further away would help her walk more",
+       "The agent told a joke",
+       "The rent was very cheap",
+       "She saw Leo"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "In the end, she chose the first one. It was furnished, and the deposit was the lowest she had seen.",
+       "最后，她选了第一套。房子带家具，押金也是她见过最低的。"
+      ],
+      [
+       "She signed a one-year lease and sent Leo a photo of the biggest window in the flat.",
+       "她签了一年的租约，给Leo发了一张房子里最大那扇窗户的照片。"
+      ],
+      [
+       "\"The best view in Shanghai?\" he replied. \"Not yet,\" she wrote. \"But it's the best I can afford.\"",
+       "\"上海最好的风景？\"他回复。\"还不算，\"她写道，\"但这是我能负担得起的最好的了。\""
+      ]
+     ],
+     "q": {
+      "q": "Which apartment did Mia choose?",
+      "o": [
+       "The cheaper, bigger one",
+       "The smaller one near the metro",
+       "Neither of them",
+       "She stayed in her old one"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Comparatives and superlatives",
+    "en": "To compare two things, use <b>-er than</b> or <b>more … than</b>. For the top of a group, use <b>the -est</b> or <b>the most …</b>. Some are irregular: good → better → the best, bad → worse → the worst.",
+    "zh": "比较级：两者比较用 -er than / more … than。最高级：三者以上用 the -est / the most …。不规则：good → better → the best；bad → worse → the worst。",
+    "form": [
+     "<code>cheaper than / more spacious than</code>",
+     "<code>the lowest / the most convenient</code>",
+     "<code>good → better → the best</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "This apartment is ___ than the one we saw yesterday.",
+      "o": [
+       "more expensive",
+       "expensiver",
+       "most expensive",
+       "the more expensive"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "It's the ___ coffee I've ever had!",
+      "o": [
+       "best",
+       "better",
+       "goodest",
+       "most good"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "这套公寓比那套更方便。",
+      "ans": "This apartment is more convenient than that one"
+     },
+     {
+      "type": "build",
+      "zh": "这是整栋楼里最大的房间。",
+      "ans": "This is the biggest room in the building"
+     }
+    ]
+   },
+   "shadow": [
+    "Moving was the last thing she wanted.",
+    "Is a short trip to work more important than a big room?",
+    "Which is better?",
+    "The deposit was the lowest she had seen.",
+    "It's the best I can afford."
+   ],
+   "role": {
+    "scene": "You are calling an agent about an apartment you saw online.",
+    "turns": [
+     {
+      "agent": "Hello, Sunny Homes. How can I help?",
+      "intent": "说你在网上看到他们的一套公寓，有几个问题",
+      "model": "Hi, I saw one of your apartments online and I have a few questions."
+     },
+     {
+      "agent": "Sure. Which one is it?",
+      "intent": "说是地铁站附近那套两居室",
+      "model": "The two-bedroom one near the metro station."
+     },
+     {
+      "agent": "Ah yes. The rent is 6,500 yuan a month.",
+      "intent": "问房租包不包括水电费",
+      "model": "Does the rent include water and electricity?"
+     },
+     {
+      "agent": "No, it doesn't. But it's fully furnished.",
+      "intent": "问押金要付多少",
+      "model": "OK. How much is the deposit?"
+     },
+     {
+      "agent": "Two months' rent. Would you like to see it?",
+      "intent": "说想这周六去看房",
+      "model": "Yes, could I see it this Saturday?"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "A Cold That Won't Go Away",
+   "emoji": "🤧",
+   "place": "A clinic in Shanghai",
+   "teaser": "Too many boxes, too many late nights. Mia's \"just a cold\" turns into something worse.",
+   "next": "Next: Trying Something New — Mia signs up for a sport she has never played.",
+   "words": [
+    {
+     "w": "symptom",
+     "ipa": "/ˈsɪmptəm/",
+     "pos": "n.",
+     "zh": "症状",
+     "ex": "What are your symptoms?",
+     "exzh": "你有什么症状？"
+    },
+    {
+     "w": "fever",
+     "ipa": "/ˈfiːvər/",
+     "pos": "n.",
+     "zh": "发烧",
+     "ex": "She has had a fever since Tuesday.",
+     "exzh": "她从周二开始发烧。"
+    },
+    {
+     "w": "cough",
+     "ipa": "/kɔːf/",
+     "pos": "n./v.",
+     "zh": "咳嗽",
+     "ex": "My cough gets worse at night.",
+     "exzh": "我晚上咳得更厉害。"
+    },
+    {
+     "w": "prescription",
+     "ipa": "/prɪˈskrɪpʃn/",
+     "pos": "n.",
+     "zh": "处方",
+     "ex": "You need a prescription for this medicine.",
+     "exzh": "这种药需要处方。"
+    },
+    {
+     "w": "pharmacy",
+     "ipa": "/ˈfɑːrməsi/",
+     "pos": "n.",
+     "zh": "药店",
+     "ex": "Is there a pharmacy near here?",
+     "exzh": "这附近有药店吗？"
+    },
+    {
+     "w": "recover",
+     "ipa": "/rɪˈkʌvər/",
+     "pos": "v.",
+     "zh": "康复；恢复",
+     "ex": "It took her a week to recover.",
+     "exzh": "她花了一周才康复。"
+    },
+    {
+     "w": "dizzy",
+     "ipa": "/ˈdɪzi/",
+     "pos": "adj.",
+     "zh": "头晕的",
+     "ex": "I feel dizzy when I stand up.",
+     "exzh": "我一站起来就头晕。"
+    },
+    {
+     "w": "side effect",
+     "ipa": "/ˈsaɪd ɪfekt/",
+     "pos": "n.",
+     "zh": "副作用",
+     "ex": "Feeling sleepy is a common side effect.",
+     "exzh": "犯困是常见的副作用。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Moving boxes, late nights, cold rain… by Thursday, Mia had a sore throat and a terrible cough.",
+       "搬家的箱子、熬夜、冰冷的雨……到了周四，米娅嗓子疼，还咳得很厉害。"
+      ],
+      [
+       "\"It's just a cold,\" she said, and went to work anyway.",
+       "\"就是个感冒，\"她说完，还是去上班了。"
+      ],
+      [
+       "On Friday, she felt dizzy on the metro and had to sit on the floor.",
+       "周五在地铁上她觉得头晕，不得不坐在地上。"
+      ]
+     ],
+     "q": {
+      "q": "What happened on Friday?",
+      "o": [
+       "She felt dizzy on the metro",
+       "She lost her voice",
+       "She missed the metro",
+       "She fell asleep at work"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Her mum called. \"You should see a doctor. Today!\"",
+       "她妈妈打来电话。\"你应该去看医生，今天就去！\""
+      ],
+      [
+       "At the clinic, the doctor asked about her symptoms.",
+       "在诊所，医生问了她的症状。"
+      ],
+      [
+       "\"A cough, a sore throat, and a fever last night,\" Mia said.",
+       "\"咳嗽、嗓子疼，昨晚还发烧了，\"米娅说。"
+      ]
+     ],
+     "q": {
+      "q": "Who told Mia to see a doctor?",
+      "o": [
+       "Her mum",
+       "Leo",
+       "Her boss",
+       "The agent"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"It's a chest infection,\" the doctor said. \"You'd better take a few days off.\"",
+       "\"是胸部感染，\"医生说，\"你最好请几天假。\""
+      ],
+      [
+       "He wrote a prescription. \"Take these twice a day. They might make you sleepy. That's a common side effect.\"",
+       "他开了处方。\"每天吃两次。可能会犯困，这是常见的副作用。\""
+      ],
+      [
+       "\"And you ought to drink lots of water and stop working so late.\"",
+       "\"还有，你应该多喝水，别再加班到那么晚了。\""
+      ]
+     ],
+     "q": {
+      "q": "What side effect might the medicine have?",
+      "o": [
+       "It might make her sleepy",
+       "It might make her hungry",
+       "It might give her a headache",
+       "It might make her cough more"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "She picked up the medicine at the pharmacy and went straight to bed.",
+       "她在药店拿了药，直接回家睡觉了。"
+      ],
+      [
+       "It took her five days to recover. She used the time to read and watch English cartoons.",
+       "她花了五天才康复。她用这段时间看书，看英文动画片。"
+      ],
+      [
+       "\"Maybe being sick isn't so bad,\" she told Leo. \"I learned forty new words!\"",
+       "\"也许生病也没那么糟，\"她跟Leo说，\"我学了四十个新单词！\""
+      ]
+     ],
+     "q": {
+      "q": "How did Mia use her sick days?",
+      "o": [
+       "Reading and watching English cartoons",
+       "Working from home",
+       "Moving house",
+       "Visiting friends"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Giving advice: should, ought to, had better",
+    "en": "Use <b>should</b> or <b>ought to</b> + verb to give advice. <b>Had better</b> ('d better) is stronger: it means something bad might happen if you don't.",
+    "zh": "给建议：should / ought to + 动词原形（应该）。had better（'d better）语气更强，意思是\"最好……，不然会有麻烦\"。否定：shouldn't / had better not。",
+    "form": [
+     "<code>You should see a doctor.</code>",
+     "<code>You ought to drink more water.</code>",
+     "<code>You'd better take a few days off.</code> (or things will get worse)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "You look tired. You ___ go to bed early tonight.",
+      "o": [
+       "should",
+       "should to",
+       "ought",
+       "better to"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "We'd better ___, or we'll miss the train.",
+      "o": [
+       "hurry",
+       "to hurry",
+       "hurrying",
+       "hurried"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "你不应该空腹吃这个药。",
+      "ans": "You shouldn't take this medicine on an empty stomach"
+     },
+     {
+      "type": "build",
+      "zh": "你最好去看医生。",
+      "ans": "You had better see a doctor"
+     }
+    ]
+   },
+   "shadow": [
+    "It's just a cold.",
+    "You should see a doctor. Today!",
+    "You'd better take a few days off.",
+    "They might make you sleepy.",
+    "Maybe being sick isn't so bad."
+   ],
+   "role": {
+    "scene": "You are at the pharmacy with your prescription.",
+    "turns": [
+     {
+      "agent": "Hi there. What can I do for you?",
+      "intent": "说你来拿处方上的药",
+      "model": "Hi, I'd like to pick up this prescription, please."
+     },
+     {
+      "agent": "Sure. Are you taking any other medicine?",
+      "intent": "说没有，只吃这个",
+      "model": "No, just this one."
+     },
+     {
+      "agent": "OK. Take two tablets twice a day, after meals.",
+      "intent": "确认一下：一天两次，饭后吃？",
+      "model": "So, twice a day after meals, right?"
+     },
+     {
+      "agent": "That's right. You might feel a bit sleepy.",
+      "intent": "问吃这个药能不能喝咖啡",
+      "model": "Is it OK to drink coffee with this medicine?"
+     },
+     {
+      "agent": "Better not. Drink water or tea instead. Get well soon!",
+      "intent": "道谢",
+      "model": "Thank you so much!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "Trying Something New",
+   "emoji": "🏸",
+   "place": "A sports centre near Mia's home",
+   "teaser": "Mia has always wanted to try badminton, but she's scared of looking silly.",
+   "next": "Next: Grandma's Recipe — Mia visits her grandma and learns a dish with a story.",
+   "words": [
+    {
+     "w": "sign up",
+     "ipa": "/saɪn ʌp/",
+     "pos": "phr.",
+     "zh": "报名",
+     "ex": "I signed up for a badminton class.",
+     "exzh": "我报名了羽毛球课。"
+    },
+    {
+     "w": "membership",
+     "ipa": "/ˈmembərʃɪp/",
+     "pos": "n.",
+     "zh": "会员资格；会员卡",
+     "ex": "A monthly membership costs 300 yuan.",
+     "exzh": "月卡要三百块。"
+    },
+    {
+     "w": "beginner",
+     "ipa": "/bɪˈɡɪnər/",
+     "pos": "n.",
+     "zh": "初学者",
+     "ex": "This class is for beginners.",
+     "exzh": "这节课是给初学者上的。"
+    },
+    {
+     "w": "nervous",
+     "ipa": "/ˈnɜːrvəs/",
+     "pos": "adj.",
+     "zh": "紧张的",
+     "ex": "I always get nervous before a game.",
+     "exzh": "比赛前我总是很紧张。"
+    },
+    {
+     "w": "improve",
+     "ipa": "/ɪmˈpruːv/",
+     "pos": "v.",
+     "zh": "提高；改善",
+     "ex": "Your English has really improved!",
+     "exzh": "你的英语进步好大！"
+    },
+    {
+     "w": "confident",
+     "ipa": "/ˈkɑːnfɪdənt/",
+     "pos": "adj.",
+     "zh": "自信的",
+     "ex": "She looks more confident now.",
+     "exzh": "她现在看起来更自信了。"
+    },
+    {
+     "w": "avoid",
+     "ipa": "/əˈvɔɪd/",
+     "pos": "v.",
+     "zh": "避免；躲开",
+     "ex": "Try to avoid eating late at night.",
+     "exzh": "尽量避免深夜吃东西。"
+    },
+    {
+     "w": "coach",
+     "ipa": "/koʊtʃ/",
+     "pos": "n.",
+     "zh": "教练",
+     "ex": "The coach showed us how to hold the racket.",
+     "exzh": "教练教我们怎么握拍。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "After a week in bed, Mia wanted to move.",
+       "在床上躺了一周，米娅想动一动了。"
+      ],
+      [
+       "Her new apartment was near a sports centre, and it had badminton classes for beginners.",
+       "她的新家附近有个体育中心，那里有初学者羽毛球课。"
+      ],
+      [
+       "She had always wanted to try it, but she kept avoiding it. \"What if I'm terrible?\"",
+       "她一直都想试试，但总是躲着不去。\"万一我打得很烂怎么办？\""
+      ]
+     ],
+     "q": {
+      "q": "Why hadn't Mia tried badminton before?",
+      "o": [
+       "She was afraid she'd be terrible",
+       "It was too expensive",
+       "She had no time",
+       "She didn't like sports"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On Tuesday, she finally signed up and bought a one-month membership.",
+       "周二，她终于报了名，买了一个月的会员。"
+      ],
+      [
+       "On the first night, she was so nervous that she arrived twenty minutes early.",
+       "第一天晚上，她紧张得提前二十分钟就到了。"
+      ],
+      [
+       "The other beginners were nervous too. One man had forgotten to bring his shoes.",
+       "其他初学者也很紧张。有个男生忘了带鞋。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia buy?",
+      "o": [
+       "A one-month membership",
+       "New shoes",
+       "A racket",
+       "A one-year membership"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The coach was a tiny, cheerful woman in her sixties.",
+       "教练是一位六十多岁、个子小小、很开朗的阿姨。"
+      ],
+      [
+       "\"Stop worrying about looking silly,\" she said. \"Everyone misses at the start. Just keep moving.\"",
+       "\"别担心看起来傻，\"她说，\"一开始谁都会打空。动起来就对了。\""
+      ],
+      [
+       "Mia missed the first ten shots. Then she hit one. Then another.",
+       "米娅前十个球都没打到。然后她打中了一个，接着又一个。"
+      ]
+     ],
+     "q": {
+      "q": "What was the coach's advice?",
+      "o": [
+       "Don't worry about looking silly",
+       "Practise at home first",
+       "Buy better shoes",
+       "Watch videos before class"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "By the end of the class, her arm hurt, but she was smiling.",
+       "下课时，她的胳膊很酸，但她一直在笑。"
+      ],
+      [
+       "She sent Leo a video. \"I've decided to come every week. I want to improve fast.\"",
+       "她给Leo发了段视频。\"我决定每周都来，我想快点进步。\""
+      ],
+      [
+       "\"You look so confident!\" he wrote. \"Is this the same person who lost a cat in Bangkok?\"",
+       "\"你看起来好自信！\"他写道，\"这还是那个在曼谷把猫弄丢的人吗？\""
+      ]
+     ],
+     "q": {
+      "q": "What has Mia decided to do?",
+      "o": [
+       "Come to class every week",
+       "Stop playing",
+       "Become a coach",
+       "Buy a new racket"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Verb + -ing or verb + to",
+    "en": "Some verbs are followed by <b>-ing</b>: enjoy, avoid, keep, stop, finish, mind. Others are followed by <b>to + verb</b>: want, decide, hope, plan, forget, learn.",
+    "zh": "有些动词后面接 -ing：enjoy, avoid, keep, stop, finish, mind。有些接 to + 动词原形：want, decide, hope, plan, forget, learn。要一个个记，多读就熟了。",
+    "form": [
+     "<code>She kept avoiding it.</code> (keep / avoid + -ing)",
+     "<code>I've decided to come every week.</code> (decide + to)",
+     "<code>He forgot to bring his shoes.</code> (forget + to)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I really enjoy ___ badminton after work.",
+      "o": [
+       "playing",
+       "to play",
+       "play",
+       "played"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "She hopes ___ her English this year.",
+      "o": [
+       "to improve",
+       "improving",
+       "improve",
+       "improved"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我决定报名参加初学者课程。",
+      "ans": "I decided to sign up for a beginners' class"
+     },
+     {
+      "type": "build",
+      "zh": "教练让我们一直跑动。",
+      "ans": "The coach told us to keep moving"
+     }
+    ]
+   },
+   "shadow": [
+    "What if I'm terrible?",
+    "Stop worrying about looking silly.",
+    "Everyone misses at the start.",
+    "Just keep moving.",
+    "I've decided to come every week. I want to improve fast."
+   ],
+   "role": {
+    "scene": "You are at the sports centre front desk, signing up for a class.",
+    "turns": [
+     {
+      "agent": "Hi! Can I help you?",
+      "intent": "说你想报名羽毛球课",
+      "model": "Hi, I'd like to sign up for a badminton class."
+     },
+     {
+      "agent": "Sure. Have you played before?",
+      "intent": "说你是完全的初学者",
+      "model": "No, I'm a complete beginner."
+     },
+     {
+      "agent": "No problem. We have a beginners' class on Tuesday evenings.",
+      "intent": "问一个月会员多少钱",
+      "model": "Great. How much is a one-month membership?"
+     },
+     {
+      "agent": "It's 300 yuan, and you can borrow a racket for free.",
+      "intent": "问需不需要带什么东西",
+      "model": "Do I need to bring anything?"
+     },
+     {
+      "agent": "Just sports shoes and a water bottle. See you on Tuesday!",
+      "intent": "说好的，周二见",
+      "model": "Perfect. See you on Tuesday!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "Grandma's Recipe",
+   "emoji": "🥟",
+   "place": "Grandma's kitchen, Suzhou",
+   "teaser": "Mia visits her grandma in Suzhou and learns a family recipe, and the stories behind it.",
+   "next": "Next: The Video Call — Leo finally calls, and he has big news.",
+   "words": [
+    {
+     "w": "recipe",
+     "ipa": "/ˈresəpi/",
+     "pos": "n.",
+     "zh": "食谱；做法",
+     "ex": "This recipe is very easy.",
+     "exzh": "这个做法很简单。"
+    },
+    {
+     "w": "ingredient",
+     "ipa": "/ɪnˈɡriːdiənt/",
+     "pos": "n.",
+     "zh": "原料；食材",
+     "ex": "Fresh ingredients make a big difference.",
+     "exzh": "新鲜的食材差别很大。"
+    },
+    {
+     "w": "flour",
+     "ipa": "/ˈflaʊər/",
+     "pos": "n.",
+     "zh": "面粉",
+     "ex": "Mix the flour with warm water.",
+     "exzh": "把面粉和温水混在一起。"
+    },
+    {
+     "w": "dough",
+     "ipa": "/doʊ/",
+     "pos": "n.",
+     "zh": "面团",
+     "ex": "Roll the dough into small circles.",
+     "exzh": "把面团擀成小圆片。"
+    },
+    {
+     "w": "chop",
+     "ipa": "/tʃɑːp/",
+     "pos": "v.",
+     "zh": "切碎；剁",
+     "ex": "Chop the cabbage very finely.",
+     "exzh": "把白菜剁得很碎。"
+    },
+    {
+     "w": "tradition",
+     "ipa": "/trəˈdɪʃn/",
+     "pos": "n.",
+     "zh": "传统",
+     "ex": "Eating dumplings at New Year is a tradition.",
+     "exzh": "过年吃饺子是一个传统。"
+    },
+    {
+     "w": "memory",
+     "ipa": "/ˈmeməri/",
+     "pos": "n.",
+     "zh": "回忆；记忆",
+     "ex": "I have happy memories of that kitchen.",
+     "exzh": "我对那个厨房有很多快乐的回忆。"
+    },
+    {
+     "w": "generation",
+     "ipa": "/ˌdʒenəˈreɪʃn/",
+     "pos": "n.",
+     "zh": "一代人",
+     "ex": "The recipe has been passed down through three generations.",
+     "exzh": "这个做法传了三代人。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Sunday, Mia took the train to visit her grandma in Suzhou.",
+       "周日，米娅坐火车去苏州看外婆。"
+      ],
+      [
+       "When Mia was little, she used to spend every summer here.",
+       "米娅小时候，每个暑假都在这里度过。"
+      ],
+      [
+       "The kitchen still smelled the same: ginger, soy sauce and something sweet.",
+       "厨房里还是原来的味道：姜、酱油，还有一股甜甜的香味。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia use to do as a child?",
+      "o": [
+       "Spend every summer at her grandma's",
+       "Live in Suzhou all year",
+       "Cook every day",
+       "Take the train to school"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Today you're going to learn my dumpling recipe,\" Grandma said.",
+       "\"今天你来学我的饺子做法，\"外婆说。"
+      ],
+      [
+       "She didn't use a scale. \"A bit of flour, some water… you feel it with your hands.\"",
+       "她不用秤。\"一点面粉，一些水……用手去感觉。\""
+      ],
+      [
+       "Mia's dough was too wet. Then too dry. Grandma laughed. \"My mother used to laugh at me too.\"",
+       "米娅的面团太湿了，然后又太干了。外婆笑了。\"我妈妈以前也这么笑我。\""
+      ]
+     ],
+     "q": {
+      "q": "How does Grandma measure the ingredients?",
+      "o": [
+       "By feel, without a scale",
+       "With a kitchen scale",
+       "With a recipe book",
+       "With a phone app"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "While they chopped the cabbage and pork, Grandma told stories.",
+       "她们一边剁白菜和猪肉，外婆一边讲故事。"
+      ],
+      [
+       "\"In my day, we only had meat at New Year. Dumplings were a big tradition. The whole family made them together.\"",
+       "\"我们那时候，只有过年才吃得上肉。包饺子是个大传统，全家人一起包。\""
+      ],
+      [
+       "\"I'm used to buying frozen ones,\" Mia said quietly. Grandma pretended to be shocked.",
+       "\"我习惯买速冻的，\"米娅小声说。外婆假装很震惊。"
+      ]
+     ],
+     "q": {
+      "q": "When did Grandma's family eat meat?",
+      "o": [
+       "Only at New Year",
+       "Every Sunday",
+       "Every day",
+       "Never"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The first batch looked strange, but tasted wonderful.",
+       "第一批饺子样子很奇怪，但味道好极了。"
+      ],
+      [
+       "Mia wrote down the recipe in her notebook, in Chinese and in English.",
+       "米娅把做法记在本子上，中文英文都写了。"
+      ],
+      [
+       "\"Now it will go to the next generation,\" Grandma said. Mia felt a warm memory being made right there.",
+       "\"现在它要传给下一代了，\"外婆说。米娅觉得，一段温暖的回忆就在此刻诞生了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia do with the recipe?",
+      "o": [
+       "She wrote it down in Chinese and English",
+       "She posted it online",
+       "She forgot it",
+       "She sold it to a restaurant"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "used to vs be used to",
+    "en": "<b>used to + verb</b>: something that was true in the past but isn't now. <b>be used to + -ing / noun</b>: something that feels normal to you.",
+    "zh": "used to + 动词原形：过去常常（现在不了）。be used to + 动词-ing / 名词：习惯于（觉得很正常）。两者意思完全不同！",
+    "form": [
+     "<code>She used to spend every summer here.</code> (not anymore)",
+     "<code>I'm used to buying frozen ones.</code> (it's normal for me)",
+     "<code>Did you use to…?</code> (question form)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "When I was a kid, I ___ hate vegetables.",
+      "o": [
+       "used to",
+       "am used to",
+       "use to",
+       "was used to"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "After two years in Shanghai, she is used to ___ the metro.",
+      "o": [
+       "taking",
+       "take",
+       "took",
+       "takes"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我以前每个周末都去外婆家。",
+      "ans": "I used to visit my grandma every weekend"
+     },
+     {
+      "type": "build",
+      "zh": "我已经习惯早起了。",
+      "ans": "I am used to getting up early"
+     }
+    ]
+   },
+   "shadow": [
+    "When Mia was little, she used to spend every summer here.",
+    "You feel it with your hands.",
+    "My mother used to laugh at me too.",
+    "I'm used to buying frozen ones.",
+    "Now it will go to the next generation."
+   ],
+   "role": {
+    "scene": "You are cooking with your grandma and asking about her recipe.",
+    "turns": [
+     {
+      "agent": "Wash your hands first, then we can start.",
+      "intent": "说洗好了，问第一步做什么",
+      "model": "Done! What do we do first?"
+     },
+     {
+      "agent": "First, mix the flour with warm water.",
+      "intent": "问需要多少面粉",
+      "model": "How much flour do we need?"
+     },
+     {
+      "agent": "About this much. You'll learn to feel it.",
+      "intent": "说你的面团太黏了，问怎么办",
+      "model": "My dough is too sticky. What should I do?"
+     },
+     {
+      "agent": "Just add a little more flour.",
+      "intent": "问她以前是不是也跟妈妈这样做饭",
+      "model": "Did you use to cook with your mother like this?"
+     },
+     {
+      "agent": "Every New Year, for hours! Those are my favourite memories.",
+      "intent": "说你也很喜欢今天，下个月还想来",
+      "model": "I love today too. Can we do this again next month?"
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "title": "The Video Call",
+   "emoji": "📱",
+   "place": "Mia's new apartment",
+   "teaser": "Leo finally calls, but the connection is terrible, and his news is very big.",
+   "next": "Next: Getting Ready — the last episode of Week 2. Leo arrives soon, and Mia has a lot to prepare!",
+   "words": [
+    {
+     "w": "connection",
+     "ipa": "/kəˈnekʃn/",
+     "pos": "n.",
+     "zh": "连接；信号",
+     "ex": "The connection is really bad.",
+     "exzh": "信号好差。"
+    },
+    {
+     "w": "mention",
+     "ipa": "/ˈmenʃn/",
+     "pos": "v.",
+     "zh": "提到",
+     "ex": "He mentioned that he was coming to China.",
+     "exzh": "他提到他要来中国。"
+    },
+    {
+     "w": "explain",
+     "ipa": "/ɪkˈspleɪn/",
+     "pos": "v.",
+     "zh": "解释",
+     "ex": "Can you explain that again?",
+     "exzh": "你能再解释一遍吗？"
+    },
+    {
+     "w": "visa",
+     "ipa": "/ˈviːzə/",
+     "pos": "n.",
+     "zh": "签证",
+     "ex": "He has already got his visa.",
+     "exzh": "他已经拿到签证了。"
+    },
+    {
+     "w": "arrange",
+     "ipa": "/əˈreɪndʒ/",
+     "pos": "v.",
+     "zh": "安排",
+     "ex": "I'll arrange everything for you.",
+     "exzh": "我会给你安排好一切。"
+    },
+    {
+     "w": "accommodation",
+     "ipa": "/əˌkɑːməˈdeɪʃn/",
+     "pos": "n.",
+     "zh": "住处；住宿",
+     "ex": "Have you booked your accommodation yet?",
+     "exzh": "你订好住的地方了吗？"
+    },
+    {
+     "w": "guide",
+     "ipa": "/ɡaɪd/",
+     "pos": "n./v.",
+     "zh": "导游；带领",
+     "ex": "I'll be your guide in Shanghai.",
+     "exzh": "我在上海给你当导游。"
+    },
+    {
+     "w": "promise",
+     "ipa": "/ˈprɑːmɪs/",
+     "pos": "v./n.",
+     "zh": "承诺；答应",
+     "ex": "You promised to call me!",
+     "exzh": "你答应过给我打电话的！"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Saturday night. Mia's phone rang. It was a video call from Leo.",
+       "周六晚上，米娅的手机响了。是Leo打来的视频电话。"
+      ],
+      [
+       "The connection was terrible. His face froze with his mouth open.",
+       "信号很差。他的脸卡住了，嘴巴还张着。"
+      ],
+      [
+       "\"You look like a fish,\" she laughed. \"Can you hear me?\"",
+       "\"你看起来像条鱼，\"她笑着说，\"你能听到我吗？\""
+      ]
+     ],
+     "q": {
+      "q": "What was the problem with the call?",
+      "o": [
+       "The connection was bad",
+       "Leo was late",
+       "Mia's phone died",
+       "It was too noisy"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "When the video came back, Leo said he had some news.",
+       "等画面恢复，Leo说他有个消息要告诉她。"
+      ],
+      [
+       "\"My company is sending me to Shanghai next month. For two weeks!\"",
+       "\"我们公司下个月派我去上海，两周！\""
+      ],
+      [
+       "Mia nearly dropped the phone. \"Why didn't you mention it before?\"",
+       "米娅差点把手机掉了。\"你之前怎么不提？\""
+      ]
+     ],
+     "q": {
+      "q": "What is Leo's news?",
+      "o": [
+       "He's coming to Shanghai for two weeks",
+       "He's moving to Bangkok",
+       "He got a new job",
+       "He's going to Japan"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "He explained that his boss had only told him that morning.",
+       "他解释说，老板那天早上才告诉他。"
+      ],
+      [
+       "He said he had already applied for his visa, but he hadn't arranged any accommodation yet.",
+       "他说他已经申请了签证，但还没安排住的地方。"
+      ],
+      [
+       "\"Don't worry,\" Mia said. \"I'll help you. And I'll be your guide at the weekends.\"",
+       "\"别担心，\"米娅说，\"我来帮你。周末我给你当导游。\""
+      ]
+     ],
+     "q": {
+      "q": "What hasn't Leo arranged yet?",
+      "o": [
+       "His accommodation",
+       "His visa",
+       "His flight",
+       "His work"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Promise?\" he asked.",
+       "\"说定了？\"他问。"
+      ],
+      [
+       "\"I promise. But you have to try everything, even stinky tofu.\"",
+       "\"说定了。不过你什么都得尝尝，臭豆腐也算。\""
+      ],
+      [
+       "After the call, Mia looked around her messy new apartment. She had a lot to do.",
+       "挂了电话，米娅看了看乱糟糟的新家。她有一大堆事要做。"
+      ]
+     ],
+     "q": {
+      "q": "What does Leo have to try?",
+      "o": [
+       "Everything, even stinky tofu",
+       "Only Western food",
+       "Grandma's dumplings",
+       "Badminton"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Reported speech: He said that…",
+    "en": "To report what someone said, move the verb one step back in time: <b>is → was</b>, <b>will → would</b>, <b>have done → had done</b>. Pronouns change too.",
+    "zh": "间接引语：转述别人的话时，时态通常往过去退一步：is → was，will → would，have done → had done。人称也要跟着变。",
+    "form": [
+     "Leo: <code>\"I have applied for a visa.\"</code>",
+     "→ <code>He said (that) he had applied for a visa.</code>",
+     "Mia: <code>\"I will help you.\"</code> → <code>She said she would help him.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "Leo: \"I am coming to Shanghai.\" → Leo said he ___ to Shanghai.",
+      "o": [
+       "was coming",
+       "is come",
+       "comes",
+       "has came"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Mia: \"I will be your guide.\" → Mia said she ___ his guide.",
+      "o": [
+       "would be",
+       "will been",
+       "be",
+       "was be"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "他说他已经拿到签证了。",
+      "ans": "He said that he had got his visa"
+     },
+     {
+      "type": "build",
+      "zh": "她说她会帮他找住处。",
+      "ans": "She said she would help him find accommodation"
+     }
+    ]
+   },
+   "shadow": [
+    "You look like a fish! Can you hear me?",
+    "My company is sending me to Shanghai next month.",
+    "Why didn't you mention it before?",
+    "I'll be your guide at the weekends.",
+    "You have to try everything, even stinky tofu."
+   ],
+   "role": {
+    "scene": "Leo calls you. The connection keeps cutting out.",
+    "turns": [
+     {
+      "agent": "Hi Mia! Can you… hear… me?",
+      "intent": "说信号很差，你只听到一部分",
+      "model": "Sorry, the connection is really bad. I can only hear part of it."
+     },
+     {
+      "agent": "Is it better now?",
+      "intent": "说好多了，问他刚才说什么",
+      "model": "Yes, much better. What were you saying?"
+     },
+     {
+      "agent": "I said I'm coming to Shanghai next month!",
+      "intent": "表示惊喜，问他待多久",
+      "model": "Really? That's amazing! How long are you staying?"
+     },
+     {
+      "agent": "Two weeks. But I haven't booked a hotel yet.",
+      "intent": "说你可以帮他找住的地方",
+      "model": "Don't worry, I can help you find somewhere to stay."
+     },
+     {
+      "agent": "You're the best. Thank you!",
+      "intent": "说不客气，你很期待见到他",
+      "model": "You're welcome. I can't wait to see you!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "title": "Getting Ready",
+   "emoji": "🧹",
+   "place": "Shanghai",
+   "review": true,
+   "teaser": "The last episode of Week 2. Leo is coming to Shanghai, and Mia wants everything to be perfect.",
+   "next": "Week 2 complete! Next week: Leo arrives in Shanghai. 告诉 Yuxuan 你这周的感受吧！",
+   "words": [
+    {
+     "w": "routine",
+     "ipa": "/ruːˈtiːn/",
+     "pos": "n.",
+     "zh": "日常作息；惯例",
+     "ex": "She wants a healthier morning routine.",
+     "exzh": "她想要一个更健康的早晨作息。"
+    },
+    {
+     "w": "landlord",
+     "ipa": "/ˈlændlɔːrd/",
+     "pos": "n.",
+     "zh": "房东",
+     "ex": "My landlord is selling the apartment.",
+     "exzh": "我的房东要卖掉这套房子。"
+    },
+    {
+     "w": "convenient",
+     "ipa": "/kənˈviːniənt/",
+     "pos": "adj.",
+     "zh": "方便的",
+     "ex": "It's convenient to live near the metro.",
+     "exzh": "住在地铁附近很方便。"
+    },
+    {
+     "w": "prescription",
+     "ipa": "/prɪˈskrɪpʃn/",
+     "pos": "n.",
+     "zh": "处方",
+     "ex": "You need a prescription for this medicine.",
+     "exzh": "这种药需要处方。"
+    },
+    {
+     "w": "recover",
+     "ipa": "/rɪˈkʌvər/",
+     "pos": "v.",
+     "zh": "康复；恢复",
+     "ex": "It took her a week to recover.",
+     "exzh": "她花了一周才康复。"
+    },
+    {
+     "w": "confident",
+     "ipa": "/ˈkɑːnfɪdənt/",
+     "pos": "adj.",
+     "zh": "自信的",
+     "ex": "She looks more confident now.",
+     "exzh": "她现在看起来更自信了。"
+    },
+    {
+     "w": "tradition",
+     "ipa": "/trəˈdɪʃn/",
+     "pos": "n.",
+     "zh": "传统",
+     "ex": "Eating dumplings at New Year is a tradition.",
+     "exzh": "过年吃饺子是一个传统。"
+    },
+    {
+     "w": "arrange",
+     "ipa": "/əˈreɪndʒ/",
+     "pos": "v.",
+     "zh": "安排",
+     "ex": "I'll arrange everything for you.",
+     "exzh": "我会给你安排好一切。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "The week before Leo arrived, Mia was busier than ever.",
+       "Leo来之前的那一周，米娅比以往任何时候都忙。"
+      ],
+      [
+       "She had finally unpacked every box, and her new routine was working: bed before midnight, badminton on Tuesdays.",
+       "她终于把箱子都收拾完了，新的作息也很顺利：午夜前睡觉，周二打羽毛球。"
+      ],
+      [
+       "Even her old landlord sent a message: \"You found a good place, didn't you?\"",
+       "连以前的房东都发来消息：\"你找到了个好地方，对吧？\""
+      ]
+     ],
+     "q": {
+      "q": "How is Mia's new routine going?",
+      "o": [
+       "It's working well",
+       "She has given up",
+       "She goes to bed too late",
+       "She stopped playing badminton"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On Wednesday, she made a plan for Leo's visit on a big sheet of paper.",
+       "周三，她在一张大纸上做了Leo来访的计划。"
+      ],
+      [
+       "His hotel was near her office, so meeting after work would be convenient.",
+       "他的酒店离她公司很近，下班后见面很方便。"
+      ],
+      [
+       "She arranged a weekend trip to see Grandma. \"You'll make dumplings with us, won't you?\" she wrote to him.",
+       "她安排了一个周末去看外婆。\"你会跟我们一起包饺子的，对吧？\"她给他写道。"
+      ]
+     ],
+     "q": {
+      "q": "Why is Leo's hotel convenient?",
+      "o": [
+       "It's near Mia's office",
+       "It's near the airport",
+       "It's very cheap",
+       "It's near Grandma's house"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On Thursday, Leo sent a worried message. \"I've had a cough for three days. That's bad, isn't it?\"",
+       "周四，Leo发来一条担心的消息。\"我咳嗽三天了。这不太好，对吧？\""
+      ],
+      [
+       "Mia laughed and sent him a photo of her old prescription. \"Drink lots of water and rest. You'll recover before your flight.\"",
+       "米娅笑了，给他发了张她以前的处方。\"多喝水，多休息。你上飞机前就会好的。\""
+      ],
+      [
+       "\"You sound like a doctor,\" he replied. \"I've had a lot of practice,\" she wrote.",
+       "\"你听起来像个医生，\"他回复。\"我练过很多次了，\"她写道。"
+      ]
+     ],
+     "q": {
+      "q": "What does Mia tell Leo to do?",
+      "o": [
+       "Drink lots of water and rest",
+       "See a doctor at once",
+       "Cancel his flight",
+       "Take more medicine"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On Friday night, she stood by her window and practised her English.",
+       "周五晚上，她站在窗前练英语。"
+      ],
+      [
+       "\"Welcome to Shanghai. You must be tired, aren't you?\"",
+       "\"欢迎来到上海。你一定累了吧？\""
+      ],
+      [
+       "Grandma had even started a new tradition: every Sunday she sent Mia a voice message in English. \"Good morning!\"",
+       "外婆甚至开始了一个新传统：每周日给米娅发一条英语语音：\"早上好！\""
+      ],
+      [
+       "A month ago, Mia would have been nervous. Now she felt confident.",
+       "一个月前，米娅可能会很紧张。现在她很自信。"
+      ]
+     ],
+     "q": {
+      "q": "What new tradition did Grandma start?",
+      "o": [
+       "Sending an English \"Good morning\" every Sunday",
+       "Making dumplings every day",
+       "Playing badminton",
+       "Calling Leo every week"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Question tags: …, isn't it?",
+    "en": "Add a short question at the end to check something or to invite agreement. A positive sentence takes a <b>negative tag</b>; a negative sentence takes a <b>positive tag</b>. Use the same helping verb.",
+    "zh": "反义疑问句：在句尾加一个小问句，用来确认或希望对方同意。前肯后否、前否后肯，助动词要一致。",
+    "form": [
+     "<code>That's bad, isn't it?</code>",
+     "<code>You'll make dumplings with us, won't you?</code>",
+     "<code>You found a good place, didn't you?</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "You're coming to the party, ___?",
+      "o": [
+       "aren't you",
+       "isn't it",
+       "don't you",
+       "are you"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "She didn't call you, ___?",
+      "o": [
+       "did she",
+       "didn't she",
+       "does she",
+       "was she"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "今天好冷，对吧？",
+      "ans": "It is really cold today , isn't it ?"
+     },
+     {
+      "type": "build",
+      "zh": "你会来机场接我的，对吧？",
+      "ans": "You will pick me up at the airport , won't you ?"
+     }
+    ]
+   },
+   "shadow": [
+    "You found a good place, didn't you?",
+    "You'll make dumplings with us, won't you?",
+    "That's bad, isn't it?",
+    "You'll recover before your flight.",
+    "Welcome to Shanghai. You must be tired, aren't you?"
+   ],
+   "role": {
+    "scene": "Leo calls the night before his flight. Check the plans with him.",
+    "turns": [
+     {
+      "agent": "Hi! I'm packing my suitcase right now.",
+      "intent": "问他已经拿到签证了，对吧？",
+      "model": "You've got your visa, haven't you?"
+     },
+     {
+      "agent": "Yes, it's in my passport. Don't worry.",
+      "intent": "确认他的航班明早十点到，对吧？",
+      "model": "Great. Your flight lands at ten tomorrow morning, doesn't it?"
+     },
+     {
+      "agent": "Ten fifteen. Are you really coming to the airport?",
+      "intent": "说当然，你会在到达大厅等他",
+      "model": "Of course! I'll wait for you in the arrivals hall."
+     },
+     {
+      "agent": "How will I find you?",
+      "intent": "说你会举一个写着他名字的牌子",
+      "model": "I'll hold a sign with your name on it."
+     },
+     {
+      "agent": "Ha! Perfect. See you tomorrow!",
+      "intent": "说明天见，一路平安",
+      "model": "See you tomorrow. Have a safe flight!"
+     }
+    ]
+   }
+  }
+ ]
+}

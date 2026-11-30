@@ -1,0 +1,1792 @@
+{
+ "week": 3,
+ "title": "Leo in Shanghai",
+ "days": [
+  {
+   "id": 1,
+   "title": "Welcome to Shanghai",
+   "emoji": "🚇",
+   "place": "Pudong Airport and the metro",
+   "teaser": "Leo finally lands in Shanghai, just in time for rush hour.",
+   "next": "Next: Too Much Food — Mia takes Leo to her favourite local restaurant. Maybe she orders a little too much.",
+   "words": [
+    {
+     "w": "arrival",
+     "ipa": "/əˈraɪvl/",
+     "pos": "n.",
+     "zh": "到达",
+     "ex": "Please wait in the arrivals hall.",
+     "exzh": "请在到达大厅等候。"
+    },
+    {
+     "w": "crowded",
+     "ipa": "/ˈkraʊdɪd/",
+     "pos": "adj.",
+     "zh": "拥挤的",
+     "ex": "The metro is always crowded at 8 a.m.",
+     "exzh": "早上八点地铁总是很挤。"
+    },
+    {
+     "w": "transfer",
+     "ipa": "/trænsˈfɜːr/",
+     "pos": "v./n.",
+     "zh": "换乘",
+     "ex": "We need to transfer to Line 2.",
+     "exzh": "我们要换乘2号线。"
+    },
+    {
+     "w": "rush hour",
+     "ipa": "/ˈrʌʃ aʊər/",
+     "pos": "n.",
+     "zh": "高峰期",
+     "ex": "Let's leave before rush hour.",
+     "exzh": "我们在高峰期之前走吧。"
+    },
+    {
+     "w": "platform",
+     "ipa": "/ˈplætfɔːrm/",
+     "pos": "n.",
+     "zh": "站台",
+     "ex": "The train leaves from Platform 3.",
+     "exzh": "列车从3号站台出发。"
+    },
+    {
+     "w": "top up",
+     "ipa": "/ˈtɑːp ʌp/",
+     "pos": "phr.",
+     "zh": "充值",
+     "ex": "I need to top up my metro card.",
+     "exzh": "我得给交通卡充值。"
+    },
+    {
+     "w": "exit",
+     "ipa": "/ˈeksɪt/",
+     "pos": "n.",
+     "zh": "出口",
+     "ex": "Take Exit 4 for the hotel.",
+     "exzh": "去酒店走4号出口。"
+    },
+    {
+     "w": "direction",
+     "ipa": "/dəˈrekʃn/",
+     "pos": "n.",
+     "zh": "方向",
+     "ex": "Are we going in the right direction?",
+     "exzh": "我们方向对吗？"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Mia arrived at Pudong Airport an hour early, holding a sign that said \"LEO (THE FISH)\".",
+       "米娅提前一个小时到了浦东机场，举着一个牌子，上面写着\"LEO（鱼）\"。"
+      ],
+      [
+       "When Leo came through the arrivals gate, he saw the sign and burst out laughing.",
+       "Leo走出到达口，看到牌子，一下子笑出声来。"
+      ],
+      [
+       "\"It's such a good sign that I want to keep it,\" he said.",
+       "\"这个牌子太好了，我想留着，\"他说。"
+      ]
+     ],
+     "q": {
+      "q": "What was written on Mia's sign?",
+      "o": [
+       "LEO (THE FISH)",
+       "WELCOME LEO",
+       "MIA",
+       "SHANGHAI"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They took the metro into the city. Mia showed him how to top up his metro card.",
+       "他们坐地铁进城。米娅教他怎么给交通卡充值。"
+      ],
+      [
+       "At People's Square, they had to transfer to Line 2. It was rush hour.",
+       "在人民广场，他们得换乘2号线。正是高峰期。"
+      ],
+      [
+       "The platform was so crowded that they couldn't get on the first train.",
+       "站台挤得他们连第一班车都上不去。"
+      ]
+     ],
+     "q": {
+      "q": "Why couldn't they get on the first train?",
+      "o": [
+       "The platform was too crowded",
+       "They missed it",
+       "They were on the wrong line",
+       "Leo's card didn't work"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "On the second train, Leo was pressed against the door with his suitcase.",
+       "第二班车上，Leo和行李箱一起被挤在车门上。"
+      ],
+      [
+       "\"Is it always like this?\" he whispered.",
+       "\"一直都这样吗？\"他小声问。"
+      ],
+      [
+       "\"Only twice a day,\" Mia smiled. \"Welcome to real Shanghai.\"",
+       "\"一天就两次，\"米娅笑着说，\"欢迎来到真正的上海。\""
+      ]
+     ],
+     "q": {
+      "q": "How did Leo travel on the second train?",
+      "o": [
+       "Pressed against the door",
+       "In a comfortable seat",
+       "Standing alone",
+       "He took a taxi instead"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "At East Nanjing Road, they came out of the wrong exit and walked in the wrong direction for ten minutes.",
+       "到了南京东路，他们走错了出口，又朝反方向走了十分钟。"
+      ],
+      [
+       "\"I thought you were my guide,\" Leo said.",
+       "\"我还以为你是我的导游呢，\"Leo说。"
+      ],
+      [
+       "\"I am. This is the special tour: Shanghai's longest walk to a hotel.\"",
+       "\"我是啊。这是特别路线：上海最长的去酒店之路。\""
+      ]
+     ],
+     "q": {
+      "q": "What went wrong at East Nanjing Road?",
+      "o": [
+       "They took the wrong exit",
+       "They lost Leo's suitcase",
+       "The station was closed",
+       "They missed their stop"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "so … that / such … that",
+    "en": "Use <b>so + adjective + that</b> and <b>such + (a) + adjective + noun + that</b> to show a result.",
+    "zh": "so / such … that：如此……以至于……。so + 形容词/副词 + that；such + (a/an) + 形容词 + 名词 + that。",
+    "form": [
+     "<code>The platform was so crowded that they couldn't get on.</code>",
+     "<code>It's such a good sign that I want to keep it.</code>",
+     "<code>They were such good friends that…</code> (plural: no \"a\")"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "The train was ___ full that I couldn't move.",
+      "o": [
+       "so",
+       "such",
+       "such a",
+       "very"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "It was ___ beautiful day that we walked home.",
+      "o": [
+       "such a",
+       "so",
+       "so a",
+       "such"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "地铁太挤了，我们只好打车。",
+      "ans": "The metro was so crowded that we took a taxi"
+     },
+     {
+      "type": "build",
+      "zh": "这是一座很大的城市，很容易迷路。",
+      "ans": "It is such a big city that it is easy to get lost"
+     }
+    ]
+   },
+   "shadow": [
+    "It's such a good sign that I want to keep it.",
+    "Is it always like this?",
+    "Only twice a day.",
+    "Welcome to real Shanghai.",
+    "I thought you were my guide."
+   ],
+   "role": {
+    "scene": "You meet Leo at the airport and take the metro into the city with him.",
+    "turns": [
+     {
+      "agent": "Mia! I can't believe I'm finally here!",
+      "intent": "欢迎他，问飞行怎么样",
+      "model": "Welcome to Shanghai! How was your flight?"
+     },
+     {
+      "agent": "Long, but OK. How do we get to the city?",
+      "intent": "说坐地铁，先给他的卡充值",
+      "model": "We'll take the metro. First, let's top up your card."
+     },
+     {
+      "agent": "How much should I put on it?",
+      "intent": "说一百块够用一周",
+      "model": "A hundred yuan is enough for a week."
+     },
+     {
+      "agent": "Great. Do we need to change trains?",
+      "intent": "说要在人民广场换乘2号线",
+      "model": "Yes, we transfer to Line 2 at People's Square."
+     },
+     {
+      "agent": "Is it going to be busy?",
+      "intent": "说现在是高峰期，会很挤，要抓紧行李",
+      "model": "It's rush hour, so it'll be crowded. Hold on to your suitcase!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "Too Much Food",
+   "emoji": "🍜",
+   "place": "A local restaurant",
+   "teaser": "Mia takes Leo to her favourite local restaurant. Maybe she orders a little too much.",
+   "next": "Next: The Mystery Bag — after a museum visit, Leo comes back with a bag that isn't his.",
+   "words": [
+    {
+     "w": "portion",
+     "ipa": "/ˈpɔːrʃn/",
+     "pos": "n.",
+     "zh": "（食物的）一份；份量",
+     "ex": "The portions here are huge.",
+     "exzh": "这里的份量很大。"
+    },
+    {
+     "w": "dish",
+     "ipa": "/dɪʃ/",
+     "pos": "n.",
+     "zh": "一道菜",
+     "ex": "This is my favourite dish.",
+     "exzh": "这是我最爱的菜。"
+    },
+    {
+     "w": "local",
+     "ipa": "/ˈloʊkl/",
+     "pos": "adj.",
+     "zh": "本地的",
+     "ex": "Let's try some local food.",
+     "exzh": "我们尝尝本地菜吧。"
+    },
+    {
+     "w": "share",
+     "ipa": "/ʃer/",
+     "pos": "v.",
+     "zh": "分享；合吃",
+     "ex": "Shall we share a few dishes?",
+     "exzh": "我们点几个菜一起吃吧？"
+    },
+    {
+     "w": "split the bill",
+     "ipa": "/splɪt ðə bɪl/",
+     "pos": "phr.",
+     "zh": "分摊账单；AA制",
+     "ex": "Let's split the bill.",
+     "exzh": "我们AA吧。"
+    },
+    {
+     "w": "vegetarian",
+     "ipa": "/ˌvedʒəˈteriən/",
+     "pos": "n./adj.",
+     "zh": "素食者；素食的",
+     "ex": "Do you have any vegetarian dishes?",
+     "exzh": "你们有素菜吗？"
+    },
+    {
+     "w": "allergic",
+     "ipa": "/əˈlɜːrdʒɪk/",
+     "pos": "adj.",
+     "zh": "过敏的",
+     "ex": "I'm allergic to peanuts.",
+     "exzh": "我对花生过敏。"
+    },
+    {
+     "w": "flavour",
+     "ipa": "/ˈfleɪvər/",
+     "pos": "n.",
+     "zh": "味道；风味",
+     "ex": "Shanghai food has a sweet flavour.",
+     "exzh": "上海菜偏甜。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Monday evening, Mia took Leo to a small local restaurant near her office.",
+       "周一晚上，米娅带Leo去了她公司附近一家本地小馆子。"
+      ],
+      [
+       "The menu had pictures, but there were so many dishes that Leo didn't know where to start.",
+       "菜单上有图片，但菜实在太多，Leo不知道从哪儿看起。"
+      ],
+      [
+       "\"Let me order,\" Mia said. \"We'll share everything.\"",
+       "\"我来点吧，\"米娅说，\"我们一起吃。\""
+      ]
+     ],
+     "q": {
+      "q": "Why didn't Leo know what to order?",
+      "o": [
+       "There were too many dishes",
+       "There were no pictures",
+       "He wasn't hungry",
+       "He didn't like Chinese food"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "She ordered braised pork, a few dumplings, some greens, a little rice wine and \"just one more\" fish.",
+       "她点了红烧肉、几个小笼包、一些青菜、一点黄酒，还有\"就再加一个\"鱼。"
+      ],
+      [
+       "The waiter raised an eyebrow. \"That's a lot of food for two people. Our portions are big.\"",
+       "服务员挑了挑眉：\"两个人吃这么多有点多哦。我们的份量很大的。\""
+      ],
+      [
+       "\"How much is too much?\" Mia joked.",
+       "\"多少才算多呢？\"米娅开玩笑说。"
+      ]
+     ],
+     "q": {
+      "q": "What did the waiter warn them about?",
+      "o": [
+       "The portions are big",
+       "The fish is expensive",
+       "The kitchen is closing",
+       "The rice wine is strong"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Leo loved the sweet flavour of the braised pork. \"Not many people at home cook like this,\" he said.",
+       "Leo很喜欢红烧肉的甜味。\"我老家没多少人这样做菜，\"他说。"
+      ],
+      [
+       "Then he stopped. \"Wait. Is there any peanut in this sauce? I'm allergic.\"",
+       "然后他停了下来。\"等等，这个酱里有花生吗？我过敏。\""
+      ],
+      [
+       "Mia asked the waiter. \"No peanuts at all,\" he said. Leo took a big bite.",
+       "米娅问了服务员。\"一点花生都没有，\"他说。Leo大大咬了一口。"
+      ]
+     ],
+     "q": {
+      "q": "What is Leo allergic to?",
+      "o": [
+       "Peanuts",
+       "Fish",
+       "Pork",
+       "Rice wine"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "An hour later, there was still a lot of food on the table. They asked for a box to take the rest home.",
+       "一个小时后，桌上还剩很多菜。他们要了打包盒把剩下的带回去。"
+      ],
+      [
+       "When the bill came, Leo reached for his wallet. \"Let's split the bill.\"",
+       "账单来了，Leo伸手去拿钱包。\"我们AA吧。\""
+      ],
+      [
+       "\"No way,\" said Mia. \"You're my guest. You can pay in Bangkok.\"",
+       "\"才不要，\"米娅说，\"你是客人。去曼谷再你请。\""
+      ]
+     ],
+     "q": {
+      "q": "Who paid for dinner?",
+      "o": [
+       "Mia",
+       "Leo",
+       "They split the bill",
+       "The waiter"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "much, many, a few, a little",
+    "en": "Use <b>many / a few</b> with things you can count (dishes, people). Use <b>much / a little</b> with things you can't count (rice, water, time). <b>A lot of</b> works with both.",
+    "zh": "可数名词（dishes, people）用 many / a few；不可数名词（rice, water, time）用 much / a little。a lot of 两种都能用。much 多用在否定句和疑问句里。",
+    "form": [
+     "<code>a few dumplings / many dishes</code> (countable)",
+     "<code>a little rice wine / How much rice?</code> (uncountable)",
+     "<code>a lot of food / a lot of people</code> (both)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "How ___ dishes did you order?",
+      "o": [
+       "many",
+       "much",
+       "a little",
+       "lot"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Could I have ___ more water, please?",
+      "o": [
+       "a little",
+       "a few",
+       "many",
+       "few"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我们还剩了很多菜。",
+      "ans": "We had a lot of food left"
+     },
+     {
+      "type": "build",
+      "zh": "我们只点了几个菜。",
+      "ans": "We only ordered a few dishes"
+     }
+    ]
+   },
+   "shadow": [
+    "Let me order. We'll share everything.",
+    "That's a lot of food for two people.",
+    "How much is too much?",
+    "Is there any peanut in this sauce? I'm allergic.",
+    "No way. You're my guest."
+   ],
+   "role": {
+    "scene": "You are ordering at a restaurant with a friend who has an allergy.",
+    "turns": [
+     {
+      "agent": "Hello! Are you ready to order?",
+      "intent": "说想先问几个问题",
+      "model": "Yes, but first I have a few questions."
+     },
+     {
+      "agent": "Of course.",
+      "intent": "问有没有不含花生的菜，你朋友过敏",
+      "model": "Are there any dishes without peanuts? My friend is allergic."
+     },
+     {
+      "agent": "The braised pork and the steamed fish are both fine.",
+      "intent": "说那就点这两个，再加一份青菜",
+      "model": "Then we'll have those two, and some greens, please."
+     },
+     {
+      "agent": "Anything to drink?",
+      "intent": "要一点黄酒",
+      "model": "Just a little rice wine, please."
+     },
+     {
+      "agent": "Sure. Is that all?",
+      "intent": "说够了，问份量大不大",
+      "model": "That's all. Are the portions big?"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "The Mystery Bag",
+   "emoji": "🎒",
+   "place": "A history museum",
+   "teaser": "After a museum visit, Leo opens his bag and finds things that definitely aren't his.",
+   "next": "Next: Bargain Hunting — Mia teaches Leo how to shop like a local.",
+   "words": [
+    {
+     "w": "exhibition",
+     "ipa": "/ˌeksɪˈbɪʃn/",
+     "pos": "n.",
+     "zh": "展览",
+     "ex": "The exhibition is about old Shanghai.",
+     "exzh": "这个展览是关于老上海的。"
+    },
+    {
+     "w": "cloakroom",
+     "ipa": "/ˈkloʊkruːm/",
+     "pos": "n.",
+     "zh": "寄存处；衣帽间",
+     "ex": "You can leave your bag in the cloakroom.",
+     "exzh": "你可以把包寄存在寄存处。"
+    },
+    {
+     "w": "identical",
+     "ipa": "/aɪˈdentɪkl/",
+     "pos": "adj.",
+     "zh": "完全相同的",
+     "ex": "The two bags are identical.",
+     "exzh": "这两个包一模一样。"
+    },
+    {
+     "w": "label",
+     "ipa": "/ˈleɪbl/",
+     "pos": "n.",
+     "zh": "标签",
+     "ex": "Put a label on your suitcase.",
+     "exzh": "在行李箱上贴个标签。"
+    },
+    {
+     "w": "security",
+     "ipa": "/sɪˈkjʊrəti/",
+     "pos": "n.",
+     "zh": "保安；安保",
+     "ex": "Ask security for help.",
+     "exzh": "找保安帮忙。"
+    },
+    {
+     "w": "guess",
+     "ipa": "/ɡes/",
+     "pos": "v./n.",
+     "zh": "猜",
+     "ex": "Guess what I found!",
+     "exzh": "猜猜我找到了什么！"
+    },
+    {
+     "w": "missing",
+     "ipa": "/ˈmɪsɪŋ/",
+     "pos": "adj.",
+     "zh": "丢失的；找不到的",
+     "ex": "Is anything missing?",
+     "exzh": "有什么东西丢了吗？"
+    },
+    {
+     "w": "puzzled",
+     "ipa": "/ˈpʌzld/",
+     "pos": "adj.",
+     "zh": "困惑的",
+     "ex": "He looked puzzled.",
+     "exzh": "他看起来很困惑。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Wednesday afternoon, they visited an exhibition about old Shanghai.",
+       "周三下午，他们去看了一个关于老上海的展览。"
+      ],
+      [
+       "They left their bags in the cloakroom and spent two hours looking at old photos and maps.",
+       "他们把包寄存在寄存处，看了两个小时的老照片和老地图。"
+      ],
+      [
+       "Leo loved a photo of the Bund from 1930. \"It must be the same place, but it looks so different!\"",
+       "Leo很喜欢一张1930年的外滩照片。\"这肯定是同一个地方，但看起来太不一样了！\""
+      ]
+     ],
+     "q": {
+      "q": "What did they see at the exhibition?",
+      "o": [
+       "Old photos and maps of Shanghai",
+       "Modern paintings",
+       "Old cars",
+       "Animals"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Back at the hotel, Leo opened his bag and looked puzzled.",
+       "回到酒店，Leo打开包，一脸困惑。"
+      ],
+      [
+       "Inside, there was a pink scarf, a book in German and a bag of sweets.",
+       "里面有一条粉色围巾、一本德语书和一袋糖果。"
+      ],
+      [
+       "\"This can't be my bag,\" he said. \"I don't eat sweets. And I definitely can't read German.\"",
+       "\"这不可能是我的包，\"他说，\"我不吃糖。而且我肯定看不懂德语。\""
+      ]
+     ],
+     "q": {
+      "q": "How did Leo know it wasn't his bag?",
+      "o": [
+       "The things inside weren't his",
+       "It was a different colour",
+       "It had his name on it",
+       "It was much heavier"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Mia looked at it. \"It's identical to yours. It must be someone else's from the cloakroom.\"",
+       "米娅看了看。\"跟你的一模一样。肯定是寄存处别人的包。\""
+      ],
+      [
+       "\"My passport might be in my bag!\" Leo groaned.",
+       "\"我的护照可能在我的包里！\"Leo哀叹道。"
+      ],
+      [
+       "Then they found a small label inside: a phone number and the name \"Anna\".",
+       "然后他们在包里发现一个小标签：一个电话号码和名字\"Anna\"。"
+      ]
+     ],
+     "q": {
+      "q": "What did they find inside the bag?",
+      "o": [
+       "A label with a name and phone number",
+       "Leo's passport",
+       "A museum ticket",
+       "A map of Shanghai"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They called the museum. Security had already found Anna, a German student. She was just as puzzled.",
+       "他们给博物馆打了电话。保安已经找到了Anna，她是一个德国学生，她也一样困惑。"
+      ],
+      [
+       "An hour later, they swapped the bags back at the museum door. Nothing was missing.",
+       "一个小时后，他们在博物馆门口把包换了回来，什么都没丢。"
+      ],
+      [
+       "\"Guess what?\" Leo said. \"She gave me the sweets. Maybe I eat sweets now.\"",
+       "\"猜怎么着？\"Leo说，\"她把糖给我了。也许我现在开始吃糖了。\""
+      ]
+     ],
+     "q": {
+      "q": "How did the problem end?",
+      "o": [
+       "They swapped the bags back and nothing was missing",
+       "Leo lost his passport",
+       "The police came",
+       "Anna kept Leo's bag"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Guessing: must be, might be, can't be",
+    "en": "Use <b>must</b> when you're almost sure something is true, <b>might / could</b> when it's possible, and <b>can't</b> when you're almost sure it isn't true.",
+    "zh": "推测：must be（肯定是，九成把握）；might / could be（可能是）；can't be（不可能是）。",
+    "form": [
+     "<code>It must be someone else's.</code> (I'm sure)",
+     "<code>My passport might be in my bag.</code> (possible)",
+     "<code>This can't be my bag.</code> (I'm sure it isn't)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "He's been working for twelve hours. He ___ be exhausted.",
+      "o": [
+       "must",
+       "can't",
+       "mustn't",
+       "may to"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "That ___ be Anna at the door. She's in Germany today.",
+      "o": [
+       "can't",
+       "must",
+       "might to",
+       "should"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "他可能还在博物馆。",
+      "ans": "He might still be at the museum"
+     },
+     {
+      "type": "build",
+      "zh": "这肯定是别人的包。",
+      "ans": "This must be someone else's bag"
+     }
+    ]
+   },
+   "shadow": [
+    "It must be the same place, but it looks so different!",
+    "This can't be my bag.",
+    "I definitely can't read German.",
+    "My passport might be in my bag!",
+    "Guess what? She gave me the sweets."
+   ],
+   "role": {
+    "scene": "You call the museum because you took the wrong bag from the cloakroom.",
+    "turns": [
+     {
+      "agent": "Hello, Shanghai History Museum.",
+      "intent": "说你们今天来看了展览，可能拿错包了",
+      "model": "Hello. We visited the exhibition today, and I think we took the wrong bag."
+     },
+     {
+      "agent": "Oh! Can you describe the bag?",
+      "intent": "说是一个黑色双肩包，和你朋友的一模一样",
+      "model": "It's a black backpack. It's identical to my friend's."
+     },
+     {
+      "agent": "Is there anything inside with a name?",
+      "intent": "说里面有个标签，写着Anna",
+      "model": "Yes, there's a label with the name Anna."
+     },
+     {
+      "agent": "Ah, Anna called us an hour ago. She has your friend's bag.",
+      "intent": "松了口气，问在哪里能换回来",
+      "model": "What a relief! Where can we swap the bags?"
+     },
+     {
+      "agent": "Come to the main entrance at five. Security will meet you.",
+      "intent": "道谢，说五点见",
+      "model": "Thank you so much. See you at five."
+     }
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "Bargain Hunting",
+   "emoji": "🛍️",
+   "place": "A busy market",
+   "teaser": "Mia teaches Leo how to shop like a local. Rule number one: never buy in the first shop.",
+   "next": "Next: The Bund at Night — a long walk, a beautiful view, and very tired feet.",
+   "words": [
+    {
+     "w": "bargain",
+     "ipa": "/ˈbɑːrɡən/",
+     "pos": "n./v.",
+     "zh": "便宜货；讨价还价",
+     "ex": "This jacket was a real bargain.",
+     "exzh": "这件夹克真是捡了个便宜。"
+    },
+    {
+     "w": "discount",
+     "ipa": "/ˈdɪskaʊnt/",
+     "pos": "n.",
+     "zh": "折扣",
+     "ex": "Can you give me a discount?",
+     "exzh": "能给我打个折吗？"
+    },
+    {
+     "w": "quality",
+     "ipa": "/ˈkwɑːləti/",
+     "pos": "n.",
+     "zh": "质量",
+     "ex": "The quality is very good.",
+     "exzh": "质量很好。"
+    },
+    {
+     "w": "genuine",
+     "ipa": "/ˈdʒenjuɪn/",
+     "pos": "adj.",
+     "zh": "真的；真诚的",
+     "ex": "Is this genuine leather?",
+     "exzh": "这是真皮的吗？"
+    },
+    {
+     "w": "try on",
+     "ipa": "/traɪ ɑːn/",
+     "pos": "phr.",
+     "zh": "试穿",
+     "ex": "Can I try this on?",
+     "exzh": "我能试穿一下吗？"
+    },
+    {
+     "w": "run out of",
+     "ipa": "/rʌn aʊt əv/",
+     "pos": "phr.",
+     "zh": "用完",
+     "ex": "We've run out of cash.",
+     "exzh": "我们现金用完了。"
+    },
+    {
+     "w": "look around",
+     "ipa": "/lʊk əˈraʊnd/",
+     "pos": "phr.",
+     "zh": "四处看看",
+     "ex": "We're just looking around.",
+     "exzh": "我们只是随便看看。"
+    },
+    {
+     "w": "pick out",
+     "ipa": "/pɪk aʊt/",
+     "pos": "phr.",
+     "zh": "挑选",
+     "ex": "Help me pick out a gift.",
+     "exzh": "帮我挑个礼物。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Thursday evening, Mia took Leo to a busy market full of clothes, bags and tea.",
+       "周四晚上，米娅带Leo去了一个热闹的市场，里面全是衣服、包和茶叶。"
+      ],
+      [
+       "\"Rule number one,\" she said. \"Never buy anything in the first shop. Look around first.\"",
+       "\"第一条规矩，\"她说，\"千万别在第一家店买东西。先四处看看。\""
+      ],
+      [
+       "Leo nodded seriously, then bought a silk tie in the first shop.",
+       "Leo认真地点了点头，然后在第一家店就买了一条丝绸领带。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo do after hearing rule number one?",
+      "o": [
+       "He bought something in the first shop",
+       "He looked around",
+       "He left the market",
+       "He asked for a discount"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "In the next shop, Leo wanted to pick out a jacket for his brother.",
+       "在下一家店，Leo想给他哥哥挑一件夹克。"
+      ],
+      [
+       "He tried on a brown leather one. \"Is it genuine leather?\" he asked.",
+       "他试穿了一件棕色皮夹克。\"这是真皮的吗？\"他问。"
+      ],
+      [
+       "\"Of course! Very good quality. Eight hundred yuan,\" said the shopkeeper.",
+       "\"当然！质量很好。八百块，\"老板说。"
+      ]
+     ],
+     "q": {
+      "q": "Who is the jacket for?",
+      "o": [
+       "Leo's brother",
+       "Leo",
+       "Mia",
+       "Leo's boss"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Mia stepped in. \"Eight hundred? We saw the same one down the street for three hundred.\"",
+       "米娅上前一步。\"八百？我们在街那头看到一模一样的才三百。\""
+      ],
+      [
+       "After ten minutes of friendly bargaining, the price came down to three hundred and fifty.",
+       "友好地砍了十分钟价后，价格降到了三百五。"
+      ],
+      [
+       "Leo couldn't believe it. \"That's more than a fifty-percent discount!\"",
+       "Leo不敢相信。\"这比五折还便宜！\""
+      ]
+     ],
+     "q": {
+      "q": "What was the final price of the jacket?",
+      "o": [
+       "350 yuan",
+       "800 yuan",
+       "300 yuan",
+       "400 yuan"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Then they ran out of cash, and the shop didn't take foreign cards.",
+       "然后他们的现金用完了，而那家店不收外国银行卡。"
+      ],
+      [
+       "Mia paid with her phone. \"You can pay me back in Bangkok,\" she said.",
+       "米娅用手机付了钱。\"你去曼谷再还我，\"她说。"
+      ],
+      [
+       "\"You keep saying that,\" Leo laughed. \"I'm starting to think you're planning a trip.\"",
+       "\"你老这么说，\"Leo笑了，\"我开始觉得你在计划一趟旅行了。\""
+      ]
+     ],
+     "q": {
+      "q": "How did they pay in the end?",
+      "o": [
+       "Mia paid with her phone",
+       "Leo paid by card",
+       "Leo paid in cash",
+       "They didn't buy it"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Phrasal verbs: try on, run out of…",
+    "en": "A <b>phrasal verb</b> is a verb + a small word (up, out, on, around). Together they have a new meaning, so learn them as one piece. With a pronoun, put it in the middle: <b>try it on</b>.",
+    "zh": "短语动词 = 动词 + 小品词（up, out, on, around…），合起来有新的意思，要当作一个整体来记。宾语是代词时放中间：try it on，不能说 try on it。",
+    "form": [
+     "<code>try on</code> 试穿 → <code>Can I try it on?</code>",
+     "<code>run out of</code> 用完 → <code>We ran out of cash.</code>",
+     "<code>come down</code> 降下来 → <code>The price came down.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "These shoes look nice. Can I try ___?",
+      "o": [
+       "them on",
+       "on them",
+       "on it",
+       "them"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "We've run ___ milk. Can you buy some?",
+      "o": [
+       "out of",
+       "out",
+       "of",
+       "off"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我们只是随便看看，谢谢。",
+      "ans": "We are just looking around , thanks"
+     },
+     {
+      "type": "build",
+      "zh": "你能帮我挑一份礼物吗？",
+      "ans": "Can you help me pick out a gift ?"
+     }
+    ]
+   },
+   "shadow": [
+    "Never buy anything in the first shop. Look around first.",
+    "Is it genuine leather?",
+    "We saw the same one down the street for three hundred.",
+    "That's more than a fifty-percent discount!",
+    "You can pay me back in Bangkok."
+   ],
+   "role": {
+    "scene": "You are bargaining for a bag at a market.",
+    "turns": [
+     {
+      "agent": "Hello! Beautiful bags, very good quality!",
+      "intent": "说你只是随便看看",
+      "model": "Thanks, I'm just looking around."
+     },
+     {
+      "agent": "This one is real leather. Only six hundred!",
+      "intent": "问能不能试背一下",
+      "model": "Can I try it on?"
+     },
+     {
+      "agent": "Of course. It looks great on you!",
+      "intent": "说六百太贵了，问能不能便宜点",
+      "model": "Six hundred is too expensive. Can you give me a discount?"
+     },
+     {
+      "agent": "OK, for you, four hundred.",
+      "intent": "说你在别的店看到同样的只要两百五",
+      "model": "I saw the same one in another shop for two hundred and fifty."
+     },
+     {
+      "agent": "Hmm… three hundred. Final price!",
+      "intent": "说成交，问能不能用手机付",
+      "model": "Deal! Can I pay with my phone?"
+     }
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "The Bund at Night",
+   "emoji": "🌃",
+   "place": "The Bund",
+   "teaser": "A walk along the Bund, a breathtaking view, and a pair of very uncomfortable new shoes.",
+   "next": "Next: Meeting the Family — Leo has dinner with Mia's whole family. No pressure!",
+   "words": [
+    {
+     "w": "skyline",
+     "ipa": "/ˈskaɪlaɪn/",
+     "pos": "n.",
+     "zh": "天际线",
+     "ex": "The Shanghai skyline is famous.",
+     "exzh": "上海的天际线很有名。"
+    },
+    {
+     "w": "breathtaking",
+     "ipa": "/ˈbreθteɪkɪŋ/",
+     "pos": "adj.",
+     "zh": "美得惊人的",
+     "ex": "The view from here is breathtaking.",
+     "exzh": "这里的景色美得让人屏息。"
+    },
+    {
+     "w": "stroll",
+     "ipa": "/stroʊl/",
+     "pos": "v./n.",
+     "zh": "散步；溜达",
+     "ex": "Let's stroll along the river.",
+     "exzh": "我们沿着江边走走吧。"
+    },
+    {
+     "w": "lit up",
+     "ipa": "/lɪt ʌp/",
+     "pos": "phr.",
+     "zh": "亮起来；灯火通明",
+     "ex": "The buildings are lit up at night.",
+     "exzh": "晚上大楼都亮起了灯。"
+    },
+    {
+     "w": "blister",
+     "ipa": "/ˈblɪstər/",
+     "pos": "n.",
+     "zh": "水泡",
+     "ex": "My new shoes gave me a blister.",
+     "exzh": "新鞋把我的脚磨出了水泡。"
+    },
+    {
+     "w": "souvenir",
+     "ipa": "/ˌsuːvəˈnɪr/",
+     "pos": "n.",
+     "zh": "纪念品",
+     "ex": "I bought a small souvenir for my mum.",
+     "exzh": "我给妈妈买了个小纪念品。"
+    },
+    {
+     "w": "ferry",
+     "ipa": "/ˈferi/",
+     "pos": "n.",
+     "zh": "渡轮",
+     "ex": "We took the ferry across the river.",
+     "exzh": "我们坐渡轮过了江。"
+    },
+    {
+     "w": "sore",
+     "ipa": "/sɔːr/",
+     "pos": "adj.",
+     "zh": "酸痛的",
+     "ex": "My legs are sore after the walk.",
+     "exzh": "走完路我的腿好酸。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Friday night, they went for a stroll along the Bund.",
+       "周五晚上，他们去外滩散步。"
+      ],
+      [
+       "At seven o'clock, all the buildings across the river lit up at once.",
+       "七点整，江对面所有的大楼同时亮了起来。"
+      ],
+      [
+       "Leo stopped walking. \"That skyline is breathtaking. It's too beautiful to be real.\"",
+       "Leo停下了脚步。\"这天际线太美了，美得不像真的。\""
+      ]
+     ],
+     "q": {
+      "q": "What happened at seven o'clock?",
+      "o": [
+       "The buildings lit up",
+       "It started raining",
+       "The ferry left",
+       "The shops closed"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They walked and walked. Leo took about three hundred photos.",
+       "他们走啊走。Leo拍了大概三百张照片。"
+      ],
+      [
+       "Then he started to limp. \"My new shoes aren't comfortable enough for this. I think I have a blister.\"",
+       "然后他开始一瘸一拐。\"我的新鞋不够舒服，走不了这么远。我脚上好像磨出水泡了。\""
+      ],
+      [
+       "\"It's too far to walk back,\" Mia said. \"Let's take the ferry. It's only two yuan.\"",
+       "\"走回去太远了，\"米娅说，\"我们坐渡轮吧，才两块钱。\""
+      ]
+     ],
+     "q": {
+      "q": "Why did Leo start to limp?",
+      "o": [
+       "His new shoes gave him a blister",
+       "He fell down",
+       "He hurt his knee",
+       "He was carrying too much"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The ferry was old and slow, but the view from the water was even better.",
+       "渡轮又老又慢，但从江上看风景更美。"
+      ],
+      [
+       "A girl on the ferry was selling tiny light-up souvenirs of the Oriental Pearl Tower.",
+       "渡轮上有个女孩在卖会发光的东方明珠小纪念品。"
+      ],
+      [
+       "Leo bought two. \"One for my brother, and one for you, so you don't forget tonight.\"",
+       "Leo买了两个。\"一个给我哥，一个给你，这样你就不会忘了今晚。\""
+      ]
+     ],
+     "q": {
+      "q": "Why did Leo buy a souvenir for Mia?",
+      "o": [
+       "So she wouldn't forget that night",
+       "Because it was cheap",
+       "Because she asked for one",
+       "For her grandma"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "By the time they got home, both of them had sore legs.",
+       "等他们到家时，两个人的腿都酸了。"
+      ],
+      [
+       "Mia put the little tower on her desk.",
+       "米娅把小塔放在书桌上。"
+      ],
+      [
+       "It wasn't bright enough to read by, but it was the best souvenir she had ever got.",
+       "它的光不够亮，没法用来看书，但这是她收到过最好的纪念品。"
+      ]
+     ],
+     "q": {
+      "q": "Where did Mia put the souvenir?",
+      "o": [
+       "On her desk",
+       "In her bag",
+       "On the fridge",
+       "She gave it to Grandma"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "too and enough",
+    "en": "<b>too + adjective</b> means more than you want or need. <b>adjective + enough</b> means as much as you need. Watch the word order: <b>too far</b>, but <b>comfortable enough</b> and <b>enough time</b>.",
+    "zh": "too + 形容词：太……（超出了需要，有问题）。形容词 + enough：足够……。注意语序：too far；comfortable enough（enough 在形容词后面）；enough time（enough 在名词前面）。",
+    "form": [
+     "<code>It's too far to walk back.</code>",
+     "<code>My shoes aren't comfortable enough.</code>",
+     "<code>We don't have enough time.</code> (enough + noun)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "This coffee is ___ hot to drink.",
+      "o": [
+       "too",
+       "enough",
+       "very enough",
+       "so much"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Are you old ___ to drive?",
+      "o": [
+       "enough",
+       "too",
+       "so",
+       "very"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "这里太吵了，没法学习。",
+      "ans": "It is too noisy to study here"
+     },
+     {
+      "type": "build",
+      "zh": "我们没有足够的时间看完所有东西。",
+      "ans": "We don't have enough time to see everything"
+     }
+    ]
+   },
+   "shadow": [
+    "That skyline is breathtaking.",
+    "It's too beautiful to be real.",
+    "My new shoes aren't comfortable enough for this.",
+    "It's too far to walk back.",
+    "One for my brother, and one for you, so you don't forget tonight."
+   ],
+   "role": {
+    "scene": "You are walking along the Bund with a friend at night.",
+    "turns": [
+     {
+      "agent": "Wow, look at that! What's the tall pink tower?",
+      "intent": "说那是东方明珠，上海最有名的建筑之一",
+      "model": "That's the Oriental Pearl Tower. It's one of the most famous buildings in Shanghai."
+     },
+     {
+      "agent": "It's breathtaking. Can we walk a bit closer?",
+      "intent": "说太远了走不过去，但可以坐渡轮过江",
+      "model": "It's too far to walk, but we can take the ferry across the river."
+     },
+     {
+      "agent": "How much is the ferry?",
+      "intent": "说只要两块钱",
+      "model": "It's only two yuan."
+     },
+     {
+      "agent": "Cheap! Is it open late enough?",
+      "intent": "说开到晚上十点，时间足够",
+      "model": "It runs until ten, so we have enough time."
+     },
+     {
+      "agent": "Perfect. My feet are sore anyway.",
+      "intent": "说那走吧，你知道一条去码头的近路",
+      "model": "Let's go, then. I know a shortcut to the pier."
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "title": "Meeting the Family",
+   "emoji": "👨‍👩‍👧",
+   "place": "Grandma's house, Suzhou",
+   "teaser": "Leo meets Mia's whole family: parents, aunts, cousins and Grandma. He really wants to impress them.",
+   "next": "Next: The Last Night — Leo's last night in Shanghai. Will someone finally say something?",
+   "words": [
+    {
+     "w": "impress",
+     "ipa": "/ɪmˈpres/",
+     "pos": "v.",
+     "zh": "给……留下好印象",
+     "ex": "He really wanted to impress her parents.",
+     "exzh": "他非常想给她父母留下好印象。"
+    },
+    {
+     "w": "manners",
+     "ipa": "/ˈmænərz/",
+     "pos": "n.",
+     "zh": "礼貌；礼仪",
+     "ex": "Good table manners are important.",
+     "exzh": "餐桌礼仪很重要。"
+    },
+    {
+     "w": "awkward",
+     "ipa": "/ˈɔːkwərd/",
+     "pos": "adj.",
+     "zh": "尴尬的",
+     "ex": "There was an awkward silence.",
+     "exzh": "出现了一阵尴尬的沉默。"
+    },
+    {
+     "w": "toast",
+     "ipa": "/toʊst/",
+     "pos": "n./v.",
+     "zh": "祝酒；干杯",
+     "ex": "Let's make a toast to Grandma!",
+     "exzh": "我们敬外婆一杯！"
+    },
+    {
+     "w": "compliment",
+     "ipa": "/ˈkɑːmplɪmənt/",
+     "pos": "n.",
+     "zh": "称赞；恭维",
+     "ex": "Thank you for the compliment.",
+     "exzh": "谢谢你的夸奖。"
+    },
+    {
+     "w": "relatives",
+     "ipa": "/ˈrelətɪvz/",
+     "pos": "n.",
+     "zh": "亲戚",
+     "ex": "All my relatives came to the dinner.",
+     "exzh": "我所有的亲戚都来吃饭了。"
+    },
+    {
+     "w": "chopsticks",
+     "ipa": "/ˈtʃɑːpstɪks/",
+     "pos": "n.",
+     "zh": "筷子",
+     "ex": "He's learning to use chopsticks.",
+     "exzh": "他在学用筷子。"
+    },
+    {
+     "w": "hospitality",
+     "ipa": "/ˌhɑːspɪˈtæləti/",
+     "pos": "n.",
+     "zh": "热情好客；款待",
+     "ex": "Thank you for your hospitality.",
+     "exzh": "谢谢你们的热情款待。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Saturday, Mia took Leo to Grandma's house in Suzhou.",
+       "周六，米娅带Leo去了苏州外婆家。"
+      ],
+      [
+       "He didn't expect so many relatives: parents, two aunts, an uncle and four cousins.",
+       "他没想到有这么多亲戚：爸妈、两个阿姨、一个舅舅，还有四个表兄妹。"
+      ],
+      [
+       "\"I wish I had learned more Chinese,\" Leo whispered. He really wanted to impress them.",
+       "\"我真希望我多学点中文，\"Leo小声说。他非常想给他们留下好印象。"
+      ]
+     ],
+     "q": {
+      "q": "What does Leo wish?",
+      "o": [
+       "That he had learned more Chinese",
+       "That he had brought a gift",
+       "That he had stayed at the hotel",
+       "That he could cook"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "At first, it was a little awkward. Everyone smiled, but nobody knew what to say.",
+       "一开始有点尴尬。大家都在笑，但没人知道该说什么。"
+      ],
+      [
+       "Then Grandma put a plate of dumplings in front of him and said, in English, \"Good morning!\"",
+       "然后外婆把一盘饺子放到他面前，用英语说了句：\"早上好！\""
+      ],
+      [
+       "It was seven in the evening. Everyone burst out laughing, and the awkward feeling was gone.",
+       "那时是晚上七点。大家哄堂大笑，尴尬一下子就没了。"
+      ]
+     ],
+     "q": {
+      "q": "Why did everyone laugh?",
+      "o": [
+       "Grandma said \"Good morning\" in the evening",
+       "Leo dropped the dumplings",
+       "The uncle told a joke",
+       "Leo spoke Chinese"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Leo tried hard with his chopsticks. A dumpling fell into his tea.",
+       "Leo努力地用筷子。一个饺子掉进了他的茶里。"
+      ],
+      [
+       "Mia's uncle stood up and made a toast. \"To our guest! His manners are better than my son's!\"",
+       "米娅的舅舅站起来祝酒。\"敬我们的客人！他的礼貌比我儿子强多了！\""
+      ],
+      [
+       "Leo didn't understand the words, but he knew it was a compliment.",
+       "Leo听不懂这些话，但他知道这是在夸他。"
+      ]
+     ],
+     "q": {
+      "q": "What did the uncle say in his toast?",
+      "o": [
+       "Leo's manners were better than his son's",
+       "Leo should learn Chinese",
+       "The dumplings were delicious",
+       "Mia was a good guide"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "At the end of the night, Leo bowed to Grandma. \"Thank you for your hospitality.\"",
+       "晚上结束时，Leo向外婆鞠了一躬。\"谢谢您的热情款待。\""
+      ],
+      [
+       "Mia translated. Grandma held his hand and said something long.",
+       "米娅翻译了。外婆握着他的手，说了好长一段话。"
+      ],
+      [
+       "\"What did she say?\" Leo asked. Mia went red. \"She said she wishes you lived in Shanghai.\"",
+       "\"她说什么了？\"Leo问。米娅脸红了。\"她说她希望你住在上海。\""
+      ]
+     ],
+     "q": {
+      "q": "What does Grandma wish?",
+      "o": [
+       "That Leo lived in Shanghai",
+       "That Leo spoke Chinese",
+       "That Mia lived in Bangkok",
+       "That Leo would cook for her"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Wishes: I wish… / If only…",
+    "en": "Use <b>wish + past simple</b> for things you want to be different now, and <b>wish + past perfect</b> (had done) for regrets about the past. <b>If only</b> is stronger.",
+    "zh": "wish + 一般过去时：希望现在的情况不一样（与现在事实相反）。wish + 过去完成时（had done）：对过去的遗憾。If only 语气更强。可以说 I wish I were…（were 适用于所有人称）。",
+    "form": [
+     "<code>She wishes you lived in Shanghai.</code> (but you don't)",
+     "<code>I wish I had learned more Chinese.</code> (but I didn't)",
+     "<code>If only I were taller!</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I wish I ___ more time to travel.",
+      "o": [
+       "had",
+       "have",
+       "will have",
+       "am having"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "I didn't bring my camera. I wish I ___ it!",
+      "o": [
+       "had brought",
+       "bring",
+       "will bring",
+       "am bringing"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我真希望我会说法语。",
+      "ans": "I wish I could speak French"
+     },
+     {
+      "type": "build",
+      "zh": "要是我昨晚早点睡就好了。",
+      "ans": "If only I had gone to bed earlier last night"
+     }
+    ]
+   },
+   "shadow": [
+    "I wish I had learned more Chinese.",
+    "To our guest!",
+    "His manners are better than my son's!",
+    "Thank you for your hospitality.",
+    "She said she wishes you lived in Shanghai."
+   ],
+   "role": {
+    "scene": "You are visiting a friend's family for dinner.",
+    "turns": [
+     {
+      "agent": "Welcome, welcome! Please come in.",
+      "intent": "打招呼，谢谢他们的邀请",
+      "model": "Hello! Thank you so much for inviting me."
+     },
+     {
+      "agent": "Please sit here. Do you like Chinese food?",
+      "intent": "说很喜欢，尤其是饺子",
+      "model": "I love it, especially dumplings."
+     },
+     {
+      "agent": "Ha! Can you use chopsticks?",
+      "intent": "说在学，但还不太会",
+      "model": "I'm learning, but I'm not very good yet."
+     },
+     {
+      "agent": "Don't worry. Your manners are very good!",
+      "intent": "谢谢夸奖",
+      "model": "Thank you for the compliment!"
+     },
+     {
+      "agent": "Let's make a toast!",
+      "intent": "提议敬外婆，感谢她的热情款待",
+      "model": "Let's drink to Grandma. Thank you for your hospitality!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "title": "The Last Night",
+   "emoji": "🌙",
+   "place": "Shanghai",
+   "review": true,
+   "teaser": "The last episode of Week 3. It's Leo's last night in Shanghai. Will someone finally say something?",
+   "next": "Week 3 complete! Next week: Mia and Leo meet again… in Tokyo. 告诉 Yuxuan 你这周的感受吧！",
+   "words": [
+    {
+     "w": "crowded",
+     "ipa": "/ˈkraʊdɪd/",
+     "pos": "adj.",
+     "zh": "拥挤的",
+     "ex": "The metro is always crowded at 8 a.m.",
+     "exzh": "早上八点地铁总是很挤。"
+    },
+    {
+     "w": "transfer",
+     "ipa": "/trænsˈfɜːr/",
+     "pos": "v./n.",
+     "zh": "换乘",
+     "ex": "We need to transfer to Line 2.",
+     "exzh": "我们要换乘2号线。"
+    },
+    {
+     "w": "portion",
+     "ipa": "/ˈpɔːrʃn/",
+     "pos": "n.",
+     "zh": "（食物的）一份；份量",
+     "ex": "The portions here are huge.",
+     "exzh": "这里的份量很大。"
+    },
+    {
+     "w": "identical",
+     "ipa": "/aɪˈdentɪkl/",
+     "pos": "adj.",
+     "zh": "完全相同的",
+     "ex": "The two bags are identical.",
+     "exzh": "这两个包一模一样。"
+    },
+    {
+     "w": "bargain",
+     "ipa": "/ˈbɑːrɡən/",
+     "pos": "n./v.",
+     "zh": "便宜货；讨价还价",
+     "ex": "This jacket was a real bargain.",
+     "exzh": "这件夹克真是捡了个便宜。"
+    },
+    {
+     "w": "breathtaking",
+     "ipa": "/ˈbreθteɪkɪŋ/",
+     "pos": "adj.",
+     "zh": "美得惊人的",
+     "ex": "The view from here is breathtaking.",
+     "exzh": "这里的景色美得让人屏息。"
+    },
+    {
+     "w": "awkward",
+     "ipa": "/ˈɔːkwərd/",
+     "pos": "adj.",
+     "zh": "尴尬的",
+     "ex": "There was an awkward silence.",
+     "exzh": "出现了一阵尴尬的沉默。"
+    },
+    {
+     "w": "genuine",
+     "ipa": "/ˈdʒenjuɪn/",
+     "pos": "adj.",
+     "zh": "真的；真诚的",
+     "ex": "Is this genuine leather?",
+     "exzh": "这是真皮的吗？"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Two weeks went by too fast. On Leo's last night, they went back to the little local restaurant.",
+       "两周过得太快了。Leo在上海的最后一晚，他们又回到了那家本地小馆子。"
+      ],
+      [
+       "This time, Leo ordered. Small portions, he promised.",
+       "这次Leo来点菜。他保证只点小份。"
+      ],
+      [
+       "The waiter remembered them. \"Could you tell me if you're going to order the whole menu again?\"",
+       "服务员还记得他们。\"请问你们这次还要把整个菜单都点一遍吗？\""
+      ]
+     ],
+     "q": {
+      "q": "Who ordered this time?",
+      "o": [
+       "Leo",
+       "Mia",
+       "The waiter",
+       "Grandma"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They talked about the two weeks: the crowded metro, the identical bags, the bargain jacket.",
+       "他们聊起这两周：拥挤的地铁、一模一样的包、捡了便宜的夹克。"
+      ],
+      [
+       "\"Do you know what my favourite moment was?\" Leo asked.",
+       "\"你知道我最喜欢的时刻是什么吗？\"Leo问。"
+      ],
+      [
+       "\"The breathtaking skyline?\" Mia guessed. \"No,\" he said. \"Grandma's 'Good morning'.\"",
+       "\"美得惊人的天际线？\"米娅猜。\"不是，\"他说，\"是外婆的那句'早上好'。\""
+      ]
+     ],
+     "q": {
+      "q": "What was Leo's favourite moment?",
+      "o": [
+       "Grandma's \"Good morning\"",
+       "The skyline",
+       "The bargain jacket",
+       "The museum"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Then there was a long silence. Not an awkward one, but a quiet one.",
+       "然后是一阵长长的沉默。不是尴尬的那种，而是安静的那种。"
+      ],
+      [
+       "\"Mia, can I ask you something?\" Leo said. \"Do you know when your next holiday is?\"",
+       "\"米娅，我能问你件事吗？\"Leo说，\"你知道你下次放假是什么时候吗？\""
+      ],
+      [
+       "\"I'm not sure. Why?\" \"Because there's a genuine question I want to ask you. But not here. In Tokyo.\"",
+       "\"不确定。怎么了？\"\"因为我有一个认真的问题想问你。但不是在这里，在东京。\""
+      ]
+     ],
+     "q": {
+      "q": "Where does Leo want to ask his question?",
+      "o": [
+       "In Tokyo",
+       "In Bangkok",
+       "At the airport",
+       "At Grandma's house"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The next morning, Mia took him to the airport. This time, they didn't need to transfer. They took a taxi.",
+       "第二天早上，米娅送他去机场。这次他们不用换乘，直接打了车。"
+      ],
+      [
+       "At security, Leo held up her old sign: \"LEO (THE FISH)\". \"I told you I'd keep it.\"",
+       "在安检口，Leo举起了她那块旧牌子：\"LEO（鱼）\"。\"我说过我会留着的。\""
+      ],
+      [
+       "Mia waved until he was gone. Then she opened her calendar and looked for a holiday.",
+       "米娅一直挥手，直到看不见他。然后她打开日历，开始找假期。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia do after Leo left?",
+      "o": [
+       "She looked for a holiday in her calendar",
+       "She went to work",
+       "She called Grandma",
+       "She took the metro home"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Indirect questions: Could you tell me…?",
+    "en": "To ask more politely, start with <b>Could you tell me…</b> or <b>Do you know…</b>. After it, use <b>normal sentence order</b> (subject + verb), not question order. For yes/no questions, add <b>if</b> or <b>whether</b>.",
+    "zh": "间接疑问句：用 Could you tell me / Do you know 开头更礼貌。后面要用陈述句语序（主语 + 动词），不用倒装。一般疑问句要加 if / whether。",
+    "form": [
+     "<code>When is your next holiday?</code> → <code>Do you know when your next holiday is?</code>",
+     "<code>Are you going to order?</code> → <code>Could you tell me if you're going to order?</code>",
+     "<code>Where is the gate?</code> → <code>Do you know where the gate is?</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "Could you tell me where ___?",
+      "o": [
+       "the station is",
+       "is the station",
+       "the station",
+       "station is it"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Do you know ___ the shop is open on Sunday?",
+      "o": [
+       "if",
+       "that",
+       "what",
+       "does"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "你知道航班几点起飞吗？",
+      "ans": "Do you know what time the flight leaves ?"
+     },
+     {
+      "type": "build",
+      "zh": "请问附近有药店吗？",
+      "ans": "Could you tell me if there is a pharmacy nearby ?"
+     }
+    ]
+   },
+   "shadow": [
+    "Could you tell me if you're going to order the whole menu again?",
+    "Do you know what my favourite moment was?",
+    "Not an awkward one, but a quiet one.",
+    "There's a genuine question I want to ask you.",
+    "I told you I'd keep it."
+   ],
+   "role": {
+    "scene": "You are at the airport, helping a friend find where to check in.",
+    "turns": [
+     {
+      "agent": "Good morning. Can I help you?",
+      "intent": "礼貌地问值机台在哪里",
+      "model": "Good morning. Could you tell me where the check-in desks are?"
+     },
+     {
+      "agent": "Which airline is your friend flying with?",
+      "intent": "说是东方航空，飞曼谷",
+      "model": "China Eastern, to Bangkok."
+     },
+     {
+      "agent": "That's Area C, on your left.",
+      "intent": "道谢，再问知不知道航班准不准点",
+      "model": "Thank you. Do you know if the flight is on time?"
+     },
+     {
+      "agent": "Let me check… yes, it's on time.",
+      "intent": "问他可以带几件行李",
+      "model": "Great. Could you tell me how many bags he can take?"
+     },
+     {
+      "agent": "One suitcase and one small bag.",
+      "intent": "道谢",
+      "model": "Perfect. Thanks for your help!"
+     }
+    ]
+   }
+  }
+ ]
+}

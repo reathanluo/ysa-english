@@ -1,0 +1,1784 @@
+{
+ "week": 4,
+ "title": "Tokyo Together",
+ "days": [
+  {
+   "id": 1,
+   "title": "Lost in Shinjuku",
+   "emoji": "🚉",
+   "place": "Shinjuku Station, Tokyo",
+   "teaser": "Mia and Leo meet again, in Tokyo. First, they have to find each other in the busiest station in the world.",
+   "next": "Next: A New Haircut — Mia gets her hair cut in Tokyo, and it doesn't go as planned.",
+   "words": [
+    {
+     "w": "confusing",
+     "ipa": "/kənˈfjuːzɪŋ/",
+     "pos": "adj.",
+     "zh": "令人困惑的",
+     "ex": "The station map is very confusing.",
+     "exzh": "车站地图很难看懂。"
+    },
+    {
+     "w": "maze",
+     "ipa": "/meɪz/",
+     "pos": "n.",
+     "zh": "迷宫",
+     "ex": "This station is a maze!",
+     "exzh": "这个车站简直是迷宫！"
+    },
+    {
+     "w": "landmark",
+     "ipa": "/ˈlændmɑːrk/",
+     "pos": "n.",
+     "zh": "地标",
+     "ex": "Let's meet at a famous landmark.",
+     "exzh": "我们在一个有名的地标见吧。"
+    },
+    {
+     "w": "signpost",
+     "ipa": "/ˈsaɪnpoʊst/",
+     "pos": "n.",
+     "zh": "路标；指示牌",
+     "ex": "Follow the signposts to the west exit.",
+     "exzh": "跟着指示牌去西口。"
+    },
+    {
+     "w": "wander",
+     "ipa": "/ˈwɑːndər/",
+     "pos": "v.",
+     "zh": "闲逛；漫无目的地走",
+     "ex": "We wandered around for an hour.",
+     "exzh": "我们转悠了一个小时。"
+    },
+    {
+     "w": "eventually",
+     "ipa": "/ɪˈventʃuəli/",
+     "pos": "adv.",
+     "zh": "最终；终于",
+     "ex": "We eventually found the hotel.",
+     "exzh": "我们最终找到了酒店。"
+    },
+    {
+     "w": "crossing",
+     "ipa": "/ˈkrɔːsɪŋ/",
+     "pos": "n.",
+     "zh": "十字路口；人行横道",
+     "ex": "Shibuya Crossing is always busy.",
+     "exzh": "涩谷十字路口总是很热闹。"
+    },
+    {
+     "w": "opposite",
+     "ipa": "/ˈɑːpəzɪt/",
+     "pos": "prep./adj.",
+     "zh": "在……对面；相反的",
+     "ex": "The café is opposite the station.",
+     "exzh": "咖啡馆在车站对面。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "In March, Mia finally took a week off and flew to Tokyo. Leo was flying in from Bangkok.",
+       "三月，米娅终于请了一周假，飞到了东京。Leo从曼谷飞过来。"
+      ],
+      [
+       "They had agreed to meet at Shinjuku Station at six.",
+       "他们约好六点在新宿站见面。"
+      ],
+      [
+       "By the time Mia's train arrived, Leo had already been waiting for twenty minutes.",
+       "米娅的车到站时，Leo已经等了二十分钟了。"
+      ]
+     ],
+     "q": {
+      "q": "Where did they agree to meet?",
+      "o": [
+       "Shinjuku Station",
+       "The airport",
+       "Their hotel",
+       "Shibuya Crossing"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "But Shinjuku Station is a maze: more than two hundred exits and millions of people a day.",
+       "但新宿站是个迷宫：两百多个出口，每天几百万人。"
+      ],
+      [
+       "Mia followed the signposts, but they were so confusing that she ended up in a department store.",
+       "米娅跟着指示牌走，可指示牌太让人困惑了，她最后走进了一家百货商场。"
+      ],
+      [
+       "Her phone battery had died on the plane, so she couldn't call him.",
+       "她的手机在飞机上就没电了，所以没法给他打电话。"
+      ]
+     ],
+     "q": {
+      "q": "Why couldn't Mia call Leo?",
+      "o": [
+       "Her phone battery had died",
+       "She had lost her phone",
+       "She didn't have his number",
+       "There was no signal"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "She wandered for half an hour. Then she remembered something Leo had said: \"If we get lost, go to the nearest landmark.\"",
+       "她转了半个小时。然后她想起了Leo说过的一句话：\"如果走散了，就去最近的地标。\""
+      ],
+      [
+       "She asked a station worker about the biggest landmark nearby. \"The giant cat,\" he said, and pointed to the street.",
+       "她问车站工作人员附近最大的地标是什么。\"巨型猫，\"他说，指了指街上。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo say to do if they got lost?",
+      "o": [
+       "Go to the nearest landmark",
+       "Wait at the ticket gate",
+       "Call the police",
+       "Go back to the hotel"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Opposite the station, above a busy crossing, a huge 3D cat was waving from a screen.",
+       "车站对面，一个繁忙的十字路口上方，一只巨大的3D猫正从屏幕里挥手。"
+      ],
+      [
+       "And under it stood Leo, holding a sign: \"MIA (THE LOST ONE)\".",
+       "猫下面站着Leo，举着一个牌子：\"MIA（迷路的那个）\"。"
+      ],
+      [
+       "They laughed for a full minute. Eventually, Mia said: \"Fine. Now we're even.\"",
+       "两人笑了足足一分钟。最后，米娅开口：\"好吧，现在我们扯平了。\""
+      ]
+     ],
+     "q": {
+      "q": "What did Leo's sign say?",
+      "o": [
+       "MIA (THE LOST ONE)",
+       "WELCOME TO TOKYO",
+       "LEO (THE FISH)",
+       "SHINJUKU"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Past perfect: had done",
+    "en": "Use <b>had + past participle</b> for something that happened <b>before</b> another moment in the past.",
+    "zh": "过去完成时 had + 过去分词：表示\"过去的过去\"，即在过去某个时间点之前已经发生的事。",
+    "form": [
+     "<code>Her battery had died on the plane.</code> (before she arrived)",
+     "<code>She remembered something Leo had said.</code>",
+     "<code>They had agreed to meet at six.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "When we got to the cinema, the film ___ started.",
+      "o": [
+       "had already",
+       "has already",
+       "already",
+       "was already have"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "I couldn't pay because I ___ my wallet at home.",
+      "o": [
+       "had left",
+       "have left",
+       "leave",
+       "was leave"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我到车站时，火车已经开走了。",
+      "ans": "When I got to the station , the train had left"
+     },
+     {
+      "type": "build",
+      "zh": "她以前从没来过东京。",
+      "ans": "She had never been to Tokyo before"
+     }
+    ]
+   },
+   "shadow": [
+    "Shinjuku Station is a maze.",
+    "If we get lost, go to the nearest landmark.",
+    "Her phone battery had died on the plane.",
+    "Fine. Now we're even.",
+    "By the time Mia's train arrived, Leo had already been waiting for twenty minutes."
+   ],
+   "role": {
+    "scene": "You are lost in a big station and ask a station worker for help.",
+    "turns": [
+     {
+      "agent": "Hello. Do you need help?",
+      "intent": "说你迷路了，在找西口",
+      "model": "Yes, please. I'm lost. I'm looking for the west exit."
+     },
+     {
+      "agent": "The west exit? You're on the east side now.",
+      "intent": "问怎么走过去",
+      "model": "Oh no. How do I get there?"
+     },
+     {
+      "agent": "Go down these stairs and follow the yellow signposts.",
+      "intent": "问大概要走多久",
+      "model": "How long does it take to walk?"
+     },
+     {
+      "agent": "About ten minutes. It's a bit confusing.",
+      "intent": "问西口附近有没有明显的地标",
+      "model": "Is there a landmark near the west exit?"
+     },
+     {
+      "agent": "Yes, a big clock. You can't miss it.",
+      "intent": "道谢",
+      "model": "Great, thank you so much!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "A New Haircut",
+   "emoji": "💇",
+   "place": "A small salon in Tokyo",
+   "teaser": "Mia gets her hair cut in Tokyo. She doesn't speak Japanese. What could go wrong?",
+   "next": "Next: The Ramen Machine — ordering lunch from a machine is harder than it looks.",
+   "words": [
+    {
+     "w": "hairdresser",
+     "ipa": "/ˈherdresər/",
+     "pos": "n.",
+     "zh": "理发师",
+     "ex": "My hairdresser is very good.",
+     "exzh": "我的理发师很厉害。"
+    },
+    {
+     "w": "trim",
+     "ipa": "/trɪm/",
+     "pos": "n./v.",
+     "zh": "修剪",
+     "ex": "Just a trim, please.",
+     "exzh": "修一下就好。"
+    },
+    {
+     "w": "fringe",
+     "ipa": "/frɪndʒ/",
+     "pos": "n.",
+     "zh": "刘海",
+     "ex": "I want a shorter fringe.",
+     "exzh": "我想把刘海剪短一点。"
+    },
+    {
+     "w": "dye",
+     "ipa": "/daɪ/",
+     "pos": "v./n.",
+     "zh": "染（发）；染发剂",
+     "ex": "She dyed her hair brown.",
+     "exzh": "她把头发染成了棕色。"
+    },
+    {
+     "w": "style",
+     "ipa": "/staɪl/",
+     "pos": "n.",
+     "zh": "风格；发型",
+     "ex": "I'd like to try a new style.",
+     "exzh": "我想换个新发型。"
+    },
+    {
+     "w": "mirror",
+     "ipa": "/ˈmɪrər/",
+     "pos": "n.",
+     "zh": "镜子",
+     "ex": "She looked in the mirror and smiled.",
+     "exzh": "她照了照镜子，笑了。"
+    },
+    {
+     "w": "gorgeous",
+     "ipa": "/ˈɡɔːrdʒəs/",
+     "pos": "adj.",
+     "zh": "非常漂亮的",
+     "ex": "You look gorgeous!",
+     "exzh": "你看起来太美了！"
+    },
+    {
+     "w": "satisfied",
+     "ipa": "/ˈsætɪsfaɪd/",
+     "pos": "adj.",
+     "zh": "满意的",
+     "ex": "Are you satisfied with the service?",
+     "exzh": "你对服务满意吗？"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Tuesday morning, Mia decided to have her hair cut at a small salon near the hotel.",
+       "周二早上，米娅决定去酒店附近一家小发廊剪头发。"
+      ],
+      [
+       "The hairdresser spoke very little English, and Mia spoke no Japanese.",
+       "理发师几乎不会说英语，米娅也完全不会日语。"
+      ],
+      [
+       "She showed him a photo on her phone. \"Just a trim, please. And a short fringe.\"",
+       "她给他看了手机上的一张照片。\"修一下就好。再剪个短刘海。\""
+      ]
+     ],
+     "q": {
+      "q": "What did Mia want?",
+      "o": [
+       "A trim and a short fringe",
+       "A completely new style",
+       "Her hair dyed",
+       "Longer hair"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The hairdresser nodded and smiled. Then he picked up a bowl of brown dye.",
+       "理发师点头笑了笑，然后拿起了一碗棕色染发剂。"
+      ],
+      [
+       "\"No, no dye!\" Mia said, waving her hands. He laughed and put it down. \"Sorry, sorry.\"",
+       "\"不不不，不染！\"米娅一边说一边摆手。他笑着放下了。\"抱歉，抱歉。\""
+      ],
+      [
+       "She closed her eyes and hoped for the best.",
+       "她闭上眼睛，祈祷一切顺利。"
+      ]
+     ],
+     "q": {
+      "q": "What did the hairdresser almost do by mistake?",
+      "o": [
+       "Dye her hair",
+       "Cut it very short",
+       "Wash it with cold water",
+       "Give her a perm"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Forty minutes later, he turned her chair to the mirror.",
+       "四十分钟后，他把她的椅子转向镜子。"
+      ],
+      [
+       "Her hair was shorter than she had asked for, and the fringe was very, very short.",
+       "她的头发比她要求的短，刘海非常非常短。"
+      ],
+      [
+       "But it looked… good. Different, but good.",
+       "但是看起来……还不错。不一样，但挺好看。"
+      ]
+     ],
+     "q": {
+      "q": "How did the haircut turn out?",
+      "o": [
+       "Shorter than she asked for, but it looked good",
+       "Exactly like the photo",
+       "Terrible",
+       "Too long"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "When Leo saw her, he stopped in the middle of the street. \"Wow. You look gorgeous.\"",
+       "Leo看到她时，在街中间停了下来。\"哇，你太好看了。\""
+      ],
+      [
+       "Mia touched her new fringe. \"Really? I wasn't sure about the style.\"",
+       "米娅摸了摸新刘海。\"真的吗？我对这个发型还没把握。\""
+      ],
+      [
+       "\"I'm sure,\" he said. And for the first time that day, she felt completely satisfied.",
+       "\"我很确定，\"他说。那天，她第一次觉得完全满意了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo think of Mia's haircut?",
+      "o": [
+       "He thought she looked gorgeous",
+       "He didn't notice it",
+       "He thought it was too short",
+       "He laughed at it"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "have something done",
+    "en": "Use <b>have / get + object + past participle</b> when someone else does a job for you. You don't cut your own hair: you <b>have your hair cut</b>.",
+    "zh": "have / get + 宾语 + 过去分词：请别人帮你做某事（不是自己做）。比如理发：I had my hair cut（是理发师给我剪的），而不是 I cut my hair。",
+    "form": [
+     "<code>She had her hair cut.</code> (by a hairdresser)",
+     "<code>I need to get my phone repaired.</code>",
+     "<code>We're having our apartment cleaned.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I ___ my hair cut yesterday.",
+      "o": [
+       "had",
+       "did",
+       "made",
+       "was"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "You should get your eyes ___.",
+      "o": [
+       "checked",
+       "check",
+       "checking",
+       "to check"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我想去剪个头发。",
+      "ans": "I want to have my hair cut"
+     },
+     {
+      "type": "build",
+      "zh": "她找人把手机修好了。",
+      "ans": "She had her phone repaired"
+     }
+    ]
+   },
+   "shadow": [
+    "Just a trim, please. And a short fringe.",
+    "No, no dye!",
+    "Different, but good.",
+    "Wow. You look gorgeous.",
+    "Really? I wasn't sure about the style."
+   ],
+   "role": {
+    "scene": "You are at a hair salon explaining what you want.",
+    "turns": [
+     {
+      "agent": "Hello! Please sit down. What would you like today?",
+      "intent": "说你只想修一下",
+      "model": "Hi! Just a trim, please."
+     },
+     {
+      "agent": "How much should I cut?",
+      "intent": "说剪两三厘米就好",
+      "model": "About two or three centimetres."
+     },
+     {
+      "agent": "And the fringe?",
+      "intent": "说刘海剪短一点，但别太短",
+      "model": "A little shorter, but not too short, please."
+     },
+     {
+      "agent": "Would you like to dye it too?",
+      "intent": "说不用了，谢谢",
+      "model": "No, thank you. No dye today."
+     },
+     {
+      "agent": "All done. What do you think?",
+      "intent": "说很满意，很喜欢",
+      "model": "I love it. I'm really satisfied. Thank you!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "The Ramen Machine",
+   "emoji": "🍥",
+   "place": "A tiny ramen shop",
+   "teaser": "The ramen smells amazing. There's just one problem: you have to order from a machine with sixty buttons.",
+   "next": "Next: The Onsen Rules — a traditional hot spring, and a lot of rules.",
+   "words": [
+    {
+     "w": "vending machine",
+     "ipa": "/ˈvendɪŋ məʃiːn/",
+     "pos": "n.",
+     "zh": "自动售货机",
+     "ex": "You buy a ticket from a vending machine.",
+     "exzh": "你要在自动售货机上买票。"
+    },
+    {
+     "w": "queue",
+     "ipa": "/kjuː/",
+     "pos": "n./v.",
+     "zh": "队伍；排队",
+     "ex": "There was a long queue outside.",
+     "exzh": "外面排着长队。"
+    },
+    {
+     "w": "counter",
+     "ipa": "/ˈkaʊntər/",
+     "pos": "n.",
+     "zh": "柜台；吧台",
+     "ex": "We sat at the counter.",
+     "exzh": "我们坐在吧台。"
+    },
+    {
+     "w": "broth",
+     "ipa": "/brɔːθ/",
+     "pos": "n.",
+     "zh": "汤底；高汤",
+     "ex": "The broth was rich and creamy.",
+     "exzh": "汤底浓郁顺滑。"
+    },
+    {
+     "w": "topping",
+     "ipa": "/ˈtɑːpɪŋ/",
+     "pos": "n.",
+     "zh": "配料；浇头",
+     "ex": "An extra egg is my favourite topping.",
+     "exzh": "加蛋是我最爱的配料。"
+    },
+    {
+     "w": "slurp",
+     "ipa": "/slɜːrp/",
+     "pos": "v.",
+     "zh": "吸溜着吃（喝）",
+     "ex": "It's OK to slurp your noodles here.",
+     "exzh": "在这里吸溜面条没关系。"
+    },
+    {
+     "w": "custom",
+     "ipa": "/ˈkʌstəm/",
+     "pos": "n.",
+     "zh": "习俗；风俗",
+     "ex": "Every country has different customs.",
+     "exzh": "每个国家的风俗都不一样。"
+    },
+    {
+     "w": "rude",
+     "ipa": "/ruːd/",
+     "pos": "adj.",
+     "zh": "粗鲁的；没礼貌的",
+     "ex": "In some places, it's rude to leave food.",
+     "exzh": "在有些地方，剩饭是不礼貌的。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "At lunchtime, they joined a long queue outside a tiny ramen shop.",
+       "午饭时间，他们在一家小拉面店外排起了长队。"
+      ],
+      [
+       "Although it was cold, nobody left the queue. \"It must be good,\" Leo said.",
+       "虽然天很冷，却没有人离开队伍。\"肯定很好吃，\"Leo说。"
+      ],
+      [
+       "Inside, there were no waiters, just a vending machine with sixty buttons, all in Japanese.",
+       "店里没有服务员，只有一台有六十个按钮的自动售货机，全是日文。"
+      ]
+     ],
+     "q": {
+      "q": "How do you order at this shop?",
+      "o": [
+       "From a vending machine",
+       "From a waiter",
+       "At the counter",
+       "On your phone"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Despite the pictures, they had no idea which button was which.",
+       "虽然有图片，他们还是完全不知道哪个按钮是哪个。"
+      ],
+      [
+       "Leo pressed a big red button. Out came a ticket. Mia pressed one with an egg on it.",
+       "Leo按了一个大红按钮，出来一张票。米娅按了一个画着鸡蛋的。"
+      ],
+      [
+       "They sat at the counter and gave their tickets to the chef.",
+       "他们坐在吧台前，把票交给了厨师。"
+      ]
+     ],
+     "q": {
+      "q": "Where did they sit?",
+      "o": [
+       "At the counter",
+       "At a big table",
+       "Outside",
+       "In a private room"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Mia's bowl came first: rich pork broth, thin noodles and her favourite topping, a soft egg.",
+       "米娅的先上：浓郁的猪骨汤底、细面，还有她最爱的配料，一颗溏心蛋。"
+      ],
+      [
+       "Leo's bowl came with… only extra toppings. No noodles at all. The red button had been \"extra everything\".",
+       "Leo那碗端上来……全是额外的配料，一根面都没有。那个红按钮原来是\"全部加料\"。"
+      ],
+      [
+       "However, the chef felt sorry for him and gave him a bowl of noodles for free.",
+       "不过，厨师觉得他挺可怜，就免费给了他一碗面。"
+      ]
+     ],
+     "q": {
+      "q": "What was wrong with Leo's first bowl?",
+      "o": [
+       "It had only toppings and no noodles",
+       "It was too spicy",
+       "It was cold",
+       "It was the wrong size"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "All around them, people were slurping loudly.",
+       "周围的人都吸溜得很响。"
+      ],
+      [
+       "\"Isn't that rude?\" Leo whispered. \"Not here,\" Mia said. \"It's a custom. It shows you're enjoying it.\"",
+       "\"这不是很没礼貌吗？\"Leo小声问。\"在这儿不是，\"米娅说，\"这是习俗，表示你吃得很香。\""
+      ],
+      [
+       "So Leo slurped as loudly as he could. The chef gave him a thumbs-up.",
+       "于是Leo使劲吸溜。厨师对他竖起了大拇指。"
+      ]
+     ],
+     "q": {
+      "q": "Why do people slurp noodles in Japan?",
+      "o": [
+       "To show they're enjoying it",
+       "Because the noodles are hot",
+       "Because they're in a hurry",
+       "Because it's rude to talk"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Contrast: although, however, despite",
+    "en": "All three show contrast. <b>Although + a full sentence</b>. <b>However</b> starts a new sentence, with a comma. <b>Despite + noun / -ing</b>.",
+    "zh": "三个词都表示转折：\"虽然……但是……\"。although + 完整句子；however 放在新句子开头，后面加逗号；despite + 名词 / 动词-ing。注意：英语里 although 后面不能再加 but！",
+    "form": [
+     "<code>Although it was cold, nobody left.</code>",
+     "<code>His bowl was wrong. However, the chef helped.</code>",
+     "<code>Despite the pictures, they had no idea.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "___ the rain, we went for a walk.",
+      "o": [
+       "Despite",
+       "Although",
+       "However",
+       "But"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "___ he was tired, he finished the race.",
+      "o": [
+       "Although",
+       "Despite",
+       "However",
+       "In spite"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "虽然菜单是日文的，我们还是点到了吃的。",
+      "ans": "Although the menu was in Japanese , we ordered food"
+     },
+     {
+      "type": "build",
+      "zh": "尽管排着长队，我们还是等了。",
+      "ans": "Despite the long queue , we waited"
+     }
+    ]
+   },
+   "shadow": [
+    "Although it was cold, nobody left the queue.",
+    "It must be good.",
+    "Isn't that rude?",
+    "It's a custom. It shows you're enjoying it.",
+    "No noodles at all."
+   ],
+   "role": {
+    "scene": "You are at a ramen shop asking a staff member for help with the ticket machine.",
+    "turns": [
+     {
+      "agent": "Irasshaimase! Welcome!",
+      "intent": "说你看不懂机器，请他帮忙",
+      "model": "Hello! Sorry, I can't read the machine. Could you help me?"
+     },
+     {
+      "agent": "Of course. Do you want pork broth or chicken broth?",
+      "intent": "说要猪骨汤底",
+      "model": "Pork broth, please."
+     },
+     {
+      "agent": "Any extra toppings?",
+      "intent": "说加一个溏心蛋",
+      "model": "Yes, one soft egg, please."
+     },
+     {
+      "agent": "Press this button, then this one.",
+      "intent": "道谢，问坐在哪里",
+      "model": "Thank you. Where should I sit?"
+     },
+     {
+      "agent": "At the counter, please. Give your ticket to the chef.",
+      "intent": "说好的，谢谢帮忙",
+      "model": "OK, great. Thanks for your help!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "The Onsen Rules",
+   "emoji": "♨️",
+   "place": "A hot spring in Hakone",
+   "teaser": "A traditional Japanese hot spring with snowy mountain views, and a very long list of rules.",
+   "next": "Next: Tomorrow at This Time — Mia and Leo plan their biggest day trip: Mount Fuji.",
+   "words": [
+    {
+     "w": "etiquette",
+     "ipa": "/ˈetɪket/",
+     "pos": "n.",
+     "zh": "礼仪；规矩",
+     "ex": "Onsen etiquette is very important.",
+     "exzh": "温泉礼仪很重要。"
+    },
+    {
+     "w": "tattoo",
+     "ipa": "/tæˈtuː/",
+     "pos": "n.",
+     "zh": "文身",
+     "ex": "Some onsens don't allow tattoos.",
+     "exzh": "有些温泉不允许有文身的人进入。"
+    },
+    {
+     "w": "towel",
+     "ipa": "/ˈtaʊəl/",
+     "pos": "n.",
+     "zh": "毛巾",
+     "ex": "Don't put your towel in the water.",
+     "exzh": "别把毛巾放进水里。"
+    },
+    {
+     "w": "rinse",
+     "ipa": "/rɪns/",
+     "pos": "v.",
+     "zh": "冲洗",
+     "ex": "Rinse your body before you get in.",
+     "exzh": "进去之前先把身体冲洗干净。"
+    },
+    {
+     "w": "strict",
+     "ipa": "/strɪkt/",
+     "pos": "adj.",
+     "zh": "严格的",
+     "ex": "The rules here are very strict.",
+     "exzh": "这里的规矩很严格。"
+    },
+    {
+     "w": "embarrassed",
+     "ipa": "/ɪmˈbærəst/",
+     "pos": "adj.",
+     "zh": "难为情的；尴尬的",
+     "ex": "I was so embarrassed!",
+     "exzh": "我太难为情了！"
+    },
+    {
+     "w": "public",
+     "ipa": "/ˈpʌblɪk/",
+     "pos": "adj.",
+     "zh": "公共的",
+     "ex": "This is a public bath.",
+     "exzh": "这是公共浴池。"
+    },
+    {
+     "w": "soak",
+     "ipa": "/soʊk/",
+     "pos": "v.",
+     "zh": "浸泡",
+     "ex": "Soak in the hot water for ten minutes.",
+     "exzh": "在热水里泡十分钟。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Thursday, they took a train to Hakone to try a traditional onsen, a Japanese hot spring.",
+       "周四，他们坐火车去箱根体验传统的温泉。"
+      ],
+      [
+       "At the entrance, there was a long list of rules in English. Leo read them out loud.",
+       "入口处有一长串英文规定。Leo大声念了出来。"
+      ],
+      [
+       "\"Rinse your body before you get in. Don't put your towel in the water. No swimming. No phones.\"",
+       "\"进去前先冲洗身体。毛巾不要放进水里。禁止游泳。禁止使用手机。\""
+      ]
+     ],
+     "q": {
+      "q": "What do you have to do before you get in?",
+      "o": [
+       "Rinse your body",
+       "Take a photo",
+       "Put on a swimsuit",
+       "Drink some water"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"The etiquette is quite strict,\" said the lady at the desk. \"Also, do you have any tattoos?\"",
+       "\"这里的规矩挺严格的，\"前台的女士说，\"另外，你们有文身吗？\""
+      ],
+      [
+       "Leo looked worried. He had a small fish tattoo on his arm, a birthday present from his brother.",
+       "Leo看起来有点担心。他胳膊上有个小小的鱼形文身，是他哥哥送的生日礼物。"
+      ],
+      [
+       "The lady smiled and gave him a large plaster. \"No problem. Just cover it, please.\"",
+       "那位女士笑了笑，给了他一张大创可贴。\"没问题，盖住就好。\""
+      ]
+     ],
+     "q": {
+      "q": "What did Leo have to do about his tattoo?",
+      "o": [
+       "Cover it with a plaster",
+       "Leave the onsen",
+       "Pay extra",
+       "Nothing at all"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The men's and women's baths were separate. Mia went in alone and followed every rule carefully.",
+       "男汤和女汤是分开的。米娅一个人进去，小心翼翼地遵守每一条规定。"
+      ],
+      [
+       "Then she realised she had walked into the public bath still wearing her slippers.",
+       "然后她发现自己穿着拖鞋就走进了公共浴池。"
+      ],
+      [
+       "An old lady pointed at her feet. Mia said sorry, went red and ran out. She had never been so embarrassed.",
+       "一位老奶奶指了指她的脚。米娅连声道歉，脸通红地跑了出去。她从没这么难为情过。"
+      ]
+     ],
+     "q": {
+      "q": "Why was Mia embarrassed?",
+      "o": [
+       "She wore her slippers into the bath",
+       "She forgot her towel",
+       "She took a photo",
+       "She fell into the water"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "When she came back without slippers, the old lady laughed and waved her over.",
+       "等她光着脚回来，老奶奶笑着招手让她过去。"
+      ],
+      [
+       "They soaked in the hot water together, looking at the snowy mountains.",
+       "她们一起泡在热水里，望着雪山。"
+      ],
+      [
+       "Afterwards, Leo asked how it was. \"Perfect,\" said Mia. \"But I'm not talking about the slippers.\"",
+       "之后Leo问她怎么样。\"完美，\"米娅说，\"不过拖鞋的事我不想提。\""
+      ]
+     ],
+     "q": {
+      "q": "How did the old lady react when Mia came back?",
+      "o": [
+       "She laughed and waved her over",
+       "She was angry",
+       "She left",
+       "She called the staff"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Verb + preposition: worry about, depend on…",
+    "en": "Many verbs always go with the same preposition: <b>apologise for</b>, <b>listen to</b>, <b>depend on</b>, <b>worry about</b>, <b>wait for</b>. Learn the verb and the preposition together.",
+    "zh": "很多动词后面要跟固定的介词：apologise for（为……道歉）、listen to、depend on、worry about、wait for。动词和介词要一起记。介词后面接名词或动词-ing。",
+    "form": [
+     "<code>She apologised for wearing her slippers.</code>",
+     "<code>Don't worry about it.</code>",
+     "<code>It depends on the weather.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I'm sorry. I apologise ___ being late.",
+      "o": [
+       "for",
+       "to",
+       "about",
+       "on"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Our plans depend ___ the weather.",
+      "o": [
+       "on",
+       "of",
+       "for",
+       "at"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "别担心你的文身。",
+      "ans": "Don't worry about your tattoo"
+     },
+     {
+      "type": "build",
+      "zh": "我们在等下一班火车。",
+      "ans": "We are waiting for the next train"
+     }
+    ]
+   },
+   "shadow": [
+    "Rinse your body before you get in.",
+    "Don't put your towel in the water.",
+    "The etiquette is quite strict.",
+    "No problem. Just cover it, please.",
+    "But I'm not talking about the slippers."
+   ],
+   "role": {
+    "scene": "You are at the front desk of an onsen, asking about the rules.",
+    "turns": [
+     {
+      "agent": "Welcome! Is this your first time at an onsen?",
+      "intent": "说是第一次，问有什么规矩",
+      "model": "Yes, it's our first time. What are the rules?"
+     },
+     {
+      "agent": "First, rinse your body before you get in the water.",
+      "intent": "问毛巾能不能带进水里",
+      "model": "Can we take our towels into the water?"
+     },
+     {
+      "agent": "No, please keep your towel out of the water.",
+      "intent": "说你朋友有个小文身，问可不可以",
+      "model": "My friend has a small tattoo. Is that OK?"
+     },
+     {
+      "agent": "If it's small, you can cover it with this plaster.",
+      "intent": "问可以泡多久",
+      "model": "Great. How long can we stay in the water?"
+     },
+     {
+      "agent": "As long as you like, but drink some water afterwards.",
+      "intent": "道谢",
+      "model": "Perfect. Thank you for explaining!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "Tomorrow at This Time",
+   "emoji": "🗻",
+   "place": "Lake Kawaguchi, near Mount Fuji",
+   "teaser": "Leo has planned the perfect day trip to Mount Fuji, down to the minute.",
+   "next": "Next: Almost Said It — the trip is nearly over, and Leo still hasn't asked his question.",
+   "words": [
+    {
+     "w": "itinerary",
+     "ipa": "/aɪˈtɪnəreri/",
+     "pos": "n.",
+     "zh": "行程（表）",
+     "ex": "Let me check our itinerary.",
+     "exzh": "我看一下我们的行程。"
+    },
+    {
+     "w": "departure",
+     "ipa": "/dɪˈpɑːrtʃər/",
+     "pos": "n.",
+     "zh": "出发；离开",
+     "ex": "Our departure time is 6:30 a.m.",
+     "exzh": "我们的出发时间是早上六点半。"
+    },
+    {
+     "w": "timetable",
+     "ipa": "/ˈtaɪmteɪbl/",
+     "pos": "n.",
+     "zh": "时刻表",
+     "ex": "Check the bus timetable first.",
+     "exzh": "先看看巴士时刻表。"
+    },
+    {
+     "w": "scenery",
+     "ipa": "/ˈsiːnəri/",
+     "pos": "n.",
+     "zh": "风景",
+     "ex": "The scenery is amazing.",
+     "exzh": "风景太美了。"
+    },
+    {
+     "w": "sunrise",
+     "ipa": "/ˈsʌnraɪz/",
+     "pos": "n.",
+     "zh": "日出",
+     "ex": "We got up early to see the sunrise.",
+     "exzh": "我们早起看日出。"
+    },
+    {
+     "w": "check out",
+     "ipa": "/tʃek aʊt/",
+     "pos": "phr.",
+     "zh": "退房",
+     "ex": "We need to check out by eleven.",
+     "exzh": "我们得在十一点前退房。"
+    },
+    {
+     "w": "postcard",
+     "ipa": "/ˈpoʊstkɑːrd/",
+     "pos": "n.",
+     "zh": "明信片",
+     "ex": "I'll send you a postcard.",
+     "exzh": "我会给你寄明信片。"
+    },
+    {
+     "w": "snow-capped",
+     "ipa": "/ˈsnoʊ kæpt/",
+     "pos": "adj.",
+     "zh": "山顶积雪的",
+     "ex": "Look at that snow-capped mountain!",
+     "exzh": "看那座山顶积雪的山！"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Friday night, Leo spread a map on the hotel table. \"Tomorrow is our big day. Mount Fuji.\"",
+       "周五晚上，Leo在酒店桌上铺开一张地图。\"明天是我们的大日子，富士山。\""
+      ],
+      [
+       "He had made a whole itinerary. Departure: 6:15. Bus: 6:40. Lake Kawaguchi: 9:00.",
+       "他做了一整份行程。出发：6:15。巴士：6:40。河口湖：9:00。"
+      ],
+      [
+       "\"You made a timetable for our holiday?\" Mia laughed.",
+       "\"你给我们的假期做了个时刻表？\"米娅笑了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo make for the trip?",
+      "o": [
+       "A detailed itinerary",
+       "A video",
+       "A restaurant booking",
+       "A list of souvenirs"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Think about it,\" he said. \"This time tomorrow, we'll be sitting by the lake. We'll be looking at Fuji.\"",
+       "\"你想想，\"他说，\"明天这个时候，我们会坐在湖边，看着富士山。\""
+      ],
+      [
+       "\"And by lunchtime, we'll have taken a hundred photos,\" Mia added.",
+       "\"到午饭时，我们已经拍了一百张照片了，\"米娅补充道。"
+      ],
+      [
+       "\"Two hundred,\" said Leo.",
+       "\"两百张，\"Leo说。"
+      ]
+     ],
+     "q": {
+      "q": "What will they be doing this time tomorrow?",
+      "o": [
+       "Sitting by the lake, looking at Fuji",
+       "Flying home",
+       "Sleeping in the hotel",
+       "Shopping in Tokyo"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The next morning, they had to check out early. The sky was still dark.",
+       "第二天早上，他们得提前退房。天还是黑的。"
+      ],
+      [
+       "On the bus, Mia fell asleep on Leo's shoulder. He didn't move for two hours.",
+       "在巴士上，米娅靠在Leo肩上睡着了。他两个小时一动没动。"
+      ],
+      [
+       "When she woke up, the sunrise was turning the snow-capped mountain pink.",
+       "等她醒来时，日出正把雪山染成粉红色。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia see when she woke up?",
+      "o": [
+       "The sunrise turning the mountain pink",
+       "Heavy rain",
+       "A traffic jam",
+       "Leo asleep"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The scenery was even better than the photos. They sat by the lake for a long time without saying much.",
+       "风景比照片还要美。他们在湖边坐了很久，没怎么说话。"
+      ],
+      [
+       "Mia bought a postcard and wrote it to herself: \"Remember this day.\"",
+       "米娅买了一张明信片，写给自己：\"记住这一天。\""
+      ],
+      [
+       "Leo looked at the mountain, then at Mia, and took a deep breath. But then the bus came.",
+       "Leo看着山，又看了看米娅，深吸了一口气。但这时巴士来了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia write on the postcard?",
+      "o": [
+       "Remember this day",
+       "I miss you",
+       "Wish you were here",
+       "See you soon"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Future continuous and future perfect",
+    "en": "<b>will be + -ing</b>: an action in progress at a future time. <b>will have + past participle</b>: an action finished before a future time (often with <b>by</b>).",
+    "zh": "将来进行时 will be + -ing：将来某个时刻正在做的事。将来完成时 will have + 过去分词：到将来某个时间点之前已经完成的事（常和 by 连用）。",
+    "form": [
+     "<code>This time tomorrow, we'll be sitting by the lake.</code>",
+     "<code>By lunchtime, we'll have taken a hundred photos.</code>",
+     "<code>By next year, I'll have learned 2,000 words.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "Don't call at eight. I ___ dinner then.",
+      "o": [
+       "will be having",
+       "will have had",
+       "have",
+       "had"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "By Friday, we ___ all the work.",
+      "o": [
+       "will have finished",
+       "will be finish",
+       "finish",
+       "finished"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "明天这个时候我们会正在爬山。",
+      "ans": "This time tomorrow we will be climbing the mountain"
+     },
+     {
+      "type": "build",
+      "zh": "到十点我们就已经退好房了。",
+      "ans": "We will have checked out by ten"
+     }
+    ]
+   },
+   "shadow": [
+    "Tomorrow is our big day.",
+    "You made a timetable for our holiday?",
+    "This time tomorrow, we'll be sitting by the lake.",
+    "By lunchtime, we'll have taken a hundred photos.",
+    "Remember this day."
+   ],
+   "role": {
+    "scene": "You are at the hotel front desk the night before a day trip.",
+    "turns": [
+     {
+      "agent": "Good evening. How can I help?",
+      "intent": "说你们明早要早点退房",
+      "model": "Good evening. We need to check out early tomorrow."
+     },
+     {
+      "agent": "What time is your departure?",
+      "intent": "说早上六点十五分",
+      "model": "At six fifteen in the morning."
+     },
+     {
+      "agent": "No problem. Can I help with anything else?",
+      "intent": "问有没有去富士山的巴士时刻表",
+      "model": "Do you have a bus timetable for Mount Fuji?"
+     },
+     {
+      "agent": "Here you are. The first bus leaves at 6:40.",
+      "intent": "问坐哪一边风景最好",
+      "model": "Thank you. Which side of the bus has the best scenery?"
+     },
+     {
+      "agent": "The left side. You'll see the mountain at sunrise.",
+      "intent": "说太好了，谢谢",
+      "model": "Wonderful. Thanks so much!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "title": "Almost Said It",
+   "emoji": "🏮",
+   "place": "A lantern street at night",
+   "teaser": "The trip is almost over, and Leo still hasn't asked his question. Who will be brave first?",
+   "next": "Next: The Question — the last episode of the month. Sunrise at the shrine…",
+   "words": [
+    {
+     "w": "hesitate",
+     "ipa": "/ˈhezɪteɪt/",
+     "pos": "v.",
+     "zh": "犹豫",
+     "ex": "Don't hesitate to ask me.",
+     "exzh": "有问题尽管问我，别犹豫。"
+    },
+    {
+     "w": "courage",
+     "ipa": "/ˈkɜːrɪdʒ/",
+     "pos": "n.",
+     "zh": "勇气",
+     "ex": "It takes courage to tell the truth.",
+     "exzh": "说实话需要勇气。"
+    },
+    {
+     "w": "admit",
+     "ipa": "/ədˈmɪt/",
+     "pos": "v.",
+     "zh": "承认",
+     "ex": "He admitted that he was nervous.",
+     "exzh": "他承认自己很紧张。"
+    },
+    {
+     "w": "feelings",
+     "ipa": "/ˈfiːlɪŋz/",
+     "pos": "n.",
+     "zh": "感情；感受",
+     "ex": "I don't want to hurt his feelings.",
+     "exzh": "我不想伤害他的感情。"
+    },
+    {
+     "w": "sincere",
+     "ipa": "/sɪnˈsɪr/",
+     "pos": "adj.",
+     "zh": "真诚的",
+     "ex": "Thank you for your sincere words.",
+     "exzh": "谢谢你真诚的话。"
+    },
+    {
+     "w": "chance",
+     "ipa": "/tʃæns/",
+     "pos": "n.",
+     "zh": "机会",
+     "ex": "This is your last chance!",
+     "exzh": "这是你最后的机会了！"
+    },
+    {
+     "w": "emotional",
+     "ipa": "/ɪˈmoʊʃənl/",
+     "pos": "adj.",
+     "zh": "动情的；情绪激动的",
+     "ex": "She got a bit emotional at the airport.",
+     "exzh": "她在机场有点动情。"
+    },
+    {
+     "w": "blush",
+     "ipa": "/blʌʃ/",
+     "pos": "v.",
+     "zh": "脸红",
+     "ex": "He blushed when she smiled at him.",
+     "exzh": "她对他笑的时候，他脸红了。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "That night, they walked through a small street full of red lanterns.",
+       "那天晚上，他们走过一条挂满红灯笼的小街。"
+      ],
+      [
+       "Leo was quiet. Twice he started to say something, then hesitated and talked about the weather instead.",
+       "Leo很安静。他两次想说什么，又犹豫了，转而聊起了天气。"
+      ],
+      [
+       "Mia noticed. \"You've talked about the weather four times today,\" she said.",
+       "米娅注意到了。\"你今天已经聊了四次天气了，\"她说。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo keep doing?",
+      "o": [
+       "Starting to say something, then talking about the weather",
+       "Taking photos",
+       "Looking at his phone",
+       "Eating snacks"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Back at the hotel, Leo called his brother.",
+       "回到酒店，Leo给他哥哥打了电话。"
+      ],
+      [
+       "\"I should have said it at the lake,\" he admitted. \"It was the perfect moment, and I missed it.\"",
+       "\"我应该在湖边说的，\"他承认道，\"那是最完美的时刻，我错过了。\""
+      ],
+      [
+       "\"You could have said it on the bus, or at dinner, or tonight,\" his brother said. \"What are you waiting for?\"",
+       "\"你本可以在巴士上说，或者吃晚饭时说，或者今晚说，\"他哥哥说，\"你还在等什么？\""
+      ]
+     ],
+     "q": {
+      "q": "Where does Leo think he should have said it?",
+      "o": [
+       "At the lake",
+       "On the bus",
+       "At the airport",
+       "In Bangkok"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "In the next room, Mia was on the phone with Grandma.",
+       "隔壁房间，米娅正在跟外婆打电话。"
+      ],
+      [
+       "\"He keeps almost saying something,\" Mia said. \"Maybe I should say it first.\"",
+       "\"他总是差点说出口，\"米娅说，\"也许我应该先说。\""
+      ],
+      [
+       "Grandma laughed. \"In my day, I waited two years for your grandfather. Don't wait two years.\"",
+       "外婆笑了。\"我们那时候，我等了你外公两年。你可别等两年。\""
+      ]
+     ],
+     "q": {
+      "q": "How long did Grandma wait for Mia's grandfather?",
+      "o": [
+       "Two years",
+       "Two weeks",
+       "Two months",
+       "Ten years"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Leo sat on his bed and wrote a message: \"Can we meet at the shrine tomorrow at sunrise? I have something sincere to say.\"",
+       "Leo坐在床上写了一条消息：\"明天日出时能在神社见面吗？我有一些真心话想说。\""
+      ],
+      [
+       "He read it ten times. Then, with all his courage, he pressed send.",
+       "他读了十遍。然后，鼓起全部的勇气，按下了发送。"
+      ],
+      [
+       "Next door, Mia's phone buzzed. She read the message and blushed.",
+       "隔壁，米娅的手机震了一下。她看了消息，脸红了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Leo ask in his message?",
+      "o": [
+       "To meet at the shrine at sunrise",
+       "To go home early",
+       "To have dinner together",
+       "To call his brother"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Regrets: should have / could have done",
+    "en": "Use <b>should have + past participle</b> for a past mistake or regret. Use <b>could have + past participle</b> for a past chance that you didn't take.",
+    "zh": "should have + 过去分词：本应该做（但没做），表示后悔或批评。could have + 过去分词：本来可以做（但没做），表示错过的机会。",
+    "form": [
+     "<code>I should have said it at the lake.</code> (but I didn't)",
+     "<code>You could have said it at dinner.</code> (it was possible)",
+     "<code>I shouldn't have eaten so much.</code> (but I did)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "We missed the bus. We ___ left earlier.",
+      "o": [
+       "should have",
+       "should",
+       "must",
+       "should had"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Why did you walk? You ___ taken a taxi.",
+      "o": [
+       "could have",
+       "could",
+       "can have",
+       "could had"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我昨天应该给你打电话的。",
+      "ans": "I should have called you yesterday"
+     },
+     {
+      "type": "build",
+      "zh": "我们本来可以早点到的。",
+      "ans": "We could have arrived earlier"
+     }
+    ]
+   },
+   "shadow": [
+    "You've talked about the weather four times today.",
+    "I should have said it at the lake.",
+    "What are you waiting for?",
+    "Maybe I should say it first.",
+    "Don't wait two years."
+   ],
+   "role": {
+    "scene": "Your friend missed his chance to say something important. Give him some advice.",
+    "turns": [
+     {
+      "agent": "I missed my chance today. I feel terrible.",
+      "intent": "问发生了什么",
+      "model": "Oh no. What happened?"
+     },
+     {
+      "agent": "I wanted to tell her how I feel, but I hesitated.",
+      "intent": "安慰他，说没关系，还会有机会",
+      "model": "It's OK. You'll have another chance."
+     },
+     {
+      "agent": "I should have said it this afternoon.",
+      "intent": "说别再想过去了，想想明天",
+      "model": "Stop thinking about what you should have done. Think about tomorrow."
+     },
+     {
+      "agent": "You're right. But I'm so nervous.",
+      "intent": "说要真诚，只需要一点勇气",
+      "model": "Just be sincere. You only need a little courage."
+     },
+     {
+      "agent": "Thanks. I'll send her a message now.",
+      "intent": "鼓励他，祝他好运",
+      "model": "Go for it! Good luck!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "title": "The Question",
+   "emoji": "💌",
+   "place": "A shrine at sunrise",
+   "review": true,
+   "teaser": "The last episode of the month. Sunrise at the shrine, an old sign, and one very important question.",
+   "next": "Month 1 complete! 🎉 你已经学了 192 个单词。告诉 Yuxuan 你这个月的感受吧！",
+   "words": [
+    {
+     "w": "confusing",
+     "ipa": "/kənˈfjuːzɪŋ/",
+     "pos": "adj.",
+     "zh": "令人困惑的",
+     "ex": "The station map is very confusing.",
+     "exzh": "车站地图很难看懂。"
+    },
+    {
+     "w": "eventually",
+     "ipa": "/ɪˈventʃuəli/",
+     "pos": "adv.",
+     "zh": "最终；终于",
+     "ex": "We eventually found the hotel.",
+     "exzh": "我们最终找到了酒店。"
+    },
+    {
+     "w": "trim",
+     "ipa": "/trɪm/",
+     "pos": "n./v.",
+     "zh": "修剪",
+     "ex": "Just a trim, please.",
+     "exzh": "修一下就好。"
+    },
+    {
+     "w": "queue",
+     "ipa": "/kjuː/",
+     "pos": "n./v.",
+     "zh": "队伍；排队",
+     "ex": "There was a long queue outside.",
+     "exzh": "外面排着长队。"
+    },
+    {
+     "w": "etiquette",
+     "ipa": "/ˈetɪket/",
+     "pos": "n.",
+     "zh": "礼仪；规矩",
+     "ex": "Onsen etiquette is very important.",
+     "exzh": "温泉礼仪很重要。"
+    },
+    {
+     "w": "itinerary",
+     "ipa": "/aɪˈtɪnəreri/",
+     "pos": "n.",
+     "zh": "行程（表）",
+     "ex": "Let me check our itinerary.",
+     "exzh": "我看一下我们的行程。"
+    },
+    {
+     "w": "courage",
+     "ipa": "/ˈkɜːrɪdʒ/",
+     "pos": "n.",
+     "zh": "勇气",
+     "ex": "It takes courage to tell the truth.",
+     "exzh": "说实话需要勇气。"
+    },
+    {
+     "w": "hesitate",
+     "ipa": "/ˈhezɪteɪt/",
+     "pos": "v.",
+     "zh": "犹豫",
+     "ex": "Don't hesitate to ask me.",
+     "exzh": "有问题尽管问我，别犹豫。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "At sunrise, Mia walked to the small shrine near the hotel. Leo was already there, with his old sign under his arm.",
+       "日出时，米娅走到酒店附近的小神社。Leo已经在那儿了，胳膊下夹着那块旧牌子。"
+      ],
+      [
+       "\"You're early,\" she said. \"So are you,\" he said. Neither of them had slept much.",
+       "\"你来得真早，\"她说。\"你也是，\"他说。两个人都没怎么睡。"
+      ]
+     ],
+     "q": {
+      "q": "Who arrived at the shrine first?",
+      "o": [
+       "Leo",
+       "Mia",
+       "They arrived together",
+       "Neither of them came"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "He didn't hesitate this time. \"I make an itinerary for everything in my life. But not for this.\"",
+       "这一次他没有犹豫。\"我给生活里的每件事都做行程表。但这件事没有。\""
+      ],
+      [
+       "\"Since Bangkok, nothing has been confusing. Not the airport, not the metro, not even the giant cat.\"",
+       "\"从曼谷开始，一切都不再让我困惑。机场不会，地铁不会，连那只巨型猫也不会。\""
+      ],
+      [
+       "\"It was always easy, because you were there.\"",
+       "\"一切都很简单，因为有你在。\""
+      ]
+     ],
+     "q": {
+      "q": "What does Leo say made everything easy?",
+      "o": [
+       "Mia being there",
+       "Good planning",
+       "His phone",
+       "Good maps"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "He turned the sign around. On the back, he had written: \"MIA, WILL YOU BE MY GIRLFRIEND?\"",
+       "他把牌子翻了过来。背面写着：\"MIA，你愿意做我女朋友吗？\""
+      ],
+      [
+       "Mia laughed and cried at the same time. \"It took you three countries and a lot of courage.\"",
+       "米娅又哭又笑。\"你可是用了三个国家和好多勇气。\""
+      ],
+      [
+       "\"I know,\" he said. \"I really like you.\" \"So do I,\" she said. Then she laughed. \"I mean, I really like you too.\"",
+       "\"我知道，\"他说，\"我真的很喜欢你。\"\"我也是，\"她说。然后她笑了，\"我是说，我也真的很喜欢你。\""
+      ]
+     ],
+     "q": {
+      "q": "What was written on the back of the sign?",
+      "o": [
+       "MIA, WILL YOU BE MY GIRLFRIEND?",
+       "LEO (THE FISH)",
+       "REMEMBER THIS DAY",
+       "WELCOME TO TOKYO"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Later, they had to queue for an hour for breakfast, and Mia's fringe still needed a trim. Neither of them cared.",
+       "后来，他们排了一个小时队才吃上早饭，米娅的刘海也还需要修一修。他们俩都不在乎。"
+      ],
+      [
+       "On the plane home, Mia took out her notebook and wrote down every new word from the trip, even \"etiquette\".",
+       "回家的飞机上，米娅拿出本子，把这趟旅行学到的每个新单词都写了下来，连\"etiquette\"也写上了。"
+      ],
+      [
+       "Eventually, she wrote one more line: \"To be continued.\"",
+       "最后，她又写了一行：\"未完待续。\""
+      ]
+     ],
+     "q": {
+      "q": "What did Mia write at the end of her notebook?",
+      "o": [
+       "To be continued",
+       "The end",
+       "I miss Tokyo",
+       "See you in Bangkok"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Agreeing: So do I / Neither do I",
+    "en": "To agree with a <b>positive</b> sentence, use <b>So + helping verb + I</b>. To agree with a <b>negative</b> sentence, use <b>Neither + helping verb + I</b>. Use the same helping verb as the other person.",
+    "zh": "附和别人：对方说肯定句，用 So + 助动词 + I（我也是）；对方说否定句，用 Neither + 助动词 + I（我也不）。助动词要和对方的句子一致。",
+    "form": [
+     "<code>\"I really like you.\" — \"So do I.\"</code>",
+     "<code>\"I didn't sleep much.\" — \"Neither did I.\"</code>",
+     "<code>\"I'm hungry.\" — \"So am I.\"</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "\"I love ramen.\" — \"___\"",
+      "o": [
+       "So do I.",
+       "Neither do I.",
+       "So am I.",
+       "I do so."
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "\"I can't speak Japanese.\" — \"___\"",
+      "o": [
+       "Neither can I.",
+       "So can I.",
+       "Neither do I.",
+       "So can't I."
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我今天很累，Leo也是。",
+      "ans": "I am very tired today and so is Leo"
+     },
+     {
+      "type": "build",
+      "zh": "米娅不喜欢排队，Leo也不喜欢。",
+      "ans": "Mia doesn't like queues and neither does Leo"
+     }
+    ]
+   },
+   "shadow": [
+    "You're early. — So are you.",
+    "I make an itinerary for everything in my life. But not for this.",
+    "It was always easy, because you were there.",
+    "It took you three countries and a lot of courage.",
+    "To be continued."
+   ],
+   "role": {
+    "scene": "On the plane home, you chat with the person next to you about your trip.",
+    "turns": [
+     {
+      "agent": "Hi! Was this your first time in Japan?",
+      "intent": "说是第一次",
+      "model": "Yes, it was my first time."
+     },
+     {
+      "agent": "Mine too! I loved the food.",
+      "intent": "附和：我也是，拉面太好吃了",
+      "model": "So did I! The ramen was amazing."
+     },
+     {
+      "agent": "I didn't understand the ticket machines at all.",
+      "intent": "附和：我也看不懂",
+      "model": "Neither did I! I pressed the wrong button."
+     },
+     {
+      "agent": "Would you come back?",
+      "intent": "说一定会，但下次要做个更好的行程",
+      "model": "Definitely. But next time I'll plan a better itinerary."
+     },
+     {
+      "agent": "Ha! What was your favourite moment?",
+      "intent": "说最喜欢在神社看日出",
+      "model": "My favourite moment was the sunrise at the shrine."
+     }
+    ]
+   }
+  }
+ ]
+}

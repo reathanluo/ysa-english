@@ -44,8 +44,19 @@ The site is now live at `https://ysa-english.pages.dev` (the exact address is pr
 ## Updating
 
 - **Change code or content:** edit the files, then run `npm run deploy`.
-- **Add a new week:** add `public/content/week2.json` (same shape as `week1.json`), list it in `public/content/index.json`, then run `npm run deploy`. Progress carries over automatically.
+- **Add a new week:** write `content-src/weekN.js` (copy the format of `week2.js`), then run `node scripts/build-week.js N` to create `public/content/weekN.json` and list it in `index.json`. Run `node scripts/validate.js` to check that no word, title, sentence or grammar topic repeats, then `npm run deploy`. Progress carries over automatically.
 - **Change the database:** add a new file in `migrations/` (for example `0002_xxx.sql`), then run `npm run db:remote`.
+
+## Content so far
+
+| Week | Story | Episodes |
+|---|---|---|
+| 1 | Mia in Bangkok | Flight Delayed · The Wrong Coffee · Lost Phone in a Taxi · Hotel Room Mix-up · The Neighbour's Cat · Rain Ruins the Plan · The Way Home |
+| 2 | Back in Shanghai | Monday Again · Apartment Hunting · A Cold That Won't Go Away · Trying Something New · Grandma's Recipe · The Video Call · Getting Ready |
+| 3 | Leo in Shanghai | Welcome to Shanghai · Too Much Food · The Mystery Bag · Bargain Hunting · The Bund at Night · Meeting the Family · The Last Night |
+| 4 | Tokyo Together | Lost in Shinjuku · A New Haircut · The Ramen Machine · The Onsen Rules · Tomorrow at This Time · Almost Said It · The Question |
+
+Total: 28 episodes and 192 new words, with no word taught twice. Day 7 of each week is a review episode that brings back 8 of that week's words on purpose.
 
 ## Run it on your Mac
 
