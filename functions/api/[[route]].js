@@ -127,7 +127,7 @@ const routes = {
     const [owner, words, lessons, days, mistakes, settings, feedback, reviewStats] = await env.DB.batch([
       env.DB.prepare("SELECT id, username, role, created_at FROM users WHERE id = ?").bind(uid),
       env.DB.prepare("SELECT word, stage, due, first_learned, lapses FROM words WHERE user_id = ? ORDER BY first_learned, word").bind(uid),
-      env.DB.prepare("SELECT week, day_id, quiz, story, grammar, quiz_n, story_n, grammar_n, day, at FROM lessons WHERE user_id = ? ORDER BY at").bind(uid),
+      env.DB.prepare("SELECT week, day_id, quiz, story, grammar, quiz_n, story_n, grammar_n, speaking, day, at FROM lessons WHERE user_id = ? ORDER BY at").bind(uid),
       env.DB.prepare("SELECT day, lessons, reviews FROM study_days WHERE user_id = ? ORDER BY day").bind(uid),
       env.DB.prepare("SELECT id, week, day_id, kind, prompt, answer, correct, day, fixed FROM mistakes WHERE user_id = ? ORDER BY at DESC LIMIT 300").bind(uid),
       env.DB.prepare("SELECT data FROM settings WHERE user_id = ?").bind(uid),
@@ -211,7 +211,8 @@ const routes = {
 
   async "POST settings"({ env, user, request }) {
     const b = await readBody(request);
-    const data = JSON.stringify(b.data || {}).slice(0, 4000);
+    const data = JSON.stringify(b.data || {});
+    if (data.length > 30000) throw new HttpError(413, "Settings too large");
     await env.DB.prepare("INSERT INTO settings (user_id, data) VALUES (?, ?) ON CONFLICT(user_id) DO UPDATE SET data = excluded.data").bind(user.id, data).run();
     return json({ ok: true });
   },

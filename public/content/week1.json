@@ -226,12 +226,12 @@
      {
       "type": "build",
       "zh": "我的行李被航空公司弄丢了。",
-      "ans": "My suitcase was lost by the airline ."
+      "ans": "My suitcase was lost by the airline"
      },
      {
       "type": "build",
       "zh": "航班又被推迟了。",
-      "ans": "The flight has been delayed again ."
+      "ans": "The flight has been delayed again"
      }
     ]
    },
@@ -497,7 +497,7 @@
      {
       "type": "build",
       "zh": "我想要一杯冰拿铁，谢谢。",
-      "ans": "I'd like an iced latte , please ."
+      "ans": "I'd like an iced latte , please"
      },
      {
       "type": "build",
@@ -756,12 +756,12 @@
      {
       "type": "build",
       "zh": "我下车的时候才发现手机不见了。",
-      "ans": "When I got out , I realized my phone was gone ."
+      "ans": "When I got out , I realized my phone was gone"
      },
      {
       "type": "build",
       "zh": "我给他打电话的时候，司机正在开车。",
-      "ans": "The driver was driving when I called him ."
+      "ans": "The driver was driving when I called him"
      }
     ]
    },
@@ -1019,12 +1019,12 @@
      {
       "type": "build",
       "zh": "我已经付过房费了。",
-      "ans": "I have already paid for the room ."
+      "ans": "I have already paid for the room"
      },
      {
       "type": "build",
       "zh": "我们已经等了一个小时了。",
-      "ans": "We have been waiting for an hour ."
+      "ans": "We have been waiting for an hour"
      }
     ]
    },
@@ -1286,12 +1286,12 @@
      {
       "type": "build",
       "zh": "这就是我找到猫的那个花园。",
-      "ans": "This is the garden where I found the cat ."
+      "ans": "This is the garden where I found the cat"
      },
      {
       "type": "build",
       "zh": "我需要一个能照顾猫的人。",
-      "ans": "I need someone who can take care of the cat ."
+      "ans": "I need someone who can take care of the cat"
      }
     ]
    },
@@ -1545,12 +1545,12 @@
      {
       "type": "build",
       "zh": "如果明天下雨，我们就去看电影。",
-      "ans": "If it rains tomorrow , we will see a movie ."
+      "ans": "If it rains tomorrow , we will see a movie"
      },
      {
       "type": "build",
       "zh": "如果我是你，我会带把伞。",
-      "ans": "If I were you , I would bring an umbrella ."
+      "ans": "If I were you , I would bring an umbrella"
      }
     ]
    },
@@ -1817,12 +1817,12 @@
      {
       "type": "build",
       "zh": "早知道会下雨，我就带伞了。",
-      "ans": "If I had known it would rain , I would have brought an umbrella ."
+      "ans": "If I had known it would rain , I would have brought an umbrella"
      },
      {
       "type": "build",
       "zh": "如果没有那次延误，我们就不会认识了。",
-      "ans": "If there had been no delay , we would never have met ."
+      "ans": "If there had been no delay , we would never have met"
      }
     ]
    },
