@@ -1,0 +1,15 @@
+{
+  "name": "ysa-english",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ysa's English Trip: story-based English lessons with spaced repetition",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "db:local": "wrangler d1 migrations apply ysa-english-db --local",
+    "db:remote": "wrangler d1 migrations apply ysa-english-db --remote",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

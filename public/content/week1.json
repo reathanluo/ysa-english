@@ -1,0 +1,1868 @@
+{
+ "week": 1,
+ "title": "Mia in Bangkok",
+ "days": [
+  {
+   "id": 1,
+   "title": "Flight Delayed",
+   "emoji": "✈️",
+   "place": "Shanghai Pudong Airport",
+   "teaser": "Mia's trip to Bangkok starts with bad news at the airport…",
+   "next": "Next: The Wrong Coffee — Mia lands in Bangkok and orders… something very strange.",
+   "words": [
+    {
+     "w": "delay",
+     "ipa": "/dɪˈleɪ/",
+     "pos": "n./v.",
+     "zh": "延误；推迟",
+     "ex": "Our flight was delayed by two hours.",
+     "exzh": "我们的航班延误了两小时。"
+    },
+    {
+     "w": "boarding pass",
+     "ipa": "/ˈbɔːrdɪŋ pæs/",
+     "pos": "n.",
+     "zh": "登机牌",
+     "ex": "Please show your boarding pass at the gate.",
+     "exzh": "请在登机口出示登机牌。"
+    },
+    {
+     "w": "gate",
+     "ipa": "/ɡeɪt/",
+     "pos": "n.",
+     "zh": "登机口",
+     "ex": "Our flight now leaves from Gate 23.",
+     "exzh": "我们的航班现在从23号登机口出发。"
+    },
+    {
+     "w": "announcement",
+     "ipa": "/əˈnaʊnsmənt/",
+     "pos": "n.",
+     "zh": "广播通知；公告",
+     "ex": "Did you hear the announcement?",
+     "exzh": "你听到广播了吗？"
+    },
+    {
+     "w": "inevitable",
+     "ipa": "/ɪˈnevɪtəbl/",
+     "pos": "adj.",
+     "zh": "不可避免的",
+     "ex": "In winter, some delays are inevitable.",
+     "exzh": "冬天，有些延误是不可避免的。"
+    },
+    {
+     "w": "apologize",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "pos": "v.",
+     "zh": "道歉",
+     "ex": "The staff apologized for the delay.",
+     "exzh": "工作人员为延误道歉。"
+    },
+    {
+     "w": "refund",
+     "ipa": "/ˈriːfʌnd/",
+     "pos": "n./v.",
+     "zh": "退款；退还",
+     "ex": "Can I get a refund for my ticket?",
+     "exzh": "我的票可以退款吗？"
+    },
+    {
+     "w": "luckily",
+     "ipa": "/ˈlʌkɪli/",
+     "pos": "adv.",
+     "zh": "幸运的是；幸好",
+     "ex": "Luckily, the café was still open.",
+     "exzh": "幸好咖啡店还开着。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "\"Attention, please. Flight MU541 to Bangkok has been delayed by two hours.\"",
+       "\"请注意，飞往曼谷的MU541航班延误两小时。\""
+      ],
+      [
+       "Mia looked at her boarding pass and sighed.",
+       "米娅看了看她的登机牌，叹了口气。"
+      ],
+      [
+       "She had planned this trip for six months.",
+       "这次旅行她计划了六个月。"
+      ],
+      [
+       "\"Two hours? Seriously?\" she said to herself.",
+       "\"两个小时？不是吧？\"她自言自语。"
+      ]
+     ],
+     "q": {
+      "q": "How long is the delay?",
+      "o": [
+       "Two hours",
+       "Six hours",
+       "Thirty minutes",
+       "One day"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "A young man next to her laughed.",
+       "她旁边的一个年轻人笑了。"
+      ],
+      [
+       "\"Don't worry. In winter, delays are almost inevitable,\" he said.",
+       "\"别担心，冬天航班延误几乎是不可避免的。\"他说。"
+      ],
+      [
+       "\"I'm Leo, by the way. I'm going to Bangkok too.\"",
+       "\"对了，我叫Leo。我也去曼谷。\""
+      ],
+      [
+       "\"Did they say why?\" Mia asked.",
+       "\"他们说原因了吗？\"米娅问。"
+      ],
+      [
+       "\"The announcement said it's the weather. There's heavy snow in the north.\"",
+       "\"广播说是天气原因，北方在下大雪。\""
+      ]
+     ],
+     "q": {
+      "q": "Why is the flight delayed?",
+      "o": [
+       "Bad weather",
+       "The plane is broken",
+       "The pilot is late",
+       "There are too many passengers"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "An hour later, there was another announcement.",
+       "一个小时后，又有一条广播。"
+      ],
+      [
+       "\"Passengers for flight MU541, please go to Gate 23. Your gate has been changed.\"",
+       "\"MU541航班的乘客请前往23号登机口，登机口已变更。\""
+      ],
+      [
+       "Mia and Leo ran across the airport.",
+       "米娅和Leo穿过机场一路跑。"
+      ],
+      [
+       "At the new gate, a staff member apologized for the delay and gave everyone a meal voucher.",
+       "在新的登机口，一位工作人员为延误道歉，并给每个人发了一张餐券。"
+      ]
+     ],
+     "q": {
+      "q": "What happened at the new gate?",
+      "o": [
+       "The staff apologized and gave out meal vouchers",
+       "Everyone got a refund",
+       "The flight was cancelled",
+       "Mia got a business-class seat"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Should I ask for a refund?\" Mia joked.",
+       "\"我要不要申请退款？\"米娅开玩笑说。"
+      ],
+      [
+       "\"No way. Luckily, the noodle place over there is still open,\" said Leo.",
+       "\"才不要。幸好那边的面馆还开着。\"Leo说。"
+      ],
+      [
+       "\"Free noodles and a new friend,\" Mia smiled. \"Maybe this delay isn't so bad after all.\"",
+       "\"免费的面，还交了个新朋友，\"米娅笑了，\"也许这次延误也没那么糟。\""
+      ]
+     ],
+     "q": {
+      "q": "How does Mia feel at the end?",
+      "o": [
+       "More positive",
+       "Angry",
+       "Tired and wants to go home",
+       "Worried about money"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "The passive: was delayed",
+    "en": "Use the passive when <b>what happened</b> matters more than <b>who did it</b>. We don't care who delayed the flight, only that it happened.",
+    "zh": "被动语态：强调\"发生了什么\"，而不是\"谁做的\"。结构是 be + 过去分词。",
+    "form": [
+     "Active: <code>The airline delayed the flight.</code>",
+     "Passive: <code>The flight was delayed.</code>",
+     "Form: <code>be + past participle</code> → was delayed / has been delayed / is changed"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "Meal vouchers ___ to all passengers.",
+      "o": [
+       "were given",
+       "gave",
+       "were giving",
+       "give"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Our flight ___ because of the snow.",
+      "o": [
+       "was cancelled",
+       "cancelled",
+       "was cancelling",
+       "cancels"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我的行李被航空公司弄丢了。",
+      "ans": "My suitcase was lost by the airline ."
+     },
+     {
+      "type": "build",
+      "zh": "航班又被推迟了。",
+      "ans": "The flight has been delayed again ."
+     }
+    ]
+   },
+   "shadow": [
+    "Flight MU541 has been delayed by two hours.",
+    "In winter, delays are almost inevitable.",
+    "Did they say why?",
+    "Your gate has been changed.",
+    "Maybe this delay isn't so bad after all."
+   ],
+   "role": {
+    "scene": "You are Mia. You go to the service desk to ask about your flight.",
+    "turns": [
+     {
+      "agent": "Hi, how can I help you?",
+      "intent": "问一下MU541航班为什么延误",
+      "model": "Hi, could you tell me why flight MU541 is delayed?"
+     },
+     {
+      "agent": "I'm sorry. It's because of heavy snow in Beijing.",
+      "intent": "表示明白，问大概什么时候能起飞",
+      "model": "I see. Do you know when it will leave?"
+     },
+     {
+      "agent": "We expect it to leave at around three p.m.",
+      "intent": "问能不能改到更早的航班",
+      "model": "Is it possible to change to an earlier flight?"
+     },
+     {
+      "agent": "I'm afraid all the earlier flights are full. But here's a meal voucher.",
+      "intent": "道谢，再问一下餐券在哪里可以用",
+      "model": "Thank you. Where can I use it?"
+     },
+     {
+      "agent": "At any restaurant on this floor. Sorry again for the delay!",
+      "intent": "礼貌地结束对话",
+      "model": "No problem. Have a nice day!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "The Wrong Coffee",
+   "emoji": "☕",
+   "place": "A café in Bangkok",
+   "teaser": "Mia's first morning in Bangkok. She can't read the menu, so she just points at a picture…",
+   "next": "Next: Lost Phone in a Taxi — Mia is in a hurry, and something important goes missing.",
+   "words": [
+    {
+     "w": "order",
+     "ipa": "/ˈɔːrdər/",
+     "pos": "v./n.",
+     "zh": "点（菜/饮料）；订单",
+     "ex": "I ordered coffee, not tea.",
+     "exzh": "我点的是咖啡，不是茶。"
+    },
+    {
+     "w": "replace",
+     "ipa": "/rɪˈpleɪs/",
+     "pos": "v.",
+     "zh": "替换；更换",
+     "ex": "Could you replace it with an iced latte?",
+     "exzh": "能帮我换成冰拿铁吗？"
+    },
+    {
+     "w": "actually",
+     "ipa": "/ˈæktʃuəli/",
+     "pos": "adv.",
+     "zh": "其实；实际上",
+     "ex": "Actually, I think there's been a mistake.",
+     "exzh": "其实，我觉得好像弄错了。"
+    },
+    {
+     "w": "recommend",
+     "ipa": "/ˌrekəˈmend/",
+     "pos": "v.",
+     "zh": "推荐",
+     "ex": "I recommend the coconut coffee.",
+     "exzh": "我推荐椰子咖啡。"
+    },
+    {
+     "w": "mistake",
+     "ipa": "/mɪˈsteɪk/",
+     "pos": "n.",
+     "zh": "错误",
+     "ex": "Sorry, that was my mistake.",
+     "exzh": "对不起，是我弄错了。"
+    },
+    {
+     "w": "appointment",
+     "ipa": "/əˈpɔɪntmənt/",
+     "pos": "n.",
+     "zh": "预约；约定",
+     "ex": "She had an appointment at ten.",
+     "exzh": "她十点有个预约。"
+    },
+    {
+     "w": "politely",
+     "ipa": "/pəˈlaɪtli/",
+     "pos": "adv.",
+     "zh": "礼貌地",
+     "ex": "She asked politely for a new drink.",
+     "exzh": "她礼貌地要求换一杯饮料。"
+    },
+    {
+     "w": "popular",
+     "ipa": "/ˈpɑːpjələr/",
+     "pos": "adj.",
+     "zh": "受欢迎的",
+     "ex": "This drink is very popular here.",
+     "exzh": "这款饮料在这里很受欢迎。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "The next morning, Mia found a small café near her hotel.",
+       "第二天早上，米娅在酒店附近找到一家小咖啡馆。"
+      ],
+      [
+       "The menu was mostly in Thai, so she just pointed at a picture.",
+       "菜单大部分是泰文，所以她就指了指一张图片。"
+      ],
+      [
+       "\"I'd like this one, please. Iced, and not too sweet.\"",
+       "\"请给我这个。要冰的，不要太甜。\""
+      ],
+      [
+       "The waiter smiled and said, \"No problem!\"",
+       "服务员笑着说：\"没问题！\""
+      ]
+     ],
+     "q": {
+      "q": "Why did Mia point at a picture?",
+      "o": [
+       "She couldn't read most of the menu",
+       "She had lost her voice",
+       "The waiter told her to",
+       "She wanted to save time"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Five minutes later, he brought her a tall green drink.",
+       "五分钟后，他端来一杯高高的绿色饮料。"
+      ],
+      [
+       "Mia took a sip. It was extremely sweet.",
+       "米娅喝了一小口，甜得不得了。"
+      ],
+      [
+       "\"Actually, I think there's been a mistake,\" she said politely.",
+       "\"其实，我觉得好像弄错了，\"她礼貌地说。"
+      ],
+      [
+       "\"I ordered coffee, not… whatever this is.\"",
+       "\"我点的是咖啡，不是……这个东西。\""
+      ]
+     ],
+     "q": {
+      "q": "What was wrong with the drink?",
+      "o": [
+       "It wasn't coffee, and it was very sweet",
+       "It was too hot",
+       "It was too small",
+       "It was too expensive"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"Oh, sorry! That's our Thai green tea. It's very popular,\" the waiter said.",
+       "\"哦，对不起！那是我们的泰式绿茶，很受欢迎的。\"服务员说。"
+      ],
+      [
+       "\"Could you replace it with an iced latte, please?\"",
+       "\"能帮我换成冰拿铁吗？\""
+      ],
+      [
+       "\"Of course. But would you like to try one more thing first? I recommend the coconut coffee.\"",
+       "\"当然。不过你要不要先再试一样？我推荐椰子咖啡。\""
+      ],
+      [
+       "Mia laughed. \"Why not? I'm on holiday.\"",
+       "米娅笑了：\"为什么不呢？我在度假嘛。\""
+      ]
+     ],
+     "q": {
+      "q": "What did the waiter recommend?",
+      "o": [
+       "Coconut coffee",
+       "Thai green tea",
+       "A hot latte",
+       "Milk tea"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The coconut coffee was perfect.",
+       "椰子咖啡好喝极了。"
+      ],
+      [
+       "She sent a photo to Leo: \"Found the best coffee in Bangkok!\"",
+       "她给Leo发了张照片：\"找到了曼谷最好喝的咖啡！\""
+      ],
+      [
+       "Then she looked at the time. She had an appointment at the hotel spa at ten.",
+       "然后她看了看时间。她十点在酒店水疗中心有个预约。"
+      ],
+      [
+       "It was already 9:55.",
+       "已经9:55了。"
+      ]
+     ],
+     "q": {
+      "q": "Why does Mia need to hurry?",
+      "o": [
+       "She has a spa appointment at ten",
+       "The café is closing",
+       "Leo is waiting for her",
+       "It's going to rain"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Polite requests: Could you…?",
+    "en": "To ask for something politely, use <b>Could you + verb</b>, <b>Would you mind + verb-ing</b>, or <b>I'd like…</b>. They sound much softer than \"Give me…\".",
+    "zh": "礼貌请求：Could you + 动词原形；Would you mind + 动词-ing（你介意……吗）；I'd like…（我想要……）。比直接说 Give me 礼貌得多。",
+    "form": [
+     "<code>Could you replace it, please?</code>",
+     "<code>Would you mind waiting a minute?</code>",
+     "<code>I'd like an iced latte, please.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "___ you bring me a new one, please?",
+      "o": [
+       "Could",
+       "Must",
+       "Should",
+       "Have"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Would you mind ___ the music down?",
+      "o": [
+       "turning",
+       "to turn",
+       "turn",
+       "turned"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我想要一杯冰拿铁，谢谢。",
+      "ans": "I'd like an iced latte , please ."
+     },
+     {
+      "type": "build",
+      "zh": "你能推荐点什么吗？",
+      "ans": "Could you recommend something ?"
+     }
+    ]
+   },
+   "shadow": [
+    "I'd like this one, please. Iced, and not too sweet.",
+    "Actually, I think there's been a mistake.",
+    "Could you replace it with an iced latte, please?",
+    "I recommend the coconut coffee.",
+    "Why not? I'm on holiday."
+   ],
+   "role": {
+    "scene": "You are at a café. Order a drink, and fix it when it comes out wrong.",
+    "turns": [
+     {
+      "agent": "Hi! What can I get for you?",
+      "intent": "点一杯冰拿铁，要少糖",
+      "model": "Hi, I'd like an iced latte with less sugar, please."
+     },
+     {
+      "agent": "Sure. Would you like a small or a large?",
+      "intent": "要大杯",
+      "model": "A large one, please."
+     },
+     {
+      "agent": "Here you go! One hot latte.",
+      "intent": "礼貌地说拿错了，你点的是冰的",
+      "model": "Sorry, I think there's a mistake. I ordered an iced latte."
+     },
+     {
+      "agent": "Oh, I'm so sorry! I'll make a new one for you.",
+      "intent": "说没关系，顺便请他推荐一种甜点",
+      "model": "No problem. Could you recommend a dessert?"
+     },
+     {
+      "agent": "Our mango cake is very popular.",
+      "intent": "说就要它，再问一共多少钱",
+      "model": "Great, I'll have one. How much is it altogether?"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "Lost Phone in a Taxi",
+   "emoji": "🚕",
+   "place": "Bangkok, on the road",
+   "teaser": "Mia rushes back to her hotel by taxi. Ten minutes later, she realizes something is missing…",
+   "next": "Next: Hotel Room Mix-up — Mia moves to a riverside hotel, but her room isn't there.",
+   "words": [
+    {
+     "w": "realize",
+     "ipa": "/ˈriːəlaɪz/",
+     "pos": "v.",
+     "zh": "意识到；发现",
+     "ex": "She realized her phone was gone.",
+     "exzh": "她发现手机不见了。"
+    },
+    {
+     "w": "panic",
+     "ipa": "/ˈpænɪk/",
+     "pos": "v./n.",
+     "zh": "惊慌；恐慌",
+     "ex": "Don't panic. We'll find it.",
+     "exzh": "别慌，我们会找到的。"
+    },
+    {
+     "w": "describe",
+     "ipa": "/dɪˈskraɪb/",
+     "pos": "v.",
+     "zh": "描述",
+     "ex": "Can you describe the driver?",
+     "exzh": "你能描述一下司机吗？"
+    },
+    {
+     "w": "receipt",
+     "ipa": "/rɪˈsiːt/",
+     "pos": "n.",
+     "zh": "收据；小票",
+     "ex": "Do you have a receipt?",
+     "exzh": "你有收据吗？"
+    },
+    {
+     "w": "contact",
+     "ipa": "/ˈkɑːntækt/",
+     "pos": "v./n.",
+     "zh": "联系",
+     "ex": "The hotel contacted the driver.",
+     "exzh": "酒店联系了司机。"
+    },
+    {
+     "w": "battery",
+     "ipa": "/ˈbætəri/",
+     "pos": "n.",
+     "zh": "电池；电量",
+     "ex": "My phone battery is almost dead.",
+     "exzh": "我的手机快没电了。"
+    },
+    {
+     "w": "relieved",
+     "ipa": "/rɪˈliːvd/",
+     "pos": "adj.",
+     "zh": "松了一口气的",
+     "ex": "She felt so relieved.",
+     "exzh": "她松了一大口气。"
+    },
+    {
+     "w": "honest",
+     "ipa": "/ˈɑːnɪst/",
+     "pos": "adj.",
+     "zh": "诚实的",
+     "ex": "Thank you for being so honest.",
+     "exzh": "谢谢你这么诚实。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "Mia jumped into a taxi to get back to the hotel.",
+       "米娅跳上一辆出租车赶回酒店。"
+      ],
+      [
+       "While the driver was talking about the traffic, she was checking her messages.",
+       "司机在聊路况的时候，她在看消息。"
+      ],
+      [
+       "At the hotel, she paid quickly and ran inside.",
+       "到了酒店，她匆匆付了钱就跑了进去。"
+      ]
+     ],
+     "q": {
+      "q": "What was Mia doing in the taxi?",
+      "o": [
+       "Checking her messages",
+       "Sleeping",
+       "Talking to Leo",
+       "Reading a map"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Ten minutes later, she realized her phone was gone.",
+       "十分钟后，她发现手机不见了。"
+      ],
+      [
+       "She started to panic. Her photos, her tickets, everything was on that phone.",
+       "她开始慌了。她的照片、她的票，所有东西都在那部手机里。"
+      ],
+      [
+       "\"Calm down,\" she told herself. \"Think.\"",
+       "\"冷静，\"她对自己说，\"想想办法。\""
+      ]
+     ],
+     "q": {
+      "q": "Why did Mia panic?",
+      "o": [
+       "Everything important was on her phone",
+       "She missed her spa appointment",
+       "The taxi was too expensive",
+       "She had no money"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "At the front desk, she described the taxi: \"It was pink, and the driver was wearing a yellow hat.\"",
+       "在前台，她描述了那辆出租车：\"是粉色的，司机戴着一顶黄色帽子。\""
+      ],
+      [
+       "\"Do you have a receipt?\" the receptionist asked.",
+       "\"你有收据吗？\"前台问。"
+      ],
+      [
+       "Luckily, she did. The taxi company's number was on it.",
+       "幸好她有。出租车公司的电话就在上面。"
+      ],
+      [
+       "The receptionist called the company, and they contacted the driver.",
+       "前台给出租车公司打了电话，公司联系上了司机。"
+      ]
+     ],
+     "q": {
+      "q": "How did they find the taxi?",
+      "o": [
+       "The receipt had the company's number",
+       "The police found it",
+       "Leo saw the taxi",
+       "They tracked her phone"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Half an hour later, the pink taxi came back.",
+       "半个小时后，那辆粉色出租车回来了。"
+      ],
+      [
+       "The driver was holding her phone. The battery was almost dead, but it was safe.",
+       "司机手里拿着她的手机。电量快没了，但手机完好无损。"
+      ],
+      [
+       "Mia felt so relieved that she almost cried. \"Thank you for being so honest!\"",
+       "米娅松了一口气，差点哭出来。\"谢谢你这么诚实！\""
+      ]
+     ],
+     "q": {
+      "q": "How did Mia feel at the end?",
+      "o": [
+       "Very relieved",
+       "Angry at the driver",
+       "Embarrassed",
+       "Bored"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Past continuous vs past simple",
+    "en": "Use the <b>past continuous</b> (was/were + -ing) for a longer action in the background, and the <b>past simple</b> for the short action that happened in the middle of it.",
+    "zh": "过去进行时（was/were + -ing）表示当时正在进行的背景动作；一般过去时表示中间突然发生的短动作。常和 when / while 一起用。",
+    "form": [
+     "<code>She was checking her messages</code> (background)",
+     "<code>when the taxi stopped.</code> (short action)",
+     "<code>While he was driving, I called him.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "She ___ on the phone when the taxi arrived.",
+      "o": [
+       "was talking",
+       "talked",
+       "is talking",
+       "has talked"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "While we ___ dinner, Leo's phone rang.",
+      "o": [
+       "were having",
+       "had",
+       "have",
+       "are having"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我下车的时候才发现手机不见了。",
+      "ans": "When I got out , I realized my phone was gone ."
+     },
+     {
+      "type": "build",
+      "zh": "我给他打电话的时候，司机正在开车。",
+      "ans": "The driver was driving when I called him ."
+     }
+    ]
+   },
+   "shadow": [
+    "Ten minutes later, she realized her phone was gone.",
+    "Calm down. Think.",
+    "It was pink, and the driver was wearing a yellow hat.",
+    "Do you have a receipt?",
+    "Thank you for being so honest!"
+   ],
+   "role": {
+    "scene": "You call the taxi company because you left your phone in one of their taxis.",
+    "turns": [
+     {
+      "agent": "Hello, Pink Taxi. How can I help you?",
+      "intent": "说你把手机落在他们的出租车上了",
+      "model": "Hi, I think I left my phone in one of your taxis."
+     },
+     {
+      "agent": "Oh no. When did you take the taxi?",
+      "intent": "说大概一小时前，从市中心到河边酒店",
+      "model": "About an hour ago, from the city centre to the Riverside Hotel."
+     },
+     {
+      "agent": "Can you describe the driver?",
+      "intent": "描述司机：戴黄帽子，很友好",
+      "model": "He was wearing a yellow hat, and he was very friendly."
+     },
+     {
+      "agent": "OK, I'll contact him now. What's your phone number?",
+      "intent": "说你没有手机，请打酒店前台",
+      "model": "I don't have my phone, so please call the hotel front desk."
+     },
+     {
+      "agent": "No problem. We'll call you back soon.",
+      "intent": "真诚地道谢",
+      "model": "Thank you so much. I really appreciate it."
+     }
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "Hotel Room Mix-up",
+   "emoji": "🏨",
+   "place": "A riverside hotel",
+   "teaser": "Mia moves to a hotel by the river. She has paid, she has the email… so where is her room?",
+   "next": "Next: The Neighbour's Cat — Mia promises to look after a cat. What could go wrong?",
+   "words": [
+    {
+     "w": "reservation",
+     "ipa": "/ˌrezərˈveɪʃn/",
+     "pos": "n.",
+     "zh": "预订",
+     "ex": "I have a reservation for two nights.",
+     "exzh": "我预订了两晚。"
+    },
+    {
+     "w": "available",
+     "ipa": "/əˈveɪləbl/",
+     "pos": "adj.",
+     "zh": "可用的；有空的",
+     "ex": "We don't have any rooms available.",
+     "exzh": "我们没有空房了。"
+    },
+    {
+     "w": "confirm",
+     "ipa": "/kənˈfɜːrm/",
+     "pos": "v.",
+     "zh": "确认",
+     "ex": "Could you confirm your booking number?",
+     "exzh": "你能确认一下预订号吗？"
+    },
+    {
+     "w": "complain",
+     "ipa": "/kəmˈpleɪn/",
+     "pos": "v.",
+     "zh": "抱怨；投诉",
+     "ex": "She didn't want to complain.",
+     "exzh": "她不想抱怨。"
+    },
+    {
+     "w": "patient",
+     "ipa": "/ˈpeɪʃnt/",
+     "pos": "adj.",
+     "zh": "有耐心的",
+     "ex": "I've been very patient.",
+     "exzh": "我一直很有耐心。"
+    },
+    {
+     "w": "negotiate",
+     "ipa": "/nɪˈɡoʊʃieɪt/",
+     "pos": "v.",
+     "zh": "谈判；协商",
+     "ex": "She negotiated a better room.",
+     "exzh": "她谈下了一个更好的房间。"
+    },
+    {
+     "w": "upgrade",
+     "ipa": "/ˈʌpɡreɪd/",
+     "pos": "n./v.",
+     "zh": "升级",
+     "ex": "We can upgrade you to a suite.",
+     "exzh": "我们可以把你升级到套房。"
+    },
+    {
+     "w": "view",
+     "ipa": "/vjuː/",
+     "pos": "n.",
+     "zh": "景色；视野",
+     "ex": "The room has a river view.",
+     "exzh": "这个房间能看到河景。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On Thursday, Mia moved to a hotel by the river.",
+       "周四，米娅搬到了河边的一家酒店。"
+      ],
+      [
+       "\"Hi, I have a reservation for two nights. The name is Mia Chen.\"",
+       "\"你好，我预订了两晚，名字是Mia Chen。\""
+      ],
+      [
+       "The receptionist typed for a long time. Then she frowned.",
+       "前台打了很久的字，然后皱起了眉头。"
+      ],
+      [
+       "\"I'm sorry, but we don't have any rooms available.\"",
+       "\"对不起，我们没有空房了。\""
+      ]
+     ],
+     "q": {
+      "q": "What's the problem?",
+      "o": [
+       "There are no rooms available",
+       "Mia forgot her passport",
+       "The hotel is closed",
+       "Mia gave the wrong name"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"But I've already paid! I booked this room a month ago.\"",
+       "\"可我已经付了钱！我一个月前就订了这个房间。\""
+      ],
+      [
+       "\"Let me check again. Could you confirm your booking number?\"",
+       "\"我再查一下。你能确认一下预订号吗？\""
+      ],
+      [
+       "Mia showed her the email. They had been talking for twenty minutes, and Mia was getting tired.",
+       "米娅给她看了邮件。她们已经说了二十分钟，米娅越来越累了。"
+      ]
+     ],
+     "q": {
+      "q": "What did Mia show the receptionist?",
+      "o": [
+       "The booking email",
+       "Her passport",
+       "The taxi receipt",
+       "A photo of the room"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Mia didn't want to complain, but she needed a solution.",
+       "米娅不想抱怨，但她需要一个解决办法。"
+      ],
+      [
+       "\"I've been very patient,\" she said calmly. \"Is there anything you can do?\"",
+       "\"我一直很有耐心，\"她平静地说，\"你们能想想办法吗？\""
+      ],
+      [
+       "The manager came over. After a short negotiation, he made an offer.",
+       "经理走了过来。经过简短的协商，他提出了一个方案。"
+      ],
+      [
+       "\"We can upgrade you to a suite with a river view, at no extra cost.\"",
+       "\"我们可以免费把你升级到一间河景套房。\""
+      ]
+     ],
+     "q": {
+      "q": "What did the manager offer?",
+      "o": [
+       "A free upgrade to a suite",
+       "A refund and another hotel",
+       "A discount on her next stay",
+       "A free dinner"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "The suite was huge, with a balcony over the river.",
+       "套房很大，还有一个俯瞰河景的阳台。"
+      ],
+      [
+       "Mia sent a video to Leo: \"I've never stayed in a room this nice!\"",
+       "米娅给Leo发了个视频：\"我从来没住过这么好的房间！\""
+      ],
+      [
+       "Leo replied: \"See? Sometimes a problem is a present in disguise.\"",
+       "Leo回复：\"看吧？有时候麻烦其实是伪装的礼物。\""
+      ]
+     ],
+     "q": {
+      "q": "What does Leo mean?",
+      "o": [
+       "A problem can turn into something good",
+       "Problems are like bad presents",
+       "Mia should buy him a present",
+       "She should complain more often"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Present perfect: I've been waiting…",
+    "en": "Use <b>have + past participle</b> for something that started in the past and still matters now. Add <b>been + -ing</b> when the action is still going on.",
+    "zh": "现在完成时 have/has + 过去分词：过去发生、对现在有影响。现在完成进行时 have been + -ing：从过去一直持续到现在、还在进行。",
+    "form": [
+     "<code>I have already paid.</code> (and it matters now)",
+     "<code>I've never stayed in a room this nice.</code>",
+     "<code>We've been waiting for an hour.</code> (still waiting)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "I ___ here for forty minutes, and nobody has helped me.",
+      "o": [
+       "have been waiting",
+       "am waiting",
+       "wait",
+       "was wait"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "___ you ever stayed in this hotel before?",
+      "o": [
+       "Have",
+       "Did",
+       "Are",
+       "Were"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "我已经付过房费了。",
+      "ans": "I have already paid for the room ."
+     },
+     {
+      "type": "build",
+      "zh": "我们已经等了一个小时了。",
+      "ans": "We have been waiting for an hour ."
+     }
+    ]
+   },
+   "shadow": [
+    "Hi, I have a reservation for two nights.",
+    "Could you confirm your booking number?",
+    "I've been very patient. Is there anything you can do?",
+    "We can upgrade you at no extra cost.",
+    "I've never stayed in a room this nice!"
+   ],
+   "role": {
+    "scene": "You are checking in at a hotel, but they can't find your booking.",
+    "turns": [
+     {
+      "agent": "Good evening. Do you have a reservation?",
+      "intent": "说你订了两晚，报上名字",
+      "model": "Yes, I have a reservation for two nights under the name Mia Chen."
+     },
+     {
+      "agent": "I'm sorry, I can't find it in our system.",
+      "intent": "说你已经付过钱了，给他看确认邮件",
+      "model": "But I've already paid. Here's my confirmation email."
+     },
+     {
+      "agent": "I see. Unfortunately, we're fully booked tonight.",
+      "intent": "礼貌但坚定地问他们能怎么解决",
+      "model": "I understand, but is there anything you can do for me?"
+     },
+     {
+      "agent": "We could give you a room at our partner hotel nearby.",
+      "intent": "问那边条件一样吗，有没有河景",
+      "model": "Is it the same standard? Does it have a river view?"
+     },
+     {
+      "agent": "Actually, let me check… We have one suite available, at no extra cost.",
+      "intent": "接受，并感谢他的帮助",
+      "model": "That would be great. Thank you for your help."
+     }
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "The Neighbour's Cat",
+   "emoji": "🐈",
+   "place": "A quiet street in Bangkok",
+   "teaser": "Mia's host asks her to look after an orange cat for one night. Easy… right?",
+   "next": "Next: Rain Ruins the Plan — Mia and Leo's last big day out meets a very dark sky.",
+   "words": [
+    {
+     "w": "take care of",
+     "ipa": "/teɪk ker əv/",
+     "pos": "phr.",
+     "zh": "照顾",
+     "ex": "Could you take care of my cat?",
+     "exzh": "你能帮我照顾一下猫吗？"
+    },
+    {
+     "w": "responsible",
+     "ipa": "/rɪˈspɑːnsəbl/",
+     "pos": "adj.",
+     "zh": "负责任的；靠谱的",
+     "ex": "Don't worry, I'm very responsible.",
+     "exzh": "别担心，我很靠谱的。"
+    },
+    {
+     "w": "feed",
+     "ipa": "/fiːd/",
+     "pos": "v.",
+     "zh": "喂（食）",
+     "ex": "I fed the cat at seven.",
+     "exzh": "我七点喂了猫。"
+    },
+    {
+     "w": "notice",
+     "ipa": "/ˈnoʊtɪs/",
+     "pos": "v.",
+     "zh": "注意到；发现",
+     "ex": "She noticed the house was very quiet.",
+     "exzh": "她注意到屋子里非常安静。"
+    },
+    {
+     "w": "disappear",
+     "ipa": "/ˌdɪsəˈpɪr/",
+     "pos": "v.",
+     "zh": "消失；不见",
+     "ex": "The cat had disappeared.",
+     "exzh": "猫不见了。"
+    },
+    {
+     "w": "neighbour",
+     "ipa": "/ˈneɪbər/",
+     "pos": "n.",
+     "zh": "邻居",
+     "ex": "Her neighbour has three cats.",
+     "exzh": "她的邻居养了三只猫。"
+    },
+    {
+     "w": "reliable",
+     "ipa": "/rɪˈlaɪəbl/",
+     "pos": "adj.",
+     "zh": "可靠的",
+     "ex": "He isn't very reliable.",
+     "exzh": "他不太靠得住。"
+    },
+    {
+     "w": "belong to",
+     "ipa": "/bɪˈlɔːŋ tə/",
+     "pos": "phr.",
+     "zh": "属于",
+     "ex": "The cat belongs to my host.",
+     "exzh": "这只猫是我房东的。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "For the last part of her trip, Mia stayed with a local host called Nok.",
+       "旅行的最后几天，米娅住在一位叫Nok的当地房东家。"
+      ],
+      [
+       "Nok had an orange cat which was called Mango.",
+       "Nok有一只橘猫，叫芒果。"
+      ],
+      [
+       "\"I have to go to my sister's tonight,\" Nok said. \"Could you take care of Mango for me?\"",
+       "\"我今晚得去我姐姐家，\"Nok说，\"你能帮我照顾一下芒果吗？\""
+      ],
+      [
+       "\"Sure! I'm very responsible,\" Mia said.",
+       "\"当然！我很靠谱的，\"米娅说。"
+      ]
+     ],
+     "q": {
+      "q": "What did Nok ask Mia to do?",
+      "o": [
+       "Look after the cat",
+       "Cook dinner",
+       "Visit her sister",
+       "Clean the house"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "That evening, Mia fed Mango and opened the window for some fresh air.",
+       "那天晚上，米娅喂了芒果，又打开窗户透透气。"
+      ],
+      [
+       "An hour later, she noticed something: the house was very quiet.",
+       "一个小时后，她注意到一件事：屋子里非常安静。"
+      ],
+      [
+       "Mango had disappeared.",
+       "芒果不见了。"
+      ]
+     ],
+     "q": {
+      "q": "What mistake did Mia make?",
+      "o": [
+       "She left the window open",
+       "She forgot to feed Mango",
+       "She locked the door",
+       "She gave Mango the wrong food"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Mia ran outside with a torch, calling, \"Mango! Mango!\"",
+       "米娅拿着手电筒冲到外面，喊着\"芒果！芒果！\""
+      ],
+      [
+       "A woman who lived next door came out. \"Are you looking for an orange cat?\"",
+       "住在隔壁的一位女士走了出来。\"你在找一只橘猫吗？\""
+      ],
+      [
+       "She pointed at the garden where her own cats were eating dinner.",
+       "她指了指花园，她自己的猫正在那里吃晚饭。"
+      ],
+      [
+       "Mango was there too, eating happily.",
+       "芒果也在，吃得正开心。"
+      ]
+     ],
+     "q": {
+      "q": "Where was Mango?",
+      "o": [
+       "In the neighbour's garden, eating",
+       "On the roof",
+       "At Nok's sister's house",
+       "Under Mia's bed"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"He does this every week,\" the neighbour laughed. \"He knows my cats get better food.\"",
+       "\"它每周都这样，\"邻居笑着说，\"它知道我家猫的伙食更好。\""
+      ],
+      [
+       "Mia carried Mango home and closed the window.",
+       "米娅把芒果抱回家，关上了窗户。"
+      ],
+      [
+       "When Nok came back, Mia told her the whole story.",
+       "等Nok回来，米娅把整件事都告诉了她。"
+      ],
+      [
+       "Nok just smiled. \"Don't worry. Mango is the least reliable member of this family.\"",
+       "Nok只是笑了笑：\"别担心。芒果是这个家里最不靠谱的成员。\""
+      ]
+     ],
+     "q": {
+      "q": "How did Nok react?",
+      "o": [
+       "She wasn't worried at all",
+       "She was angry",
+       "She asked Mia to leave",
+       "She started crying"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Relative clauses: who, which, where",
+    "en": "Use <b>who</b> for people, <b>which</b> for things and animals, and <b>where</b> for places. They join two ideas into one sentence.",
+    "zh": "定语从句：who 指人，which 指物或动物，where 指地点。用来把两句话合成一句，补充说明前面的名词。",
+    "form": [
+     "<code>A woman who lived next door came out.</code>",
+     "<code>Nok had a cat which was called Mango.</code>",
+     "<code>the garden where her cats were eating</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "The cat ___ lives next door is called Mango.",
+      "o": [
+       "which",
+       "who",
+       "where",
+       "what"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "Nok is the woman ___ owns the apartment.",
+      "o": [
+       "who",
+       "which",
+       "where",
+       "whose"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "这就是我找到猫的那个花园。",
+      "ans": "This is the garden where I found the cat ."
+     },
+     {
+      "type": "build",
+      "zh": "我需要一个能照顾猫的人。",
+      "ans": "I need someone who can take care of the cat ."
+     }
+    ]
+   },
+   "shadow": [
+    "Could you take care of Mango for me?",
+    "Sure! I'm very responsible.",
+    "Are you looking for an orange cat?",
+    "He does this every week.",
+    "Mango is the least reliable member of this family."
+   ],
+   "role": {
+    "scene": "Mango is missing. You knock on the neighbour's door.",
+    "turns": [
+     {
+      "agent": "Hi, can I help you?",
+      "intent": "打扰一下，说你在找一只橘猫",
+      "model": "Hi, sorry to bother you. I'm looking for an orange cat."
+     },
+     {
+      "agent": "Is it the one with a white tail?",
+      "intent": "说对，它叫芒果，是你房东的猫",
+      "model": "Yes! His name is Mango. He belongs to my host, Nok."
+     },
+     {
+      "agent": "He's in my garden. He comes here every week.",
+      "intent": "表示惊讶，问它是不是在吃她家猫的猫粮",
+      "model": "Really? Has he been eating your cats' food?"
+     },
+     {
+      "agent": "Ha, yes. He loves it.",
+      "intent": "道歉，说以后会把窗户关好",
+      "model": "I'm so sorry. I'll keep the window closed from now on."
+     },
+     {
+      "agent": "Don't worry about it. Have a nice evening!",
+      "intent": "道谢并道别",
+      "model": "Thank you so much. Good night!"
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "title": "Rain Ruins the Plan",
+   "emoji": "🌧",
+   "place": "Bangkok, a rainy Saturday",
+   "teaser": "Mia and Leo have one last big day planned: a boat trip to the old temples. Then Mia opens the curtains…",
+   "next": "Next: The Way Home — the last episode of week 1. Everything you learned this week comes back!",
+   "words": [
+    {
+     "w": "forecast",
+     "ipa": "/ˈfɔːrkæst/",
+     "pos": "n.",
+     "zh": "预报",
+     "ex": "The forecast said heavy rain.",
+     "exzh": "天气预报说有大雨。"
+    },
+    {
+     "w": "cancel",
+     "ipa": "/ˈkænsl/",
+     "pos": "v.",
+     "zh": "取消",
+     "ex": "Should we cancel the trip?",
+     "exzh": "我们要取消行程吗？"
+    },
+    {
+     "w": "budget",
+     "ipa": "/ˈbʌdʒɪt/",
+     "pos": "n.",
+     "zh": "预算",
+     "ex": "Our budget is tight.",
+     "exzh": "我们的预算很紧。"
+    },
+    {
+     "w": "instead",
+     "ipa": "/ɪnˈsted/",
+     "pos": "adv.",
+     "zh": "代替；反而",
+     "ex": "What should we do instead?",
+     "exzh": "那我们改做什么呢？"
+    },
+    {
+     "w": "suggest",
+     "ipa": "/səɡˈdʒest/",
+     "pos": "v.",
+     "zh": "建议",
+     "ex": "I suggest an indoor plan.",
+     "exzh": "我建议室内活动。"
+    },
+    {
+     "w": "indoor",
+     "ipa": "/ˈɪndɔːr/",
+     "pos": "adj.",
+     "zh": "室内的",
+     "ex": "Let's find an indoor activity.",
+     "exzh": "我们找个室内活动吧。"
+    },
+    {
+     "w": "worth",
+     "ipa": "/wɜːrθ/",
+     "pos": "adj.",
+     "zh": "值得的",
+     "ex": "It's worth trying.",
+     "exzh": "值得一试。"
+    },
+    {
+     "w": "alternative",
+     "ipa": "/ɔːlˈtɜːrnətɪv/",
+     "pos": "n./adj.",
+     "zh": "替代方案；备选的",
+     "ex": "We need an alternative plan.",
+     "exzh": "我们需要一个备选方案。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "On her last full day, Mia and Leo planned a boat trip to see the old temples.",
+       "在最后一整天，米娅和Leo计划坐船去看古寺。"
+      ],
+      [
+       "But when Mia opened the curtains, the sky was dark grey.",
+       "但米娅拉开窗帘时，天空是深灰色的。"
+      ],
+      [
+       "The forecast said heavy rain all day.",
+       "天气预报说全天大雨。"
+      ]
+     ],
+     "q": {
+      "q": "What was the problem?",
+      "o": [
+       "Heavy rain was forecast",
+       "The boat was broken",
+       "Leo was sick",
+       "The temples were closed"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Leo called. \"If we go on the boat, we'll get completely wet.\"",
+       "Leo打来电话。\"如果我们去坐船，会被淋透的。\""
+      ],
+      [
+       "\"Should we cancel?\" Mia asked. \"Our budget is tight, and the tickets weren't cheap.\"",
+       "\"要取消吗？\"米娅问，\"我们预算很紧，票也不便宜。\""
+      ],
+      [
+       "\"Let me check. If we cancel before ten, we'll get most of the money back.\"",
+       "\"我查一下。如果十点前取消，大部分钱能退回来。\""
+      ]
+     ],
+     "q": {
+      "q": "What happens if they cancel before ten?",
+      "o": [
+       "They get most of their money back",
+       "They have to pay extra",
+       "They lose all their money",
+       "They get a free trip tomorrow"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"So what should we do instead?\" Mia asked.",
+       "\"那我们改做什么呢？\"米娅问。"
+      ],
+      [
+       "\"I suggest an indoor alternative. There's a cooking class nearby. It's worth trying.\"",
+       "\"我建议换个室内活动。附近有个烹饪课，值得一试。\""
+      ],
+      [
+       "\"If I were a good cook, I'd say no,\" Mia laughed. \"But I'm terrible, so let's go!\"",
+       "\"要是我厨艺好，我就不去了，\"米娅笑着说，\"可我做饭很烂，那就去吧！\""
+      ]
+     ],
+     "q": {
+      "q": "What did Leo suggest instead?",
+      "o": [
+       "A cooking class",
+       "A museum",
+       "A shopping mall",
+       "Staying at the hotel"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They spent the afternoon making green curry and mango sticky rice.",
+       "他们一下午都在做绿咖喱和芒果糯米饭。"
+      ],
+      [
+       "Mia's curry was too spicy, and Leo's rice was too sweet.",
+       "米娅的咖喱太辣，Leo的糯米饭太甜。"
+      ],
+      [
+       "But it was the most fun they'd had all week.",
+       "但这是他们这一周玩得最开心的一次。"
+      ],
+      [
+       "\"If it hadn't rained, we'd never have tried this,\" Leo said.",
+       "\"要不是下雨，我们永远不会试这个，\"Leo说。"
+      ]
+     ],
+     "q": {
+      "q": "How was the cooking class?",
+      "o": [
+       "Really fun, even though the food wasn't perfect",
+       "Boring",
+       "Perfect food, but no fun",
+       "They left early"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Conditionals: If it rains… / If I were…",
+    "en": "<b>1st conditional</b> (real future): <b>If + present, will + verb</b>. <b>2nd conditional</b> (imagined, not true now): <b>If + past, would + verb</b>.",
+    "zh": "第一条件句（真实可能发生）：If + 一般现在时，will + 动词。第二条件句（假设，与现在事实相反）：If + 过去式，would + 动词。注意 If I were you（如果我是你）。",
+    "form": [
+     "<code>If we go on the boat, we'll get wet.</code> (real)",
+     "<code>If I were a good cook, I'd say no.</code> (not true: she isn't)",
+     "<code>If I were you, I would bring an umbrella.</code>"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "If we ___ now, we'll miss the boat.",
+      "o": [
+       "don't leave",
+       "won't leave",
+       "didn't leave",
+       "wouldn't leave"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "If I ___ more money, I would stay another week.",
+      "o": [
+       "had",
+       "have",
+       "will have",
+       "would have"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "如果明天下雨，我们就去看电影。",
+      "ans": "If it rains tomorrow , we will see a movie ."
+     },
+     {
+      "type": "build",
+      "zh": "如果我是你，我会带把伞。",
+      "ans": "If I were you , I would bring an umbrella ."
+     }
+    ]
+   },
+   "shadow": [
+    "If we go on the boat, we'll get completely wet.",
+    "Our budget is tight.",
+    "So what should we do instead?",
+    "I suggest an indoor alternative. It's worth trying.",
+    "If it hadn't rained, we'd never have tried this."
+   ],
+   "role": {
+    "scene": "You call the boat company to cancel your trip because of the rain.",
+    "turns": [
+     {
+      "agent": "Hello, River Boat Tours.",
+      "intent": "说你想取消今天下午的行程",
+      "model": "Hi, I'd like to cancel our boat trip this afternoon."
+     },
+     {
+      "agent": "May I ask why?",
+      "intent": "说天气预报说全天大雨",
+      "model": "The forecast says there will be heavy rain all day."
+     },
+     {
+      "agent": "I understand. If you cancel now, you'll get eighty percent back.",
+      "intent": "问能不能改到另一天",
+      "model": "Could we change it to another day instead?"
+     },
+     {
+      "agent": "I'm afraid we're fully booked this week.",
+      "intent": "那就取消，再问退款多久到账",
+      "model": "OK, then please cancel it. When will we get the refund?"
+     },
+     {
+      "agent": "Within five working days.",
+      "intent": "道谢",
+      "model": "Great, thanks for your help."
+     }
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "title": "The Way Home",
+   "emoji": "🏆",
+   "place": "Back at the airport",
+   "review": true,
+   "teaser": "The last episode of week 1. Mia goes home, and every word you learned this week comes back.",
+   "next": "Week 1 complete! 告诉 Yuxuan 你的感受，他会根据你的反馈做第二周。",
+   "words": [
+    {
+     "w": "inevitable",
+     "ipa": "/ɪnˈevɪtəbl/",
+     "pos": "adj.",
+     "zh": "不可避免的",
+     "ex": "Some problems are inevitable when you travel.",
+     "exzh": "旅行中有些麻烦是不可避免的。"
+    },
+    {
+     "w": "appointment",
+     "ipa": "/əˈpɔɪntmənt/",
+     "pos": "n.",
+     "zh": "预约；约定",
+     "ex": "She had an appointment at ten.",
+     "exzh": "她十点有个预约。"
+    },
+    {
+     "w": "relieved",
+     "ipa": "/rɪˈliːvd/",
+     "pos": "adj.",
+     "zh": "松了一口气的",
+     "ex": "She felt so relieved.",
+     "exzh": "她松了一大口气。"
+    },
+    {
+     "w": "negotiate",
+     "ipa": "/nɪˈɡoʊʃieɪt/",
+     "pos": "v.",
+     "zh": "谈判；协商",
+     "ex": "You even negotiated a free upgrade!",
+     "exzh": "你甚至还谈下了一次免费升级！"
+    },
+    {
+     "w": "reliable",
+     "ipa": "/rɪˈlaɪəbl/",
+     "pos": "adj.",
+     "zh": "可靠的",
+     "ex": "He isn't very reliable.",
+     "exzh": "他不太靠得住。"
+    },
+    {
+     "w": "alternative",
+     "ipa": "/ɔːlˈtɜːrnətɪv/",
+     "pos": "n./adj.",
+     "zh": "替代方案；备选的",
+     "ex": "We need an alternative plan.",
+     "exzh": "我们需要一个备选方案。"
+    },
+    {
+     "w": "recommend",
+     "ipa": "/ˌrekəˈmend/",
+     "pos": "v.",
+     "zh": "推荐",
+     "ex": "I recommend the coconut coffee.",
+     "exzh": "我推荐椰子咖啡。"
+    },
+    {
+     "w": "honest",
+     "ipa": "/ˈɑːnɪst/",
+     "pos": "adj.",
+     "zh": "诚实的",
+     "ex": "Thank you for being so honest.",
+     "exzh": "谢谢你这么诚实。"
+    }
+   ],
+   "story": [
+    {
+     "lines": [
+      [
+       "A week later, Mia was back at the airport with her boarding pass in her hand.",
+       "一周后，米娅又回到了机场，手里拿着登机牌。"
+      ],
+      [
+       "This time there was no delay, and the announcement came right on time.",
+       "这次没有延误，广播也准时响起。"
+      ],
+      [
+       "Leo was taking a later flight, so they had coffee together at the gate.",
+       "Leo坐晚一点的航班，所以他们在登机口一起喝了杯咖啡。"
+      ],
+      [
+       "\"It's not as good as the coconut coffee,\" Mia said. \"Nothing is,\" Leo laughed.",
+       "\"没有椰子咖啡好喝，\"米娅说。\"什么都比不上它，\"Leo笑着说。"
+      ]
+     ],
+     "q": {
+      "q": "Was Mia's flight home delayed?",
+      "o": [
+       "No, it was on time",
+       "Yes, by two hours",
+       "It was cancelled",
+       "The gate was changed"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "They talked about the week: the wrong drink, the lost phone, the hotel, the cat and the rain.",
+       "他们聊起这一周：点错的饮料、丢了的手机、酒店、猫，还有那场雨。"
+      ],
+      [
+       "\"If I hadn't left the window open, Mango wouldn't have run away,\" Mia said.",
+       "\"要是我没开窗，芒果就不会跑掉了，\"米娅说。"
+      ],
+      [
+       "\"And if the taxi driver hadn't been so honest, you would have lost everything,\" Leo added.",
+       "\"要是那位出租车司机没那么诚实，你就什么都丢了，\"Leo补充道。"
+      ],
+      [
+       "\"Some problems are inevitable when you travel,\" Mia said. \"But I handled them pretty well.\"",
+       "\"旅行中有些麻烦是不可避免的，\"米娅说，\"但我处理得还不错。\""
+      ]
+     ],
+     "q": {
+      "q": "What does Mia think about the problems on her trip?",
+      "o": [
+       "Some were inevitable, but she dealt with them well",
+       "They were all her fault",
+       "She should have stayed at home",
+       "Leo solved all of them"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "\"You really did,\" said Leo. \"You even negotiated a free upgrade!\"",
+       "\"你真的做到了，\"Leo说，\"你甚至还谈下了一次免费升级！\""
+      ],
+      [
+       "\"Next time, let's make a better budget and an alternative plan for rainy days.\"",
+       "\"下次我们做个更好的预算，再准备一个雨天的备用方案。\""
+      ],
+      [
+       "\"Next time?\" Mia smiled. \"Are you inviting me on another trip?\"",
+       "\"下次？\"米娅笑了，\"你是在邀请我再去旅行吗？\""
+      ],
+      [
+       "Leo looked a little embarrassed. \"Well… if you'd like to.\"",
+       "Leo看起来有点不好意思。\"嗯……如果你愿意的话。\""
+      ]
+     ],
+     "q": {
+      "q": "What is Leo suggesting?",
+      "o": [
+       "Travelling together again",
+       "Never travelling again",
+       "That Mia should stay in Bangkok",
+       "That Mia owes him money"
+      ]
+     }
+    },
+    {
+     "lines": [
+      [
+       "Then came the final announcement: \"Passengers for flight MU542 to Shanghai, please go to Gate 12 now.\"",
+       "这时最后一次广播响了：\"MU542航班飞往上海的乘客，请现在前往12号登机口。\""
+      ],
+      [
+       "Mia stood up and picked up her bag.",
+       "米娅站起身，拿起了包。"
+      ],
+      [
+       "\"Send me your photos,\" she said. \"And Leo? I'd like that. A lot.\"",
+       "\"把照片发给我，\"她说，\"还有，Leo？我很愿意。非常愿意。\""
+      ],
+      [
+       "As the plane took off, Mia looked out of the window and smiled. It had been a perfect trip.",
+       "飞机起飞时，米娅望着窗外笑了。这真是一次完美的旅行。"
+      ]
+     ],
+     "q": {
+      "q": "How did Mia answer Leo's invitation?",
+      "o": [
+       "She said yes",
+       "She said no",
+       "She said maybe next year",
+       "She didn't answer"
+      ]
+     }
+    }
+   ],
+   "grammar": {
+    "title": "Third conditional: If I had known…",
+    "en": "Use the <b>3rd conditional</b> to imagine a different <b>past</b>, often with regret: <b>If + had + past participle, would have + past participle</b>.",
+    "zh": "第三条件句：对过去的假设（过去没发生），常表示后悔或\"要不是……\"。结构：If + had + 过去分词，would have + 过去分词。",
+    "form": [
+     "<code>If I hadn't left the window open, Mango wouldn't have run away.</code>",
+     "<code>If it hadn't rained, we'd never have tried this.</code>",
+     "(we'd = we would)"
+    ],
+    "ex": [
+     {
+      "type": "mc",
+      "q": "If the flight hadn't been delayed, Mia ___ Leo.",
+      "o": [
+       "wouldn't have met",
+       "won't meet",
+       "didn't meet",
+       "wouldn't meet"
+      ]
+     },
+     {
+      "type": "mc",
+      "q": "If I ___ my phone, I wouldn't have panicked.",
+      "o": [
+       "hadn't lost",
+       "didn't lose",
+       "haven't lost",
+       "wouldn't lose"
+      ]
+     },
+     {
+      "type": "build",
+      "zh": "早知道会下雨，我就带伞了。",
+      "ans": "If I had known it would rain , I would have brought an umbrella ."
+     },
+     {
+      "type": "build",
+      "zh": "如果没有那次延误，我们就不会认识了。",
+      "ans": "If there had been no delay , we would never have met ."
+     }
+    ]
+   },
+   "shadow": [
+    "Some problems are inevitable when you travel.",
+    "If I hadn't left the window open, Mango wouldn't have run away.",
+    "You even negotiated a free upgrade!",
+    "Let's make an alternative plan for rainy days.",
+    "I'd like that. A lot."
+   ],
+   "role": {
+    "scene": "You are checking in for your flight home at the airport counter.",
+    "turns": [
+     {
+      "agent": "Good morning. Where are you flying to today?",
+      "intent": "说你要飞上海",
+      "model": "Good morning. I'm flying to Shanghai."
+     },
+     {
+      "agent": "Can I see your passport, please? Any bags to check in?",
+      "intent": "递上护照，说有一个行李箱要托运",
+      "model": "Here you are. I have one suitcase to check in."
+     },
+     {
+      "agent": "Would you like a window seat or an aisle seat?",
+      "intent": "要靠窗的座位",
+      "model": "A window seat, please."
+     },
+     {
+      "agent": "Your flight leaves from Gate 12. Boarding starts at 9:20.",
+      "intent": "道谢，再问航班今天准时吗",
+      "model": "Thank you. Is the flight on time today?"
+     },
+     {
+      "agent": "Yes, right on time. Have a nice flight!",
+      "intent": "道谢，说这一周过得很开心",
+      "model": "Thanks! I had a wonderful week here."
+     }
+    ]
+   }
+  }
+ ]
+}

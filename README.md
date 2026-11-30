@@ -1,0 +1,78 @@
+# Ysa's English Trip
+
+Story-based English lessons for Ysa, with spaced-repetition review, a mistakes notebook and a progress page. A coach account (Yuxuan) can see each learner's progress.
+
+- **Front end:** plain HTML/CSS/JS in `public/`. No build step, and no outside fonts or scripts, so nothing gets blocked in China.
+- **Back end:** Cloudflare Pages Functions in `functions/api/`.
+- **Database:** Cloudflare D1 (SQLite), schema in `migrations/`.
+- **Cost:** $0 on Cloudflare's free tier.
+
+## Deploy (first time, about 10 minutes)
+
+You need Node.js 18+ and a free Cloudflare account (https://dash.cloudflare.com/sign-up).
+
+```bash
+git clone https://github.com/<you>/ysa-english.git
+cd ysa-english
+npm install
+
+# 1. Log in to Cloudflare (opens your browser)
+npx wrangler login
+
+# 2. Create the database, then paste the printed database_id into wrangler.toml
+npx wrangler d1 create ysa-english-db
+
+# 3. Create the tables
+npm run db:remote
+
+# 4. Create the Pages project and publish the site
+npx wrangler pages project create ysa-english --production-branch main
+npm run deploy
+
+# 5. Set the invite codes (choose your own; Ysa needs the learner one to sign up)
+npx wrangler pages secret put INVITE_CODE --project-name ysa-english
+npx wrangler pages secret put COACH_CODE  --project-name ysa-english
+npm run deploy   # publish again so the codes take effect
+```
+
+The site is now live at `https://ysa-english.pages.dev` (the exact address is printed by `npm run deploy`).
+
+1. Open the site, tap **注册**, and sign up with your **COACH_CODE**. That makes your account the coach account.
+2. Send Ysa the address and the **INVITE_CODE**. She signs up the same way.
+3. If she used the offline file before: in the file, open **设置 → 导出进度** and copy the text. On the website, paste it into **设置 → 从离线版导入进度**.
+
+## Updating
+
+- **Change code or content:** edit the files, then run `npm run deploy`.
+- **Add a new week:** add `public/content/week2.json` (same shape as `week1.json`), list it in `public/content/index.json`, then run `npm run deploy`. Progress carries over automatically.
+- **Change the database:** add a new file in `migrations/` (for example `0002_xxx.sql`), then run `npm run db:remote`.
+
+## Run it on your Mac
+
+```bash
+printf 'INVITE_CODE=test-learner\nCOACH_CODE=test-coach\n' > .dev.vars
+npm run db:local
+npm run dev        # http://localhost:8788
+```
+
+## China access
+
+`*.pages.dev` addresses can be slow or blocked in mainland China, and this changes over time and between networks. If Ysa can't open the site without a VPN, the cheapest fix is a custom domain (about US$10/year) added under **Pages → ysa-english → Custom domains**. If that is still unreliable, the same code can move to a mainland host, which needs ICP filing (备案).
+
+## API
+
+All routes are under `/api`. They take and return JSON, and are authenticated with an HttpOnly `sid` cookie.
+
+| Route | What it does |
+|---|---|
+| `POST register` | `{username, password, invite}`. The invite code decides the role (learner or coach). |
+| `POST login` / `POST logout` | Session cookie. Locks for 15 min after 8 failed attempts. |
+| `GET state?today=` | Everything for one learner: words, lessons, study days, mistakes, settings, feedback. A coach can add `uid=`. |
+| `POST lesson` | Finished episode: scores, new words, mistakes. |
+| `POST review` | `{word, grade 0/1/2}`. The server sets the next review date (1, 2, 4, 7, 15, 30, 60 days). |
+| `POST mistakes/fix` | Mark a mistake as learned. |
+| `POST settings` / `POST feedback` | Voice and speed settings, end-of-week feedback. |
+| `POST import` | Import progress from the offline file. |
+| `GET coach` | Summary of every learner (coach only). |
+
+Passwords are hashed with PBKDF2-SHA256 (100k iterations). Only a hash of each session token is stored.
