@@ -27,11 +27,11 @@ let lastScreen = "";
 function render(html, screenKey) { app.innerHTML = html; anim(screenKey); }
 function anim(screenKey) {
   if (screenKey !== lastScreen) {
-    lastScreen = screenKey; app.classList.remove("anim"); void app.offsetWidth; app.classList.add("anim");
+    lastScreen = screenKey;
     window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
   }
 }
-function confetti() {
+function confetti() { return;
   if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const box = document.createElement("div"); box.className = "confetti";
   const colors = ["#e0412b", "#ffd23f", "#0b6b5c", "#3fc2a8", "#ff8a65"];
@@ -261,7 +261,7 @@ function wireMC(box, opts, onDone) {
 }
 function addMistake(kind, prompt, answer, correct) { L.mistakes.push({ kind, prompt, answer, correct }); }
 let lastPct = 0;
-function animateBar() { const b = $("pbar"); if (!b) return; const to = +b.dataset.to; requestAnimationFrame(() => requestAnimationFrame(() => { b.style.width = to + "%"; lastPct = to; })); }
+function animateBar() { const b = $("pbar"); if (!b) return; const to = +b.dataset.to; b.style.width = to + "%"; lastPct = to; }
 function frame(inner) {
   const pct = Math.round((L.step / (STEPS.length - 1)) * 100);
   return `<div class="row" style="margin-top:0;justify-content:space-between"><button class="btn ghost small" id="exit">← 回主页</button><span class="label">${L.ep.emoji} ${esc(L.ep.title)}</span></div>
@@ -476,7 +476,7 @@ function wirePron(target, isRole, onScore) {
       const tw = normWords(target);
       let best = { score: -1 };
       alts.forEach((a) => { const hit = matchWords(tw, normWords(a)); const sc = Math.round((hit.filter(Boolean).length / Math.max(1, tw.length)) * 100); if (sc > best.score) best = { score: sc, hit, text: a }; });
-      out.innerHTML = pronHTML(target, best.text, best.hit, best.score, isRole); out.classList.remove("pop"); void out.offsetWidth; out.classList.add("pop");
+      out.innerHTML = pronHTML(target, best.text, best.hit, best.score, isRole); 
       onScore(best.score);
     };
     rec.onerror = (e) => {
