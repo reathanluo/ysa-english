@@ -24,7 +24,7 @@ async function api(path, body) {
 }
 // Render a screen. Animate only when the screen actually changes (not on small re-renders).
 let lastScreen = "";
-function render(html, screenKey) { app.innerHTML = html; anim(screenKey); }
+function render(html, screenKey) { closeGloss(); app.innerHTML = html; anim(screenKey); }
 function anim(screenKey) {
   if (screenKey !== lastScreen) {
     lastScreen = screenKey;
@@ -108,10 +108,88 @@ function streak() {
 }
 function nextEpisode() { const done = doneMap(); return EPISODES.find((e) => !done[epKey(e)]); }
 
+// ================= tap-a-word dictionary =================
+let G = null;               // glossary: {e: entries, f: forms, p: phrases}
+const PH = new Map();       // first base word -> phrases (as arrays), longest first
+const WORD_RE = /[\p{L}]+(?:[-'’][\p{L}]+)*/gu;
+const FORM_NAMES = {};
+function buildPhraseIndex() {
+  PH.clear();
+  for (const p of G.p) { const a = p.split(" "); if (!PH.has(a[0])) PH.set(a[0], []); PH.get(a[0]).push(a); }
+  for (const list of PH.values()) list.sort((x, y) => y.length - x.length);
+}
+const lowOf = (w) => w.toLowerCase().replace(/’/g, "'");
+function lookup(surface) {
+  if (!G) return null;
+  const low = lowOf(surface);
+  const f = G.f[low] || G.f[low.replace(/'s$/, "")];
+  const key = f ? f[0] : G.e[low] ? low : G.e[low.replace(/'s$/, "")] ? low.replace(/'s$/, "") : null;
+  if (!key || !G.e[key]) return null;
+  return { key, base: f ? f[1] : low, e: G.e[key] };
+}
+// Turn a sentence into HTML where every known word (and phrase) can be tapped.
+function rich(text) {
+  if (!G) return esc(text);
+  const toks = []; let last = 0, m;
+  WORD_RE.lastIndex = 0;
+  while ((m = WORD_RE.exec(text))) { toks.push({ s: m.index, e: m.index + m[0].length, w: m[0] }); }
+  const base = toks.map((t) => { const low = lowOf(t.w); const f = G.f[low]; return f ? f[1] : low; });
+  let out = "", i = 0;
+  while (i < toks.length) {
+    const t = toks[i];
+    out += esc(text.slice(last, t.s));
+    let used = 0, key = null;
+    for (const ph of PH.get(base[i]) || []) {
+      if (i + ph.length > toks.length) continue;
+      let ok = true;
+      for (let j = 0; j < ph.length && ok; j++) {
+        if (base[i + j] !== ph[j]) ok = false;
+        else if (j > 0 && !/^[\s-]*$/.test(text.slice(toks[i + j - 1].e, toks[i + j].s))) ok = false;
+      }
+      if (ok) { used = ph.length; key = ph.join(" "); break; }
+    }
+    if (used > 1) {
+      const end = toks[i + used - 1].e; const e = G.e[key];
+      out += `<span class="wd ph ${e.u ? "hl" : ""} ${e.l ? "lw" : ""}" data-k="${esc(key)}">${esc(text.slice(t.s, end))}</span>`;
+      last = end; i += used; continue;
+    }
+    const r = lookup(t.w);
+    out += r ? `<span class="wd ${r.e.u ? "hl" : ""} ${r.e.l ? "lw" : ""}" data-k="${esc(r.key)}">${esc(t.w)}</span>` : esc(t.w);
+    last = t.e; i++;
+  }
+  return out + esc(text.slice(last));
+}
+function closeGloss() { const g = $("gloss"); if (g) g.hidden = true; document.querySelectorAll(".wd.sel").forEach((x) => x.classList.remove("sel")); }
+function openGloss(el) {
+  const key = el.dataset.k, e = G && G.e[key]; if (!e) return;
+  const surface = el.textContent.trim();
+  let g = $("gloss");
+  if (!g) { g = document.createElement("div"); g.id = "gloss"; g.className = "gloss"; document.body.appendChild(g); }
+  document.querySelectorAll(".wd.sel").forEach((x) => x.classList.remove("sel")); el.classList.add("sel");
+  const low = lowOf(surface);
+  const baseWord = e.b || (key !== low && !key.includes(" ") ? key : null);
+  g.innerHTML = `<div class="gl-top"><div><span class="gl-word">${esc(surface)}</span> <button class="btn teal small" id="glsay">🔊</button></div><button class="gl-x" id="glx" aria-label="关闭">✕</button></div>
+    ${baseWord && baseWord !== low ? `<div class="note" style="margin-top:2px">原形 <b>${esc(baseWord)}</b> <span class="ipa">${esc(e.b ? "" : e.i || "")}</span></div>` : `<div class="ipa">${esc(e.i || "")}</div>`}
+    ${e.l ? `<span class="tag tag-yes" style="margin-top:6px">课程单词</span>` : ""}
+    <div class="gl-m">${esc(e.m).replace(/\n/g, "<br>")}</div>
+    ${e.x ? `<details style="margin-top:8px"><summary class="note" style="cursor:pointer">更多释义</summary><div class="gl-m note">${esc(e.x).replace(/\n/g, "<br>")}</div></details>` : ""}`;
+  g.hidden = false;
+  $("glx").onclick = closeGloss;
+  $("glsay").onclick = () => say(surface);
+  say(surface);
+}
+document.addEventListener("click", (ev) => {
+  const w = ev.target.closest && ev.target.closest(".wd");
+  if (w) { ev.stopPropagation(); openGloss(w); return; }
+  const g = $("gloss");
+  if (g && !g.hidden && !(ev.target.closest && ev.target.closest("#gloss"))) closeGloss();
+});
+
 async function loadContent() {
   const idx = await (await fetch("/content/index.json", { cache: "no-cache" })).json();
   WEEKS = await Promise.all(idx.weeks.map(async (w) => (await fetch("/content/" + w.file, { cache: "no-cache" })).json()));
   EPISODES = WEEKS.flatMap((w) => w.days.map((d) => ({ ...d, week: w.week })));
+  try { G = await (await fetch("/content/glossary.json", { cache: "no-cache" })).json(); buildPhraseIndex(); } catch { G = null; }
 }
 async function loadState() { S = await api("state?today=" + today()); S.settings = S.settings || {}; }
 
@@ -290,9 +368,10 @@ function lesson() {
   }
   if (k === "story") {
     const c = d.story[L.sub];
-    h = `<div class="card"><div class="label">Story · part ${L.sub + 1}/${d.story.length} · 点任意句子听 · 中文默认隐藏</div>
+    h = `<div class="card"><div class="label">Story · part ${L.sub + 1}/${d.story.length} · ▶ 听整句 · 点单词看意思</div>
      <div class="row" style="margin-top:6px"><button class="btn teal small" id="all">▶ 听这一段</button><button class="btn ghost small" id="tzh">${L.zh ? "隐藏中文" : "显示中文"}</button></div>
-     <div style="margin-top:12px">${c.lines.map((l, i) => `<div class="line" data-i="${i}"><div class="t">${esc(l[0])}</div>${L.zh ? `<div class="c">${esc(l[1])}</div>` : ""}</div>`).join("")}</div>
+     ${G ? `<p class="note" style="margin:10px 0 0"><span class="lg lw">红线</span> 课程单词 · <span class="lg hl">虚线</span> 可能不认识的词 · 其他单词也可以点</p>` : ""}
+     <div style="margin-top:12px">${c.lines.map((l, i) => `<div class="line" data-i="${i}"><button class="say1" data-say1="${i}" aria-label="听这句">▶</button><div><div class="t">${rich(l[0])}</div>${L.zh ? `<div class="c">${esc(l[1])}</div>` : ""}</div></div>`).join("")}</div>
      <div style="margin-top:18px;font-weight:700;font-size:19px">${esc(c.q.q)}</div>
      <div class="opts" id="mc">${mcHTML(c.q.o)}</div><div id="fb"></div>
      <div class="row"><button class="btn" id="nx" disabled>${L.sub < d.story.length - 1 ? "继续故事" : "去语法"}</button></div></div>`;
@@ -315,7 +394,7 @@ function lesson() {
     const s = d.shadow[L.sub];
     h = `<div class="card"><div class="label">Shadowing 跟读 · ${L.sub + 1}/${d.shadow.length}</div>
      <p class="note">听一遍 → 大声跟着说 2–3 遍，模仿语调和停顿。可以录下来对比。</p>
-     <div class="line" id="sl" style="font-size:22px;font-weight:700;padding:16px;background:var(--tealbg)">${esc(s)}</div>
+     <div class="line" id="sl" style="display:block;font-size:22px;font-weight:700;padding:16px;background:var(--tealbg)">${rich(s)}</div>
      <div class="row"><button class="btn teal" id="hear">▶ 听</button><button class="btn" id="pron">🎯 测发音</button><button class="btn ghost" id="rec">🎙 录我的</button><button class="btn ghost" id="mine" hidden>▶ 听我的</button></div>
      <p class="note" id="recmsg"></p><div id="pronout"></div>
      <div class="label" style="margin-top:14px">跟读感觉如何？</div>
@@ -324,9 +403,9 @@ function lesson() {
   if (k === "role") {
     const r = d.role; const t = r.turns[L.sub];
     h = `<div class="card"><div class="label">Role-play 情景对话 · ${L.sub + 1}/${r.turns.length}</div><p class="note" style="margin:4px 0 12px">${esc(r.scene)}</p>
-     <div class="agent" id="ag">🧑‍✈️ ${esc(t.agent)}</div>
+     <div class="agent" id="ag"><button class="say1" id="agsay" aria-label="听">▶</button> 🧑‍✈️ ${rich(t.agent)}</div>
      <div class="intent"><div class="label">你要说 Your turn</div><div style="font-weight:700">${esc(t.intent)}</div><div class="note">先用英语大声说出来，再看参考答案。说得不一样也没关系！</div></div>
-     ${L.reveal ? `<div class="me" id="md">🙋‍♀️ ${esc(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button></div><div id="pronout"></div>
+     ${L.reveal ? `<div class="me" id="md">🙋‍♀️ ${rich(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button></div><div id="pronout"></div>
       <div class="label" style="margin-top:14px">你刚才说出来了吗？</div><div class="row" style="margin-top:6px">${[["yes", "说出来了"], ["part", "说了一部分"], ["no", "没说出来"]].map(([k2, tt]) => `<button class="btn ghost small" data-rr="${k2}">${tt}</button>`).join("")}</div>`
       : `<div class="row"><button class="btn" id="rv">我说完了，看参考答案</button></div>`}</div>`;
   }
@@ -388,7 +467,7 @@ function wireLesson(k) {
   }
   if (k === "story") {
     const c = d.story[L.sub];
-    app.querySelectorAll(".line").forEach((el) => (el.onclick = () => say(c.lines[+el.dataset.i][0], el)));
+    app.querySelectorAll("[data-say1]").forEach((b) => (b.onclick = () => { const i = +b.dataset.say1; say(c.lines[i][0], app.querySelector(`.line[data-i="${i}"]`)); }));
     $("tzh").onclick = () => { L.zh = !L.zh; lesson(); };
     $("all").onclick = () => {
       if (!TTS) return noAudio(); stopSpeech();
@@ -422,14 +501,14 @@ function wireLesson(k) {
     nx.onclick = () => { L.toks = null; L.built = null; L.checked = null; if (L.sub < d.grammar.ex.length - 1) { L.sub++; lesson(); } else nextStep(); };
   }
   if (k === "shadow") {
-    const s = d.shadow[L.sub]; $("hear").onclick = () => say(s, $("sl")); $("sl").onclick = () => say(s, $("sl"));
+    const s = d.shadow[L.sub]; $("hear").onclick = () => say(s, $("sl")); 
     if (!L.heard) { L.heard = 1; say(s, $("sl")); }
     wireRec();
     wirePron(s, false, (sc) => { const a = L.speaking.scores; const ex = a.find((x) => x.t === s); if (ex) ex.score = Math.max(ex.score, sc); else a.push({ t: s, score: sc, kind: "shadow" }); saveResume(); });
     app.querySelectorAll("[data-sr]").forEach((b) => (b.onclick = () => { const r = L.speaking.shadow; r[b.dataset.sr] = (r[b.dataset.sr] || 0) + 1; L.heard = 0; if (L.sub < d.shadow.length - 1) { L.sub++; lesson(); } else nextStep(); }));
   }
   if (k === "role") {
-    const t = d.role.turns[L.sub]; $("ag").onclick = () => say(t.agent, $("ag"));
+    const t = d.role.turns[L.sub]; $("agsay").onclick = () => say(t.agent, $("ag"));
     if (!L.reveal && !L.heard) { L.heard = 1; say(t.agent, $("ag")); }
     if ($("rv")) $("rv").onclick = () => { L.reveal = true; lesson(); say(t.model, $("md")); };
     if ($("hm")) $("hm").onclick = () => say(t.model, $("md"));

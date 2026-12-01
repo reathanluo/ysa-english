@@ -45,6 +45,8 @@ The site is now live at `https://ysa-english.pages.dev` (the exact address is pr
 
 - **Change code or content:** edit the files, then run `npm run deploy`.
 - **Add a new week:** write `content-src/weekN.js` (copy the format of `week2.js`), then run `node scripts/build-week.js N` to create `public/content/weekN.json` and list it in `index.json`. Run `node scripts/validate.js` to check that no word, title, sentence or grammar topic repeats, then `npm run deploy`. Progress carries over automatically.
+- **Word look-up (tap a word):** meanings and pronunciations come from `public/content/glossary.json`. After adding a week, rebuild it from the free ECDICT dictionary (details at the top of `scripts/build-glossary.py`):
+  `curl -L -o /tmp/ecdict.csv https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv && python3 scripts/build-glossary.py /tmp/ecdict.csv`
 - **Change the database:** add a new file in `migrations/` (for example `0002_xxx.sql`), then run `npm run db:remote`.
 
 ## Content so far
