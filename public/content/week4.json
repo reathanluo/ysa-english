@@ -92,12 +92,12 @@
       ]
      ],
      "q": {
-      "q": "Where did they agree to meet?",
+      "q": "Who got to the meeting point first?",
       "o": [
-       "Shinjuku Station",
-       "The airport",
-       "Their hotel",
-       "Shibuya Crossing"
+       "Leo",
+       "Mia",
+       "They arrived together",
+       "Neither — they met at the hotel"
       ]
      }
     },
@@ -117,12 +117,12 @@
       ]
      ],
      "q": {
-      "q": "Why couldn't Mia call Leo?",
+      "q": "Why did Mia end up in a department store?",
       "o": [
-       "Her phone battery had died",
-       "She had lost her phone",
-       "She didn't have his number",
-       "There was no signal"
+       "The signposts were so confusing that she took a wrong turn",
+       "She wanted to go shopping",
+       "Leo told her to go there",
+       "She took the wrong train"
       ]
      }
     },
@@ -138,12 +138,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo say to do if they got lost?",
+      "q": "Which piece of Leo's advice helped Mia?",
       "o": [
-       "Go to the nearest landmark",
-       "Wait at the ticket gate",
-       "Call the police",
-       "Go back to the hotel"
+       "If you get lost, go to the nearest landmark",
+       "Always charge your phone",
+       "Always carry a paper map",
+       "Take a taxi if you're lost"
       ]
      }
     },
@@ -163,12 +163,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo's sign say?",
+      "q": "Why did Mia say \"Now we're even\"?",
       "o": [
-       "MIA (THE LOST ONE)",
-       "WELCOME TO TOKYO",
-       "LEO (THE FISH)",
-       "SHINJUKU"
+       "They had both made a funny sign about each other",
+       "Leo paid for her ticket",
+       "They had both got lost",
+       "They arrived at the same time"
       ]
      }
     }
@@ -343,12 +343,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia want?",
+      "q": "How did Mia explain what she wanted?",
       "o": [
-       "A trim and a short fringe",
-       "A completely new style",
-       "Her hair dyed",
-       "Longer hair"
+       "She showed a photo on her phone",
+       "She spoke Japanese",
+       "Leo translated for her",
+       "She drew a picture"
       ]
      }
     },
@@ -368,12 +368,12 @@
       ]
      ],
      "q": {
-      "q": "What did the hairdresser almost do by mistake?",
+      "q": "\"She hoped for the best\" means…",
       "o": [
-       "Dye her hair",
-       "Cut it very short",
-       "Wash it with cold water",
-       "Give her a perm"
+       "She couldn't control the result, so she just hoped it would be OK",
+       "She expected the best haircut ever",
+       "She asked for the best hairdresser",
+       "She paid extra for a better cut"
       ]
      }
     },
@@ -393,12 +393,12 @@
       ]
      ],
      "q": {
-      "q": "How did the haircut turn out?",
+      "q": "Which is TRUE about the haircut?",
       "o": [
-       "Shorter than she asked for, but it looked good",
-       "Exactly like the photo",
-       "Terrible",
-       "Too long"
+       "It was shorter than she asked for, but it suited her",
+       "It was exactly what she asked for",
+       "Her hair was dyed brown",
+       "It took two hours"
       ]
      }
     },
@@ -418,12 +418,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo think of Mia's haircut?",
+      "q": "You only want a little cut. What do you say?",
       "o": [
-       "He thought she looked gorgeous",
-       "He didn't notice it",
-       "He thought it was too short",
-       "He laughed at it"
+       "Just a trim, please. Not too short.",
+       "Please cut my hair a little short much.",
+       "I want short a bit hair.",
+       "Cut, but no cut many."
       ]
      }
     }
@@ -598,12 +598,12 @@
       ]
      ],
      "q": {
-      "q": "How do you order at this shop?",
+      "q": "Why did Leo think the ramen must be good?",
       "o": [
-       "From a vending machine",
-       "From a waiter",
-       "At the counter",
-       "On your phone"
+       "People stayed in the queue even though it was cold",
+       "It was very expensive",
+       "It had a famous chef",
+       "Mia had been there before"
       ]
      }
     },
@@ -623,12 +623,12 @@
       ]
      ],
      "q": {
-      "q": "Where did they sit?",
+      "q": "Why was ordering so difficult?",
       "o": [
-       "At the counter",
-       "At a big table",
-       "Outside",
-       "In a private room"
+       "The machine's buttons were all in Japanese",
+       "The machine was broken",
+       "There were no pictures at all",
+       "They had no cash"
       ]
      }
     },
@@ -648,12 +648,12 @@
       ]
      ],
      "q": {
-      "q": "What was wrong with Leo's first bowl?",
+      "q": "What did the big red button turn out to be?",
       "o": [
-       "It had only toppings and no noodles",
-       "It was too spicy",
-       "It was cold",
-       "It was the wrong size"
+       "Extra toppings, with no noodles",
+       "A large bowl of noodles",
+       "Extra spicy ramen",
+       "A cold drink"
       ]
      }
     },
@@ -673,12 +673,12 @@
       ]
      ],
      "q": {
-      "q": "Why do people slurp noodles in Japan?",
+      "q": "Why did the chef give Leo a thumbs-up?",
       "o": [
-       "To show they're enjoying it",
-       "Because the noodles are hot",
-       "Because they're in a hurry",
-       "Because it's rude to talk"
+       "Leo was slurping loudly, which shows he enjoyed the food",
+       "Leo paid extra",
+       "Leo finished first",
+       "Leo thanked him in Japanese"
       ]
      }
     }
@@ -853,12 +853,12 @@
       ]
      ],
      "q": {
-      "q": "What do you have to do before you get in?",
+      "q": "Which of these was one of the onsen rules?",
       "o": [
-       "Rinse your body",
-       "Take a photo",
-       "Put on a swimsuit",
-       "Drink some water"
+       "Don't put your towel in the water",
+       "Swimming is allowed",
+       "You can bring your phone in",
+       "You must wear a swimsuit"
       ]
      }
     },
@@ -878,12 +878,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo have to do about his tattoo?",
+      "q": "How did the onsen deal with Leo's tattoo?",
       "o": [
-       "Cover it with a plaster",
-       "Leave the onsen",
-       "Pay extra",
-       "Nothing at all"
+       "They let him in as long as he covered it",
+       "They didn't let him in",
+       "They charged him extra",
+       "Nobody noticed it"
       ]
      }
     },
@@ -903,12 +903,12 @@
       ]
      ],
      "q": {
-      "q": "Why was Mia embarrassed?",
+      "q": "What rule did Mia break by accident?",
       "o": [
        "She wore her slippers into the bath",
-       "She forgot her towel",
-       "She took a photo",
-       "She fell into the water"
+       "She put her towel in the water",
+       "She took her phone in",
+       "She didn't rinse before getting in"
       ]
      }
     },
@@ -928,12 +928,12 @@
       ]
      ],
      "q": {
-      "q": "How did the old lady react when Mia came back?",
+      "q": "\"But I'm not talking about the slippers.\" What does this show?",
       "o": [
-       "She laughed and waved her over",
-       "She was angry",
-       "She left",
-       "She called the staff"
+       "She's still a bit embarrassed about it",
+       "She lost her slippers",
+       "She loved the slippers",
+       "She's angry with Leo"
       ]
      }
     }
@@ -1108,12 +1108,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo make for the trip?",
+      "q": "Why did Mia laugh at Leo's plan?",
       "o": [
-       "A detailed itinerary",
-       "A video",
-       "A restaurant booking",
-       "A list of souvenirs"
+       "He had planned their holiday down to the minute",
+       "He had forgotten the bus times",
+       "He wanted to go alone",
+       "He planned to climb to the top of Fuji"
       ]
      }
     },
@@ -1133,12 +1133,12 @@
       ]
      ],
      "q": {
-      "q": "What will they be doing this time tomorrow?",
+      "q": "\"By lunchtime, we'll have taken a hundred photos.\" When will the photos be taken?",
       "o": [
-       "Sitting by the lake, looking at Fuji",
-       "Flying home",
-       "Sleeping in the hotel",
-       "Shopping in Tokyo"
+       "Before lunchtime",
+       "After lunchtime",
+       "Exactly at lunchtime",
+       "Tomorrow evening"
       ]
      }
     },
@@ -1158,12 +1158,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia see when she woke up?",
+      "q": "Leo didn't move for two hours on the bus. Why?",
       "o": [
-       "The sunrise turning the mountain pink",
-       "Heavy rain",
-       "A traffic jam",
-       "Leo asleep"
+       "He didn't want to wake Mia",
+       "His leg was hurt",
+       "He was asleep too",
+       "The bus was too full"
       ]
      }
     },
@@ -1183,12 +1183,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia write on the postcard?",
+      "q": "What was Leo about to do just before the bus came?",
       "o": [
-       "Remember this day",
-       "I miss you",
-       "Wish you were here",
-       "See you soon"
+       "Say something important to Mia",
+       "Take a photo of the lake",
+       "Buy a postcard",
+       "Call his brother"
       ]
      }
     }
@@ -1363,12 +1363,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo keep doing?",
+      "q": "Why did Mia mention the weather?",
       "o": [
-       "Starting to say something, then talking about the weather",
-       "Taking photos",
-       "Looking at his phone",
-       "Eating snacks"
+       "She noticed Leo kept changing the subject",
+       "She was cold",
+       "It had started raining",
+       "She wanted to go back inside"
       ]
      }
     },
@@ -1388,12 +1388,12 @@
       ]
      ],
      "q": {
-      "q": "Where does Leo think he should have said it?",
+      "q": "What does Leo's brother think?",
       "o": [
-       "At the lake",
-       "On the bus",
-       "At the airport",
-       "In Bangkok"
+       "Leo has had plenty of chances and should stop waiting",
+       "Leo should wait until next year",
+       "Leo should go home",
+       "Leo should talk about the weather"
       ]
      }
     },
@@ -1413,12 +1413,12 @@
       ]
      ],
      "q": {
-      "q": "How long did Grandma wait for Mia's grandfather?",
+      "q": "What is Grandma's advice?",
       "o": [
-       "Two years",
-       "Two weeks",
-       "Two months",
-       "Ten years"
+       "Don't wait too long to say how you feel",
+       "Wait two years, like she did",
+       "Always let the man speak first",
+       "Forget about Leo"
       ]
      }
     },
@@ -1438,12 +1438,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo ask in his message?",
+      "q": "Why did Leo read his message ten times?",
       "o": [
-       "To meet at the shrine at sunrise",
-       "To go home early",
-       "To have dinner together",
-       "To call his brother"
+       "He was nervous and wanted it to be just right",
+       "He couldn't read Japanese",
+       "His phone was broken",
+       "He had forgotten to write it"
       ]
      }
     }
@@ -1615,12 +1615,12 @@
       ]
      ],
      "q": {
-      "q": "Who arrived at the shrine first?",
+      "q": "\"Neither of them had slept much.\" What does this suggest?",
       "o": [
-       "Leo",
-       "Mia",
-       "They arrived together",
-       "Neither of them came"
+       "Both of them were nervous about the morning",
+       "The hotel was noisy",
+       "They had been to a party",
+       "They still had jet lag"
       ]
      }
     },
@@ -1640,12 +1640,12 @@
       ]
      ],
      "q": {
-      "q": "What does Leo say made everything easy?",
+      "q": "What does Leo mean by \"But not for this\"?",
       "o": [
-       "Mia being there",
-       "Good planning",
-       "His phone",
-       "Good maps"
+       "He can't plan his feelings the way he plans a trip",
+       "He didn't plan to come to the shrine",
+       "He forgot his itinerary",
+       "He doesn't like plans any more"
       ]
      }
     },
@@ -1665,12 +1665,12 @@
       ]
      ],
      "q": {
-      "q": "What was written on the back of the sign?",
+      "q": "Why did Mia add \"I mean, I really like you too\"?",
       "o": [
-       "MIA, WILL YOU BE MY GIRLFRIEND?",
-       "LEO (THE FISH)",
-       "REMEMBER THIS DAY",
-       "WELCOME TO TOKYO"
+       "She wanted to say it clearly, not just \"So do I\"",
+       "She didn't understand Leo",
+       "She was saying no politely",
+       "She was talking about Tokyo"
       ]
      }
     },
@@ -1690,12 +1690,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia write at the end of her notebook?",
+      "q": "What does \"To be continued\" tell us?",
       "o": [
-       "To be continued",
-       "The end",
-       "I miss Tokyo",
-       "See you in Bangkok"
+       "Their story — and her English learning — isn't over",
+       "She will stop writing",
+       "She needs a new notebook",
+       "The trip was cancelled"
       ]
      }
     }

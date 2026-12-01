@@ -68,9 +68,15 @@ npm run db:local
 npm run dev        # http://localhost:8788
 ```
 
+The pronunciation check uses Workers AI, which always runs on Cloudflare, so `npm run dev` needs you to be logged in (`npx wrangler login`). It uses a little of the free daily allowance (10,000 neurons/day, about 3.5 hours of audio).
+
 ## China access
 
 `*.pages.dev` addresses can be slow or blocked in mainland China, and this changes over time and between networks. If Ysa can't open the site without a VPN, the cheapest fix is a custom domain (about US$10/year) added under **Pages → ysa-english → Custom domains**. If that is still unreliable, the same code can move to a mainland host, which needs ICP filing (备案).
+
+## Pronunciation check
+
+The learner records a sentence, the browser uploads it to `POST /api/transcribe`, and Workers AI (`@cf/openai/whisper-large-v3-turbo`) writes down what it heard. The app compares that with the target sentence word by word. If the AI binding isn't available, the app falls back to the browser's own speech recognition. The binding is the `[ai]` section in `wrangler.toml`.
 
 ## API
 
@@ -86,6 +92,8 @@ All routes are under `/api`. They take and return JSON, and are authenticated wi
 | `POST mistakes/fix` | Mark a mistake as learned. |
 | `POST settings` / `POST feedback` | Voice and speed settings, end-of-week feedback. |
 | `POST import` | Import progress from the offline file. |
+| `POST transcribe` | Raw audio in, `{text}` out (Workers AI Whisper). |
+| `POST words/mark` | `{word, known}`: change a word's 认识/不认识 mark. |
 | `GET coach` | Summary of every learner (coach only). |
 
 Passwords are hashed with PBKDF2-SHA256 (100k iterations). Only a hash of each session token is stored.

@@ -92,12 +92,12 @@
       ]
      ],
      "q": {
-      "q": "Why did Mia wake up so early?",
+      "q": "What can we guess about Mia's first night back?",
       "o": [
-       "She still had jet lag",
-       "She had an early meeting",
-       "Her alarm was wrong",
-       "Her neighbour was noisy"
+       "She didn't sleep well because of jet lag",
+       "She went to bed very late after a party",
+       "She unpacked everything before bed",
+       "She slept until the afternoon"
       ]
      }
     },
@@ -117,12 +117,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia do at breakfast?",
+      "q": "What does Mia's 'old routine' tell us about her?",
       "o": [
-       "She wrote three goals on a note",
-       "She went back to sleep",
-       "She called Leo",
-       "She unpacked everything"
+       "She used to spend too much time on her phone",
+       "She used to exercise every morning",
+       "She never drank coffee",
+       "She used to work from home"
       ]
      }
     },
@@ -142,12 +142,12 @@
       ]
      ],
      "q": {
-      "q": "Why did Mia change \"ten\" to \"five\"?",
+      "q": "\"A small habit is better than a big plan.\" What does Mia mean?",
       "o": [
-       "She wanted a goal she could really keep",
-       "She made a spelling mistake",
-       "Ten words was too easy",
-       "Leo told her to"
+       "Doing a little every day beats planning a lot and giving up",
+       "Small plans are always cheaper",
+       "She doesn't like making plans",
+       "Big plans are only for weekends"
       ]
      }
     },
@@ -167,12 +167,12 @@
       ]
      ],
      "q": {
-      "q": "How did Leo's message make Mia feel?",
+      "q": "Leo asks, \"Back home safely?\" Which reply sounds the most natural?",
       "o": [
-       "More motivated",
-       "More tired",
-       "Worried",
-       "Angry"
+       "Yes, I got home last night. Still a bit jet-lagged, though!",
+       "Yes, I am back home safely last night.",
+       "Yes, safely I arrived home yesterday night is.",
+       "Back home safely, yes, I was it."
       ]
      }
     }
@@ -343,12 +343,12 @@
       ]
      ],
      "q": {
-      "q": "Why does Mia have to move?",
+      "q": "How long does Mia have to find a new place?",
       "o": [
-       "The landlord is selling the apartment",
-       "The rent went up",
-       "She lost her job",
-       "The building is too old"
+       "Two months",
+       "Two weeks",
+       "One year",
+       "Until Saturday"
       ]
      }
     },
@@ -368,12 +368,12 @@
       ]
      ],
      "q": {
-      "q": "What was good about the second apartment?",
+      "q": "Which sentence about the two apartments is TRUE?",
       "o": [
-       "Its location",
-       "Its size",
-       "Its price",
-       "Its garden"
+       "The cheaper one was bigger but further from the metro",
+       "The cheaper one was smaller and closer to the metro",
+       "Both of them were next to the metro",
+       "The second one was bigger and cheaper"
       ]
      }
     },
@@ -393,12 +393,12 @@
       ]
      ],
      "q": {
-      "q": "Why did Mia laugh?",
+      "q": "Why did the agent say \"That depends\"?",
       "o": [
-       "Living further away would help her walk more",
-       "The agent told a joke",
-       "The rent was very cheap",
-       "She saw Leo"
+       "The right choice depends on what matters more to Mia",
+       "He didn't know the prices",
+       "He wanted Mia to see more flats",
+       "He thought both flats were bad"
       ]
      }
     },
@@ -418,12 +418,12 @@
       ]
      ],
      "q": {
-      "q": "Which apartment did Mia choose?",
+      "q": "\"It's the best I can afford\" means…",
       "o": [
-       "The cheaper, bigger one",
-       "The smaller one near the metro",
-       "Neither of them",
-       "She stayed in her old one"
+       "It's the best one she has enough money for",
+       "It's the most expensive flat in Shanghai",
+       "She can't pay for it yet",
+       "It has the best view she has ever seen"
       ]
      }
     }
@@ -598,12 +598,12 @@
       ]
      ],
      "q": {
-      "q": "What happened on Friday?",
+      "q": "What mistake did Mia make on Thursday?",
       "o": [
-       "She felt dizzy on the metro",
-       "She lost her voice",
+       "She went to work even though she was ill",
+       "She forgot to take her medicine",
        "She missed the metro",
-       "She fell asleep at work"
+       "She stayed in bed all day"
       ]
      }
     },
@@ -623,12 +623,12 @@
       ]
      ],
      "q": {
-      "q": "Who told Mia to see a doctor?",
+      "q": "Which symptom did Mia NOT tell the doctor about?",
       "o": [
-       "Her mum",
-       "Leo",
-       "Her boss",
-       "The agent"
+       "A headache",
+       "A cough",
+       "A sore throat",
+       "A fever"
       ]
      }
     },
@@ -648,12 +648,12 @@
       ]
      ],
      "q": {
-      "q": "What side effect might the medicine have?",
+      "q": "Why did the doctor tell her to stop working so late?",
       "o": [
-       "It might make her sleepy",
-       "It might make her hungry",
-       "It might give her a headache",
-       "It might make her cough more"
+       "Late nights were making it harder for her to get better",
+       "Her boss had asked him to",
+       "The medicine only works in the morning",
+       "She was always late for work"
       ]
      }
     },
@@ -673,12 +673,12 @@
       ]
      ],
      "q": {
-      "q": "How did Mia use her sick days?",
+      "q": "You're not sure how often to take your medicine. What do you ask the pharmacist?",
       "o": [
-       "Reading and watching English cartoons",
-       "Working from home",
-       "Moving house",
-       "Visiting friends"
+       "How often should I take this?",
+       "How many often do I take it?",
+       "When is this medicine?",
+       "I take this how?"
       ]
      }
     }
@@ -853,12 +853,12 @@
       ]
      ],
      "q": {
-      "q": "Why hadn't Mia tried badminton before?",
+      "q": "Why does Mia keep asking herself \"What if I'm terrible?\"",
       "o": [
-       "She was afraid she'd be terrible",
-       "It was too expensive",
-       "She had no time",
-       "She didn't like sports"
+       "She's afraid of looking bad in front of other people",
+       "She thinks badminton is dangerous",
+       "She hurt her arm playing before",
+       "She thinks the class is too expensive"
       ]
      }
     },
@@ -878,12 +878,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia buy?",
+      "q": "Why did Mia arrive twenty minutes early?",
       "o": [
-       "A one-month membership",
-       "New shoes",
-       "A racket",
-       "A one-year membership"
+       "She was nervous",
+       "The class started early that day",
+       "She wanted to buy new shoes first",
+       "Her watch was wrong"
       ]
      }
     },
@@ -903,12 +903,12 @@
       ]
      ],
      "q": {
-      "q": "What was the coach's advice?",
+      "q": "What does the coach's advice tell us about her?",
       "o": [
-       "Don't worry about looking silly",
-       "Practise at home first",
-       "Buy better shoes",
-       "Watch videos before class"
+       "She's relaxed and encouraging",
+       "She's very strict",
+       "She only teaches young people",
+       "She doesn't like beginners"
       ]
      }
     },
@@ -928,12 +928,12 @@
       ]
      ],
      "q": {
-      "q": "What has Mia decided to do?",
+      "q": "What does Leo's joke about the cat in Bangkok mean?",
       "o": [
-       "Come to class every week",
-       "Stop playing",
-       "Become a coach",
-       "Buy a new racket"
+       "Mia seems far more confident than she used to be",
+       "Mia should look after cats again",
+       "Leo is still angry about the cat",
+       "Mia has lost her racket"
       ]
      }
     }
@@ -1108,12 +1108,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia use to do as a child?",
+      "q": "Why does the kitchen feel special to Mia?",
       "o": [
-       "Spend every summer at her grandma's",
-       "Live in Suzhou all year",
-       "Cook every day",
-       "Take the train to school"
+       "It reminds her of her childhood summers",
+       "It's very modern",
+       "It's where she learned English",
+       "It's bigger than her own kitchen"
       ]
      }
     },
@@ -1133,12 +1133,12 @@
       ]
      ],
      "q": {
-      "q": "How does Grandma measure the ingredients?",
+      "q": "\"You feel it with your hands\" means…",
       "o": [
-       "By feel, without a scale",
-       "With a kitchen scale",
-       "With a recipe book",
-       "With a phone app"
+       "You learn the right amounts from experience, not by measuring",
+       "You must cook without looking",
+       "Your hands must be warm",
+       "You should wear gloves"
       ]
      }
     },
@@ -1158,12 +1158,12 @@
       ]
      ],
      "q": {
-      "q": "When did Grandma's family eat meat?",
+      "q": "Why did Grandma pretend to be shocked?",
       "o": [
-       "Only at New Year",
-       "Every Sunday",
-       "Every day",
-       "Never"
+       "She was teasing Mia for buying frozen dumplings",
+       "She really hates frozen food",
+       "Mia had cut her finger",
+       "The pork was too expensive"
       ]
      }
     },
@@ -1183,12 +1183,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia do with the recipe?",
+      "q": "Why do you think Mia wrote the recipe in both Chinese and English?",
       "o": [
-       "She wrote it down in Chinese and English",
-       "She posted it online",
-       "She forgot it",
-       "She sold it to a restaurant"
+       "To keep it, share it and practise her English at the same time",
+       "Because Grandma can't read Chinese",
+       "Because a restaurant asked her to",
+       "So she could sell it online"
       ]
      }
     }
@@ -1363,12 +1363,12 @@
       ]
      ],
      "q": {
-      "q": "What was the problem with the call?",
+      "q": "Why did Mia say Leo looked like a fish?",
       "o": [
-       "The connection was bad",
-       "Leo was late",
-       "Mia's phone died",
-       "It was too noisy"
+       "His picture froze with his mouth open",
+       "He was swimming",
+       "He was wearing a fish costume",
+       "He was eating fish"
       ]
      }
     },
@@ -1388,12 +1388,12 @@
       ]
      ],
      "q": {
-      "q": "What is Leo's news?",
+      "q": "Why was Mia so surprised?",
       "o": [
-       "He's coming to Shanghai for two weeks",
-       "He's moving to Bangkok",
-       "He got a new job",
-       "He's going to Japan"
+       "Leo hadn't mentioned the trip before",
+       "Leo had changed his job",
+       "Leo was already in Shanghai",
+       "Leo's boss called her"
       ]
      }
     },
@@ -1413,12 +1413,12 @@
       ]
      ],
      "q": {
-      "q": "What hasn't Leo arranged yet?",
+      "q": "What has Leo already done for his trip?",
       "o": [
-       "His accommodation",
-       "His visa",
-       "His flight",
-       "His work"
+       "Applied for a visa",
+       "Booked a hotel",
+       "Bought a metro card",
+       "Found a tour guide"
       ]
      }
     },
@@ -1438,12 +1438,12 @@
       ]
      ],
      "q": {
-      "q": "What does Leo have to try?",
+      "q": "A friend asks, \"Can you show me around when I visit?\" Which yes sounds the most natural?",
       "o": [
-       "Everything, even stinky tofu",
-       "Only Western food",
-       "Grandma's dumplings",
-       "Badminton"
+       "Of course! I'd love to show you around.",
+       "Of course! I'd love showing around you.",
+       "Yes, I guide you very much.",
+       "Sure, I am showing."
       ]
      }
     }
@@ -1619,12 +1619,12 @@
       ]
      ],
      "q": {
-      "q": "How is Mia's new routine going?",
+      "q": "What does the old landlord's message show?",
       "o": [
-       "It's working well",
-       "She has given up",
-       "She goes to bed too late",
-       "She stopped playing badminton"
+       "She's happy Mia found a good place",
+       "She wants Mia to move back",
+       "She wants more rent",
+       "She is selling another flat"
       ]
      }
     },
@@ -1644,12 +1644,12 @@
       ]
      ],
      "q": {
-      "q": "Why is Leo's hotel convenient?",
+      "q": "What did Mia arrange for Leo's visit?",
       "o": [
-       "It's near Mia's office",
-       "It's near the airport",
-       "It's very cheap",
-       "It's near Grandma's house"
+       "A weekend trip to see Grandma",
+       "A badminton class",
+       "A hotel near the airport",
+       "A cooking class in Bangkok"
       ]
      }
     },
@@ -1669,12 +1669,12 @@
       ]
      ],
      "q": {
-      "q": "What does Mia tell Leo to do?",
+      "q": "Why does Mia say \"I've had a lot of practice\"?",
       "o": [
-       "Drink lots of water and rest",
-       "See a doctor at once",
-       "Cancel his flight",
-       "Take more medicine"
+       "She was ill recently, so she knows what to do",
+       "She studied medicine",
+       "She works in a pharmacy",
+       "Leo is often ill"
       ]
      }
     },
@@ -1698,12 +1698,12 @@
       ]
      ],
      "q": {
-      "q": "What new tradition did Grandma start?",
+      "q": "How has Mia changed over the month?",
       "o": [
-       "Sending an English \"Good morning\" every Sunday",
-       "Making dumplings every day",
-       "Playing badminton",
-       "Calling Leo every week"
+       "She feels more confident speaking English",
+       "She feels more nervous than before",
+       "She has stopped learning English",
+       "She has moved to Suzhou"
       ]
      }
     }

@@ -92,12 +92,12 @@
       ]
      ],
      "q": {
-      "q": "What was written on Mia's sign?",
+      "q": "Why did Leo laugh at Mia's sign?",
       "o": [
-       "LEO (THE FISH)",
-       "WELCOME LEO",
-       "MIA",
-       "SHANGHAI"
+       "It used her old joke about him looking like a fish",
+       "His name was spelled wrong",
+       "It was upside down",
+       "It was only in Chinese"
       ]
      }
     },
@@ -117,12 +117,12 @@
       ]
      ],
      "q": {
-      "q": "Why couldn't they get on the first train?",
+      "q": "Where did they change to Line 2?",
       "o": [
-       "The platform was too crowded",
-       "They missed it",
-       "They were on the wrong line",
-       "Leo's card didn't work"
+       "People's Square",
+       "East Nanjing Road",
+       "Pudong Airport",
+       "The Bund"
       ]
      }
     },
@@ -142,12 +142,12 @@
       ]
      ],
      "q": {
-      "q": "How did Leo travel on the second train?",
+      "q": "\"Only twice a day\" — what does Mia mean?",
       "o": [
-       "Pressed against the door",
-       "In a comfortable seat",
-       "Standing alone",
-       "He took a taxi instead"
+       "The metro is only this crowded in the morning and evening rush hours",
+       "Trains only come twice a day",
+       "She only takes the metro twice a week",
+       "It only rains twice a day"
       ]
      }
     },
@@ -167,12 +167,12 @@
       ]
      ],
      "q": {
-      "q": "What went wrong at East Nanjing Road?",
+      "q": "You're lost in a metro station. What's the best thing to ask?",
       "o": [
-       "They took the wrong exit",
-       "They lost Leo's suitcase",
-       "The station was closed",
-       "They missed their stop"
+       "Excuse me, which exit is for East Nanjing Road?",
+       "Excuse me, where is exit for go?",
+       "Excuse me, the exit is which?",
+       "Hello, can you exit me?"
       ]
      }
     }
@@ -347,12 +347,12 @@
       ]
      ],
      "q": {
-      "q": "Why didn't Leo know what to order?",
+      "q": "Why did Mia offer to order?",
       "o": [
-       "There were too many dishes",
-       "There were no pictures",
-       "He wasn't hungry",
-       "He didn't like Chinese food"
+       "Leo didn't know where to start",
+       "Leo wasn't hungry",
+       "The waiter asked her to",
+       "Leo couldn't read the pictures"
       ]
      }
     },
@@ -372,12 +372,12 @@
       ]
      ],
      "q": {
-      "q": "What did the waiter warn them about?",
+      "q": "What did the waiter really mean by \"That's a lot of food for two people\"?",
       "o": [
-       "The portions are big",
-       "The fish is expensive",
-       "The kitchen is closing",
-       "The rice wine is strong"
+       "They were ordering too much",
+       "The restaurant had no fish",
+       "The food was too expensive",
+       "They should invite more friends"
       ]
      }
     },
@@ -397,12 +397,12 @@
       ]
      ],
      "q": {
-      "q": "What is Leo allergic to?",
+      "q": "Why did Leo stop eating for a moment?",
       "o": [
-       "Peanuts",
-       "Fish",
-       "Pork",
-       "Rice wine"
+       "He wanted to check there were no peanuts",
+       "The pork was too sweet",
+       "He was already full",
+       "He saw someone he knew"
       ]
      }
     },
@@ -422,12 +422,12 @@
       ]
      ],
      "q": {
-      "q": "Who paid for dinner?",
+      "q": "There's food left on your table. What do you say to the waiter?",
       "o": [
-       "Mia",
-       "Leo",
-       "They split the bill",
-       "The waiter"
+       "Could we get a box for this, please?",
+       "Can you give us take-away for rest food?",
+       "Please box us.",
+       "We want to box the food, can?"
       ]
      }
     }
@@ -602,12 +602,12 @@
       ]
      ],
      "q": {
-      "q": "What did they see at the exhibition?",
+      "q": "What did Leo like about the 1930 photo?",
       "o": [
-       "Old photos and maps of Shanghai",
-       "Modern paintings",
-       "Old cars",
-       "Animals"
+       "How different the same place looked back then",
+       "That it showed his hotel",
+       "That it was in colour",
+       "That it showed Mia's grandma"
       ]
      }
     },
@@ -627,12 +627,12 @@
       ]
      ],
      "q": {
-      "q": "How did Leo know it wasn't his bag?",
+      "q": "Which of these was NOT in the bag?",
       "o": [
-       "The things inside weren't his",
-       "It was a different colour",
-       "It had his name on it",
-       "It was much heavier"
+       "A passport",
+       "A pink scarf",
+       "A book in German",
+       "A bag of sweets"
       ]
      }
     },
@@ -652,12 +652,12 @@
       ]
      ],
      "q": {
-      "q": "What did they find inside the bag?",
+      "q": "Why was Leo worried?",
       "o": [
-       "A label with a name and phone number",
-       "Leo's passport",
-       "A museum ticket",
-       "A map of Shanghai"
+       "His passport might be in his own bag",
+       "He had lost Mia's phone",
+       "He couldn't read the label",
+       "The museum was already closed"
       ]
      }
     },
@@ -677,12 +677,12 @@
       ]
      ],
      "q": {
-      "q": "How did the problem end?",
+      "q": "\"Maybe I eat sweets now.\" How is Leo feeling?",
       "o": [
-       "They swapped the bags back and nothing was missing",
-       "Leo lost his passport",
-       "The police came",
-       "Anna kept Leo's bag"
+       "He's relieved and joking about the happy ending",
+       "He's angry",
+       "He wants to work in a sweet shop",
+       "He's worried about his teeth"
       ]
      }
     }
@@ -857,12 +857,12 @@
       ]
      ],
      "q": {
-      "q": "What did Leo do after hearing rule number one?",
+      "q": "What's funny about Leo buying the tie?",
       "o": [
-       "He bought something in the first shop",
-       "He looked around",
-       "He left the market",
-       "He asked for a discount"
+       "He broke Mia's rule right after hearing it",
+       "The tie was very ugly",
+       "He paid too little for it",
+       "He bought it for Mia"
       ]
      }
     },
@@ -882,12 +882,12 @@
       ]
      ],
      "q": {
-      "q": "Who is the jacket for?",
+      "q": "What did the shopkeeper claim about the jacket?",
       "o": [
-       "Leo's brother",
-       "Leo",
-       "Mia",
-       "Leo's boss"
+       "It was genuine leather and good quality",
+       "It was the last one in the shop",
+       "It was made in Bangkok",
+       "It was already on sale"
       ]
      }
     },
@@ -907,12 +907,12 @@
       ]
      ],
      "q": {
-      "q": "What was the final price of the jacket?",
+      "q": "How did Mia get a lower price?",
       "o": [
-       "350 yuan",
-       "800 yuan",
-       "300 yuan",
-       "400 yuan"
+       "She said they'd seen the same jacket cheaper down the street",
+       "She shouted at the shopkeeper",
+       "She showed her student card",
+       "She walked away without a word"
       ]
      }
     },
@@ -932,12 +932,12 @@
       ]
      ],
      "q": {
-      "q": "How did they pay in the end?",
+      "q": "Why does Leo think Mia might be planning a trip?",
       "o": [
-       "Mia paid with her phone",
-       "Leo paid by card",
-       "Leo paid in cash",
-       "They didn't buy it"
+       "She keeps saying he can pay her back in Bangkok",
+       "She bought a suitcase",
+       "She asked about flights",
+       "She is learning Thai"
       ]
      }
     }
@@ -1112,12 +1112,12 @@
       ]
      ],
      "q": {
-      "q": "What happened at seven o'clock?",
+      "q": "\"It's too beautiful to be real\" means Leo thinks…",
       "o": [
-       "The buildings lit up",
-       "It started raining",
-       "The ferry left",
-       "The shops closed"
+       "The view is extremely beautiful",
+       "The buildings are fake",
+       "He's dreaming",
+       "The photos look better than the real thing"
       ]
      }
     },
@@ -1137,12 +1137,12 @@
       ]
      ],
      "q": {
-      "q": "Why did Leo start to limp?",
+      "q": "Why did they take the ferry?",
       "o": [
-       "His new shoes gave him a blister",
-       "He fell down",
-       "He hurt his knee",
-       "He was carrying too much"
+       "Walking back was too far with Leo's blister",
+       "It was raining",
+       "Mia wanted to go shopping",
+       "The metro was closed"
       ]
      }
     },
@@ -1162,12 +1162,12 @@
       ]
      ],
      "q": {
-      "q": "Why did Leo buy a souvenir for Mia?",
+      "q": "Why did Leo buy two souvenirs?",
       "o": [
-       "So she wouldn't forget that night",
-       "Because it was cheap",
-       "Because she asked for one",
-       "For her grandma"
+       "One for his brother and one for Mia",
+       "Both for his brother",
+       "They were buy-one-get-one-free",
+       "One of them was broken"
       ]
      }
     },
@@ -1187,12 +1187,12 @@
       ]
      ],
      "q": {
-      "q": "Where did Mia put the souvenir?",
+      "q": "Why was it \"the best souvenir she had ever got\"?",
       "o": [
-       "On her desk",
-       "In her bag",
-       "On the fridge",
-       "She gave it to Grandma"
+       "Because of the memory, not because of the light",
+       "Because it was very bright",
+       "Because it was expensive",
+       "Because she bought it herself"
       ]
      }
     }
@@ -1367,12 +1367,12 @@
       ]
      ],
      "q": {
-      "q": "What does Leo wish?",
+      "q": "Why was Leo nervous before dinner?",
       "o": [
-       "That he had learned more Chinese",
-       "That he had brought a gift",
-       "That he had stayed at the hotel",
-       "That he could cook"
+       "He wanted to impress the family but spoke little Chinese",
+       "He didn't like dumplings",
+       "He was late",
+       "He had forgotten his gift"
       ]
      }
     },
@@ -1392,12 +1392,12 @@
       ]
      ],
      "q": {
-      "q": "Why did everyone laugh?",
+      "q": "How did Grandma break the awkward silence?",
       "o": [
-       "Grandma said \"Good morning\" in the evening",
-       "Leo dropped the dumplings",
-       "The uncle told a joke",
-       "Leo spoke Chinese"
+       "She said \"Good morning\" in English in the evening",
+       "She sang a song",
+       "She asked Leo to cook",
+       "She showed old photos"
       ]
      }
     },
@@ -1417,12 +1417,12 @@
       ]
      ],
      "q": {
-      "q": "What did the uncle say in his toast?",
+      "q": "How did Leo know the toast was a compliment?",
       "o": [
-       "Leo's manners were better than his son's",
-       "Leo should learn Chinese",
-       "The dumplings were delicious",
-       "Mia was a good guide"
+       "From the uncle's tone and everyone's reaction, not the words",
+       "Mia translated it word for word",
+       "The uncle said it in English",
+       "He looked it up on his phone"
       ]
      }
     },
@@ -1442,12 +1442,12 @@
       ]
      ],
      "q": {
-      "q": "What does Grandma wish?",
+      "q": "Why did Mia go red?",
       "o": [
-       "That Leo lived in Shanghai",
-       "That Leo spoke Chinese",
-       "That Mia lived in Bangkok",
-       "That Leo would cook for her"
+       "Grandma's wish suggested she'd like Leo to stay close to Mia",
+       "She drank too much rice wine",
+       "Leo dropped a dumpling",
+       "The room was too hot"
       ]
      }
     }
@@ -1623,12 +1623,12 @@
       ]
      ],
      "q": {
-      "q": "Who ordered this time?",
+      "q": "Why did the waiter ask about ordering the whole menu?",
       "o": [
-       "Leo",
-       "Mia",
-       "The waiter",
-       "Grandma"
+       "He remembered they ordered far too much last time",
+       "The menu was new",
+       "He wanted them to leave",
+       "The kitchen was closing"
       ]
      }
     },
@@ -1648,12 +1648,12 @@
       ]
      ],
      "q": {
-      "q": "What was Leo's favourite moment?",
+      "q": "What's surprising about Leo's favourite moment?",
       "o": [
-       "Grandma's \"Good morning\"",
-       "The skyline",
-       "The bargain jacket",
-       "The museum"
+       "It was a small family moment, not a famous sight",
+       "It was the crowded metro",
+       "It was bargaining at the market",
+       "He didn't have one"
       ]
      }
     },
@@ -1673,12 +1673,12 @@
       ]
      ],
      "q": {
-      "q": "Where does Leo want to ask his question?",
+      "q": "What kind of silence was it?",
       "o": [
-       "In Tokyo",
-       "In Bangkok",
-       "At the airport",
-       "At Grandma's house"
+       "A comfortable, quiet one",
+       "An angry one",
+       "An awkward one",
+       "A sad one"
       ]
      }
     },
@@ -1698,12 +1698,12 @@
       ]
      ],
      "q": {
-      "q": "What did Mia do after Leo left?",
+      "q": "What shows that Mia wants to see Leo again soon?",
       "o": [
-       "She looked for a holiday in her calendar",
-       "She went to work",
-       "She called Grandma",
-       "She took the metro home"
+       "She starts looking for a holiday in her calendar",
+       "She cries at the airport",
+       "She keeps his sign",
+       "She calls her grandma"
       ]
      }
     }

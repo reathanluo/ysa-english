@@ -87,7 +87,7 @@ function say(text, el) {
     speechSynthesis.speak(u);
   } catch {}
 }
-function stopSpeech() { try { speechSynthesis.cancel(); } catch {} try { if (activeRec) activeRec.abort(); } catch {} }
+function stopSpeech() { try { speechSynthesis.cancel(); } catch {} try { if (activeRec) (activeRec.abort || activeRec.stop).call(activeRec); } catch {} }
 if (TTS) { try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => { if (view === "home") home(); }; } catch {} }
 
 // ================= app state =================
@@ -328,6 +328,16 @@ function resumeLesson(r) {
 }
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && view === "lesson") saveResume(true); });
 window.addEventListener("pagehide", () => { if (view === "lesson") saveResume(true); });
+// Quick check: five different kinds of question, so it isn't just "word → 中文" every time.
+const DISTRACTORS = ["is", "was", "were", "are", "have", "has", "been", "to", "the", "will", "would", "did", "does", "being", "for", "than", "more", "at", "by", "of", "had", "do"];
+const QUIZ_TYPES = ["meaning", "listen", "english", "blank", "blank"];
+// The word's example sentence with the word taken out, e.g. "Our flight was ____ by two hours."
+function blankOut(w) {
+  const parts = w.w.split(" ").map((p) => { const stem = p.length > 4 && /[ey]$/.test(p) ? p.slice(0, -1) : p; return stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]*"; });
+  const re = new RegExp("\\b" + parts.join("\\s+") + "\\b", "i");
+  if (!re.test(w.ex)) return null;
+  return w.ex.replace(re, "____");
+}
 function mcHTML(o) { return shuffle(o.map((t, j) => ({ t, j }))).map((x) => `<button class="opt" data-j="${x.j}">${esc(x.t)}</button>`).join(""); }
 function wireMC(box, opts, onDone) {
   box.querySelectorAll(".opt").forEach((b) => (b.onclick = () => {
@@ -362,8 +372,16 @@ function lesson() {
   if (k === "check") {
     if (!L.order) { L.order = shuffle(d.words).slice(0, 5); }
     const w = L.order[L.sub]; const others = shuffle(d.words.filter((x) => x !== w)).slice(0, 3);
-    L.opts = [w.zh, ...others.map((x) => x.zh)];
-    h = `<div class="card"><div class="label">Quick check ${L.sub + 1}/${L.order.length}</div><div class="big">${esc(w.w)}</div>
+    let type = QUIZ_TYPES[L.sub % QUIZ_TYPES.length];
+    const blank = type === "blank" ? blankOut(w) : null;
+    if (type === "blank" && !blank) type = "english";
+    L.qtype = type; L.qprompt = w.w;
+    let head = "";
+    if (type === "meaning") { L.opts = [w.zh, ...others.map((x) => x.zh)]; head = `<div class="label">选出意思</div><div class="big">${esc(w.w)}</div>`; }
+    if (type === "listen") { L.opts = [w.zh, ...others.map((x) => x.zh)]; head = `<div class="label">听音选意思（不看单词）</div><div class="row" style="margin-top:8px"><button class="btn teal" id="qsay">🔊 再听一次</button></div>`; L.qprompt = "（听力）" + w.w; }
+    if (type === "english") { L.opts = [w.w, ...others.map((x) => x.w)]; head = `<div class="label">选出对应的英文</div><div class="big">${esc(w.zh)}</div>`; L.qprompt = w.zh; }
+    if (type === "blank") { L.opts = [w.w, ...others.map((x) => x.w)]; head = `<div class="label">选词填空（可能需要变形）</div><div class="big" style="font-size:22px;line-height:1.5">${esc(blank)}</div>`; L.qprompt = blank; }
+    h = `<div class="card"><div class="label">Quick check ${L.sub + 1}/${L.order.length}</div>${head}
      <div class="opts" id="mc">${mcHTML(L.opts)}</div><div id="fb"></div><div class="row"><button class="btn" id="nx" disabled>下一题</button></div></div>`;
   }
   if (k === "story") {
@@ -380,11 +398,15 @@ function lesson() {
     const g = d.grammar; const e = g.ex[L.sub]; let body = "";
     if (e.type === "mc") body = `<div style="font-size:20px;font-weight:700;margin-top:14px">${esc(e.q)}</div><div class="opts" id="mc">${mcHTML(e.o)}</div>`;
     else {
-      if (!L.toks) { L.toks = shuffle(e.ans.split(" ").map((t, i) => ({ t, i }))); L.built = []; }
-      body = `<div style="margin-top:14px">用单词拼出这句话：<b>${esc(e.zh)}</b></div>
+      if (!L.toks) {
+        const ans = e.ans.split(" "); const have = new Set(ans.map((x) => x.toLowerCase()));
+        const extra = shuffle(DISTRACTORS.filter((x) => !have.has(x))).slice(0, 2);
+        L.toks = shuffle([...ans.map((t, i) => ({ t, i })), ...extra.map((t, i) => ({ t, i: 1000 + i, x: 1 }))]); L.built = [];
+      }
+      body = `<div style="margin-top:14px">用单词拼出这句话：<b>${esc(e.zh)}</b></div><div class="note">注意：有 2 个词是多余的</div>
        <div class="build">${L.built.map((t, i) => `<button class="tok" data-b="${i}">${esc(t.t)}</button>`).join("")}</div>
        <div class="pool">${L.toks.filter((t) => !L.built.includes(t)).map((t) => `<button class="tok" data-p="${t.i}">${esc(t.t)}</button>`).join("")}</div>
-       <div class="row"><button class="btn teal small" id="chk" ${L.built.length === L.toks.length && !L.checked ? "" : "disabled"}>检查</button></div>`;
+       <div class="row"><button class="btn teal small" id="chk" ${L.built.length === e.ans.split(" ").length && !L.checked ? "" : "disabled"}>检查</button></div>`;
     }
     h = `<div class="card"><div class="label">Grammar · ${L.sub + 1}/${g.ex.length}</div><h2 style="font-size:26px;margin-top:6px">${esc(g.title)}</h2>
      ${L.sub === 0 ? `<div class="gram"><p style="margin:0 0 8px">${g.en}</p>${g.form.map((f) => `<div>${f}</div>`).join("")}${L.gzh ? `<p class="note" style="margin:8px 0 0">${esc(g.zh)}</p>` : `<button class="btn ghost small" id="gzh" style="margin-top:8px">中文解释</button>`}</div>` : ""}
@@ -393,9 +415,9 @@ function lesson() {
   if (k === "shadow") {
     const s = d.shadow[L.sub];
     h = `<div class="card"><div class="label">Shadowing 跟读 · ${L.sub + 1}/${d.shadow.length}</div>
-     <p class="note">听一遍 → 大声跟着说 2–3 遍，模仿语调和停顿。可以录下来对比。</p>
+     <p class="note">听一遍 → 大声跟着说 2–3 遍，模仿语调和停顿。然后点"测发音"读一遍，看看得分，还可以听自己的录音。</p>
      <div class="line" id="sl" style="display:block;font-size:22px;font-weight:700;padding:16px;background:var(--tealbg)">${rich(s)}</div>
-     <div class="row"><button class="btn teal" id="hear">▶ 听</button><button class="btn" id="pron">🎯 测发音</button><button class="btn ghost" id="rec">🎙 录我的</button><button class="btn ghost" id="mine" hidden>▶ 听我的</button></div>
+     <div class="row"><button class="btn teal" id="hear">▶ 听</button><button class="btn" id="pron">🎯 测发音</button><button class="btn ghost" id="mine" hidden>▶ 听我的</button></div>
      <p class="note" id="recmsg"></p><div id="pronout"></div>
      <div class="label" style="margin-top:14px">跟读感觉如何？</div>
      <div class="row" style="margin-top:6px">${[["easy", "轻松"], ["ok", "还行"], ["hard", "有点难"]].map(([k2, t]) => `<button class="btn ghost small" data-sr="${k2}">${t}</button>`).join("")}</div></div>`;
@@ -405,7 +427,7 @@ function lesson() {
     h = `<div class="card"><div class="label">Role-play 情景对话 · ${L.sub + 1}/${r.turns.length}</div><p class="note" style="margin:4px 0 12px">${esc(r.scene)}</p>
      <div class="agent" id="ag"><button class="say1" id="agsay" aria-label="听">▶</button> 🧑‍✈️ ${rich(t.agent)}</div>
      <div class="intent"><div class="label">你要说 Your turn</div><div style="font-weight:700">${esc(t.intent)}</div><div class="note">先用英语大声说出来，再看参考答案。说得不一样也没关系！</div></div>
-     ${L.reveal ? `<div class="me" id="md">🙋‍♀️ ${rich(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button></div><div id="pronout"></div>
+     ${L.reveal ? `<div class="me" id="md">🙋‍♀️ ${rich(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button><button class="btn ghost small" id="mine" hidden>▶ 听我的</button></div><div id="pronout"></div>
       <div class="label" style="margin-top:14px">你刚才说出来了吗？</div><div class="row" style="margin-top:6px">${[["yes", "说出来了"], ["part", "说了一部分"], ["no", "没说出来"]].map(([k2, tt]) => `<button class="btn ghost small" data-rr="${k2}">${tt}</button>`).join("")}</div>`
       : `<div class="row"><button class="btn" id="rv">我说完了，看参考答案</button></div>`}</div>`;
   }
@@ -458,10 +480,15 @@ function wireLesson(k) {
     }));
   }
   if (k === "check") {
-    const w = L.order[L.sub]; say(w.w);
+    const w = L.order[L.sub];
+    if (L.qtype === "meaning" || L.qtype === "listen") say(w.w);
+    if ($("qsay")) $("qsay").onclick = () => say(w.w);
     wireMC($("mc"), L.opts, (ok, chosen) => {
-      if (ok) L.score.quiz++; else addMistake("quiz", w.w, chosen, w.zh);
-      $("fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}">${ok ? "对了！" : "再记一下："} ${esc(w.w)} = ${esc(w.zh)}</div>`; nx.disabled = false;
+      const right = L.qtype === "english" || L.qtype === "blank" ? w.w : w.zh;
+      if (ok) L.score.quiz++; else addMistake("quiz", L.qprompt, chosen, right);
+      $("fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}">${ok ? "对了！" : "再记一下："} ${esc(w.w)} = ${esc(w.zh)}</div>${L.qtype === "blank" ? `<div class="note">${esc(w.ex)}<br>${esc(w.exzh)}</div>` : ""}`;
+      nx.disabled = false;
+      if (L.qtype === "blank") say(w.ex); else if (L.qtype === "english") say(w.w);
     });
     nx.onclick = () => { if (L.sub < L.order.length - 1) { L.sub++; lesson(); } else { L.order = null; nextStep(); } };
   }
@@ -503,7 +530,6 @@ function wireLesson(k) {
   if (k === "shadow") {
     const s = d.shadow[L.sub]; $("hear").onclick = () => say(s, $("sl")); 
     if (!L.heard) { L.heard = 1; say(s, $("sl")); }
-    wireRec();
     wirePron(s, false, (sc) => { const a = L.speaking.scores; const ex = a.find((x) => x.t === s); if (ex) ex.score = Math.max(ex.score, sc); else a.push({ t: s, score: sc, kind: "shadow" }); saveResume(); });
     app.querySelectorAll("[data-sr]").forEach((b) => (b.onclick = () => { const r = L.speaking.shadow; r[b.dataset.sr] = (r[b.dataset.sr] || 0) + 1; L.heard = 0; if (L.sub < d.shadow.length - 1) { L.sub++; lesson(); } else nextStep(); }));
   }
@@ -547,51 +573,74 @@ function pronHTML(target, heardText, hit, score, isRole) {
   return `<div class="pron"><div class="pron-score"><b>${score}</b><span>${isRole ? "和参考答案的相似度" : "发音得分"}</span></div>
     <div><div class="pron-words">${shown}</div><div class="note">系统听到的：「${esc(heardText || "（没有听到）")}」</div><div style="font-weight:700;margin-top:4px">${label}</div></div></div>`;
 }
-let activeRec = null;
+let activeRec = null, myURL = null;
+// Score a transcript against the target sentence and show the result.
+function showScore(target, heard, isRole, out, onScore) {
+  const tw = normWords(target);
+  let best = { score: -1 };
+  (Array.isArray(heard) ? heard : [heard]).forEach((a) => {
+    const hit = matchWords(tw, normWords(a || ""));
+    const sc = Math.round((hit.filter(Boolean).length / Math.max(1, tw.length)) * 100);
+    if (sc > best.score) best = { score: sc, hit, text: a };
+  });
+  out.innerHTML = pronHTML(target, best.text, best.hit, best.score, isRole);
+  onScore(best.score);
+}
+// Main method: record the voice, send it to our server, which transcribes it (Cloudflare Workers AI, Whisper).
+// Works on iPhone Safari, Mac and Chrome alike. If the server can't transcribe, fall back to the browser's own recognition.
 function wirePron(target, isRole, onScore) {
-  const btn = $("pron"), out = $("pronout");
+  const btn = $("pron"), out = $("pronout"), mine = $("mine");
   if (!btn) return;
-  if (!SR) { btn.hidden = true; return; }
-  btn.onclick = () => {
+  const canRecord = !!(navigator.mediaDevices && window.MediaRecorder);
+  if (!canRecord && !SR) { btn.hidden = true; return; }
+  if (mine && myURL && mine.dataset.t === target) { mine.hidden = false; mine.onclick = () => { try { new Audio(myURL).play(); } catch {} }; }
+  const idle = () => { activeRec = null; btn.disabled = false; btn.textContent = "🎯 测发音"; btn.classList.remove("listening"); };
+  btn.onclick = async () => {
     if (activeRec) { try { activeRec.stop(); } catch {} return; }
+    if (!canRecord || S.settings.pronFallback) return browserPron(target, isRole, onScore, btn, out, idle);
     stopSpeech();
-    const rec = new SR(); activeRec = rec;
-    rec.lang = "en-US"; rec.interimResults = false; rec.maxAlternatives = 3; rec.continuous = false;
-    let got = false;
-    const done = () => { activeRec = null; btn.textContent = "🎯 测发音"; btn.classList.remove("listening"); };
-    const timer = setTimeout(() => { try { rec.stop(); } catch {} }, 9000);
-    rec.onresult = (e) => {
-      got = true; const alts = Array.from(e.results[0] || []).map((a) => a.transcript);
-      const tw = normWords(target);
-      let best = { score: -1 };
-      alts.forEach((a) => { const hit = matchWords(tw, normWords(a)); const sc = Math.round((hit.filter(Boolean).length / Math.max(1, tw.length)) * 100); if (sc > best.score) best = { score: sc, hit, text: a }; });
-      out.innerHTML = pronHTML(target, best.text, best.hit, best.score, isRole); 
-      onScore(best.score);
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    catch { out.innerHTML = `<div class="note err">需要麦克风权限：请在浏览器设置里允许这个网站使用麦克风，再刷新网页。</div>`; return; }
+    const chunks = []; const rec = new MediaRecorder(stream); activeRec = rec;
+    rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+    const timer = setTimeout(() => { try { rec.stop(); } catch {} }, 12000);
+    rec.onstop = async () => {
+      clearTimeout(timer); stream.getTracks().forEach((t) => t.stop());
+      activeRec = null; btn.classList.remove("listening"); btn.textContent = "识别中…"; btn.disabled = true;
+      const blob = new Blob(chunks, { type: rec.mimeType || "audio/mp4" });
+      if (myURL) URL.revokeObjectURL(myURL); myURL = URL.createObjectURL(blob);
+      if (mine) { mine.hidden = false; mine.dataset.t = target; mine.onclick = () => { try { new Audio(myURL).play(); } catch {} }; }
+      if (blob.size < 2000) { idle(); out.innerHTML = `<div class="note">没有录到声音，按住手机靠近一点，再试一次。</div>`; return; }
+      try {
+        const r = await fetch("/api/transcribe", { method: "POST", credentials: "same-origin", headers: { "content-type": blob.type || "application/octet-stream" }, body: blob });
+        const data = await r.json().catch(() => ({}));
+        if (r.status === 501) { S.settings.pronFallback = true; idle(); out.innerHTML = `<div class="note">服务器的语音识别还没开通，改用浏览器自带的识别。再点一次"测发音"。</div>`; return; }
+        if (!r.ok) throw new Error(data.error || "识别失败");
+        idle(); showScore(target, data.text, isRole, out, onScore);
+      } catch (e) { idle(); out.innerHTML = `<div class="note err">${esc(e.message || "识别失败")}，请再试一次。</div>`; }
     };
-    rec.onerror = (e) => {
-      const msg = { "not-allowed": "需要麦克风权限：请在浏览器里允许使用麦克风。", "service-not-allowed": "语音识别没有打开。苹果设备请在 设置 → Siri 里打开 Siri，再刷新网页。", network: "语音识别连不上服务器。请用 Safari 打开（Chrome 的语音识别在国内用不了）。", "no-speech": "没有听到声音，靠近麦克风再试一次。", "audio-capture": "找不到麦克风。" }[e.error] || "语音识别出错了：" + e.error;
-      out.innerHTML = `<div class="note err">${esc(msg)}</div>`;
-    };
-    rec.onend = () => { clearTimeout(timer); done(); if (!got && !out.innerHTML) out.innerHTML = `<div class="note">没有听到声音，再试一次吧。</div>`; };
-    try { out.innerHTML = ""; rec.start(); btn.textContent = "⏹ 说完了"; btn.classList.add("listening"); }
-    catch { done(); out.innerHTML = `<div class="note err">语音识别启动失败，请刷新网页再试。</div>`; }
+    out.innerHTML = `<div class="note">🎙 录音中… 读完这句话后点"说完了"。</div>`;
+    rec.start(); btn.textContent = "⏹ 说完了"; btn.classList.add("listening");
   };
 }
-let recorder = null, chunks = [], myURL = null;
-function wireRec() {
-  const rb = $("rec"), mb = $("mine"), msg = $("recmsg");
-  if (!navigator.mediaDevices || !window.MediaRecorder) { rb.hidden = true; return; }
-  const playMine = () => { try { new Audio(myURL).play(); } catch {} };
-  if (myURL) { mb.hidden = false; mb.onclick = playMine; }
-  rb.onclick = async () => {
-    if (recorder && recorder.state === "recording") { recorder.stop(); return; }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true }); chunks = []; recorder = new MediaRecorder(stream);
-      recorder.ondataavailable = (e) => chunks.push(e.data);
-      recorder.onstop = () => { stream.getTracks().forEach((t) => t.stop()); if (myURL) URL.revokeObjectURL(myURL); myURL = URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType })); rb.textContent = "🎙 再录一次"; mb.hidden = false; mb.onclick = playMine; msg.textContent = ""; };
-      recorder.start(); rb.textContent = "⏹ 停止"; msg.textContent = "录音中…说完点停止";
-    } catch { rb.hidden = true; msg.textContent = "这个浏览器录不了音，直接大声跟读就好 👍"; }
-  };
+// Fallback: the browser's built-in speech recognition (Safari uses Siri's engine).
+function browserPron(target, isRole, onScore, btn, out, idle) {
+  if (!SR) { out.innerHTML = `<div class="note err">这个浏览器不支持语音识别。</div>`; return; }
+  stopSpeech();
+  setTimeout(() => {   // give iPhone a moment to release the speaker before listening
+    const rec = new SR(); activeRec = rec; let got = false;
+    rec.lang = "en-US"; rec.interimResults = false; rec.maxAlternatives = 3; rec.continuous = false;
+    const timer = setTimeout(() => { try { rec.stop(); } catch {} }, 9000);
+    rec.onresult = (e) => { got = true; showScore(target, Array.from(e.results[0] || []).map((a) => a.transcript), isRole, out, onScore); };
+    rec.onerror = (e) => {
+      const msg = { "not-allowed": "需要麦克风权限：请在浏览器里允许使用麦克风。", "service-not-allowed": "语音识别没有打开。苹果设备请在 设置 → Siri 里打开 Siri，再刷新网页。", "no-speech": "没有听到声音，靠近麦克风再试一次。", aborted: "识别被打断了，等声音播放完再点一次。" }[e.error] || "语音识别出错了：" + e.error;
+      out.innerHTML = `<div class="note err">${esc(msg)}</div>`;
+    };
+    rec.onend = () => { clearTimeout(timer); idle(); if (!got && !out.innerHTML) out.innerHTML = `<div class="note">没有听到声音，再试一次吧。</div>`; };
+    try { out.innerHTML = ""; rec.start(); btn.textContent = "⏹ 说完了"; btn.classList.add("listening"); }
+    catch { idle(); out.innerHTML = `<div class="note err">语音识别启动失败，请刷新网页再试。</div>`; }
+  }, 350);
 }
 
 // ================= review =================

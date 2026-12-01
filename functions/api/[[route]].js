@@ -219,6 +219,27 @@ const routes = {
     return json({ ok: true });
   },
 
+  // Pronunciation check: the browser uploads a short recording, Workers AI (Whisper) writes down what it heard.
+  async "POST transcribe"({ env, request }) {
+    if (!env.AI) throw new HttpError(501, "Speech recognition not configured");
+    const buf = await request.arrayBuffer();
+    if (buf.byteLength < 1000) throw new HttpError(400, "录音太短了");
+    if (buf.byteLength > 4 * 1024 * 1024) throw new HttpError(413, "录音太长了");
+    const bytes = new Uint8Array(buf);
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    let text = "";
+    try {
+      const r = await env.AI.run("@cf/openai/whisper-large-v3-turbo", { audio: btoa(bin), language: "en", vad_filter: true });
+      text = (r && r.text) || "";
+    } catch (e) {
+      console.error("whisper-large-v3-turbo failed", e);
+      const r = await env.AI.run("@cf/openai/whisper", { audio: [...bytes] });
+      text = (r && r.text) || "";
+    }
+    return json({ text: text.trim() });
+  },
+
   async "POST mistakes/fix"({ env, user, request }) {
     const b = await readBody(request);
     await env.DB.prepare("UPDATE mistakes SET fixed = 1 WHERE id = ? AND user_id = ?").bind(int(b.id), user.id).run();
