@@ -688,15 +688,28 @@ let P = { tab: "words", filter: "all" };
 function progress(other) {
   view = "progress"; header();
   const st = other || S; const W = wordMap(); const t = today();
-  const daysSet = new Map(st.studyDays.map((d) => [d.day, d.lessons + d.reviews]));
   const mastered = st.words.filter((w) => w.stage >= 3).length;
   const weak = st.words.filter((w) => w.lapses > 0).length;
   const unknownN = st.words.filter((w) => w.known === 0).length;
   const r7 = st.reviews7 || {}; const acc = r7.n ? Math.round(((r7.ok || 0) / r7.n) * 100) : null;
   const sAll = (() => { const set = new Set(st.studyDays.map((d) => d.day)); let n = 0, d = t; if (!set.has(d)) d = addDays(d, -1); while (set.has(d)) { n++; d = addDays(d, -1); } return n; })();
-  // calendar: last 8 weeks, Monday first
-  const start = (() => { let d = addDays(t, -7 * 7); while (new Date(d + "T12:00:00").getDay() !== 1) d = addDays(d, -1); return d; })();
-  const cells = []; for (let d = start; d <= t; d = addDays(d, 1)) cells.push(d);
+  // calendar: one month at a time, Monday first
+  const thisMonth = t.slice(0, 7);
+  const firstMonth = [...st.studyDays.map((x) => x.day.slice(0, 7)), thisMonth].sort()[0];
+  if (!P.month || P.month > thisMonth || P.month < firstMonth) P.month = thisMonth;
+  const [cy, cm] = P.month.split("-").map(Number);
+  const daysIn = new Date(cy, cm, 0).getDate();
+  const lead = (new Date(cy, cm - 1, 1).getDay() + 6) % 7;   // empty cells before the 1st (Monday first)
+  const byDay = new Map(st.studyDays.map((x) => [x.day, x]));
+  const cal = [];
+  for (let i = 0; i < lead; i++) cal.push(`<div class="cal-d empty"></div>`);
+  let mDays = 0, mLessons = 0, mReviews = 0;
+  for (let n = 1; n <= daysIn; n++) {
+    const day = `${P.month}-${pad(n)}`; const x = byDay.get(day);
+    if (x) { mDays++; mLessons += x.lessons; mReviews += x.reviews; }
+    const tip = x ? `${day} · ${x.lessons ? `学了 ${x.lessons} 集` : ""}${x.lessons && x.reviews ? "，" : ""}${x.reviews ? `复习 ${x.reviews} 个词` : ""}` : day;
+    cal.push(`<div class="cal-d ${x ? "done" : ""} ${day === t ? "today" : ""} ${day > t ? "future" : ""}" title="${esc(tip)}"><span>${n}</span>${x ? `<i>${x.lessons ? "📖" : "🔁"}</i>` : ""}</div>`);
+  }
   const openM = st.mistakes.filter((m) => !m.fixed);
   const kindName = { quiz: "单词小测", story: "故事题", grammar: "语法", review: "复习忘了" };
   let list = st.words.slice();
@@ -717,9 +730,12 @@ function progress(other) {
        <div class="kpi"><b>${st.words.length}</b><span>已学单词 · ${unknownN} 个不认识 · ${mastered} 个已掌握</span></div>
        <div class="kpi"><b>${acc == null ? "–" : acc + "%"}</b><span>近 7 天复习记得率</span></div>
      </div>
-     <div style="margin-top:18px"><div class="label" style="margin-bottom:6px">学习日历（最近 8 周）</div>
-       <div class="heathead">${["一", "二", "三", "四", "五", "六", "日"].map((x) => `<span>${x}</span>`).join("")}</div>
-       <div class="heat">${cells.map((d) => { const n = daysSet.get(d) || 0; return `<div class="${n >= 10 ? "l2" : n ? "l1" : ""} ${d === t ? "today" : ""}" title="${d}${n ? " · 学了" : ""}"></div>`; }).join("")}</div></div>
+     <div class="cal">
+       <div class="cal-head"><button class="cal-nav" id="calprev" ${P.month <= firstMonth ? "disabled" : ""} aria-label="上个月">‹</button><b>${cy} 年 ${cm} 月</b><button class="cal-nav" id="calnext" ${P.month >= thisMonth ? "disabled" : ""} aria-label="下个月">›</button></div>
+       <div class="cal-grid cal-wk">${["一", "二", "三", "四", "五", "六", "日"].map((x) => `<span>${x}</span>`).join("")}</div>
+       <div class="cal-grid">${cal.join("")}</div>
+       <p class="note" style="margin:10px 0 0">本月学习 <b>${mDays}</b> 天 · 学了 <b>${mLessons}</b> 集 · 复习 <b>${mReviews}</b> 个词</p><p class="note" style="margin:2px 0 0">📖 学了新课　🔁 只做了复习　红框 = 今天</p>
+     </div>
    </div>
    <div class="tabs">${[["words", `单词 (${st.words.length})`], ["mistakes", `错题本 (${openM.length})`], ["episodes", "每集成绩"]].map(([k, x]) => `<button class="btn small ${P.tab === k ? "" : "ghost"}" data-tab="${k}">${x}</button>`).join("")}</div>
    <div class="card">
@@ -742,6 +758,9 @@ function progress(other) {
   anim("progress-" + (other ? other.user.id : "me") + "-" + P.tab + "-" + P.filter);
   if ($("back")) $("back").onclick = coach;
   app.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { P.tab = b.dataset.tab; progress(other); }));
+  const shiftMonth = (k) => { const d = new Date(cy, cm - 1 + k, 1); P.month = `${d.getFullYear()}-${pad(d.getMonth() + 1)}`; progress(other); };
+  if ($("calprev")) $("calprev").onclick = () => shiftMonth(-1);
+  if ($("calnext")) $("calnext").onclick = () => shiftMonth(1);
   app.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { P.filter = b.dataset.f; progress(other); }));
   app.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => say(b.dataset.say)));
   app.querySelectorAll("[data-toggle]").forEach((b) => (b.onclick = async () => {

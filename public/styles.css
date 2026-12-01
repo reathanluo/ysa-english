@@ -146,3 +146,18 @@ th{color:var(--soft);font-weight:500}
 .lg{font-weight:700;color:var(--ink)}
 .lg.hl{border-bottom:2px dotted var(--teal)}
 .lg.lw{border-bottom:2px solid var(--red)}
+
+/* monthly study calendar */
+.cal{margin-top:18px;max-width:420px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-head b{font-size:17px}
+.cal-nav{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.cal-nav[disabled]{opacity:.3;cursor:default}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal-wk{font-size:12px;color:var(--soft);text-align:center;margin-bottom:4px}
+.cal-d{position:relative;aspect-ratio:1;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:14px;font-variant-numeric:tabular-nums}
+.cal-d.empty{visibility:hidden}
+.cal-d.done{background:var(--teal);color:#fff;font-weight:700}
+.cal-d i{font-style:normal;font-size:10px;line-height:1;margin-top:1px}
+.cal-d.today{outline:2px solid var(--red);outline-offset:-2px}
+.cal-d.future{color:var(--soft);opacity:.5}
