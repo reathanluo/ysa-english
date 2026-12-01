@@ -117,3 +117,12 @@ th{color:var(--soft);font-weight:500}
 
 
 .resume{border:2px solid var(--sun)}
+
+/* 认识 / 不认识 */
+.mark-no{background:var(--card);color:var(--red);border:1.5px solid var(--red)}
+.mark-yes{background:var(--teal)}
+.mark-no.on{background:var(--red);color:#fff}
+.mark-yes.on{outline:3px solid var(--sun)}
+.tag-no{background:var(--redbg);color:var(--red)}
+.tag-yes{background:var(--tealbg);color:var(--teal)}
+.tag-btn{border:0;font:inherit;font-size:12px;cursor:pointer;min-height:24px}

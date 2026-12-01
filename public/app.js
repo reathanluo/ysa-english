@@ -211,7 +211,7 @@ function home() {
 // ================= lesson =================
 const STEPS = [["words", "单词"], ["check", "小测"], ["story", "故事"], ["grammar", "语法"], ["shadow", "跟读"], ["role", "对话"], ["finish", "完成"]];
 let L = null;
-function startLesson(ep) { stopSpeech(); lastPct = 0; L = { ep, step: 0, sub: 0, score: { quiz: 0, story: 0, grammar: 0 }, mistakes: [], speaking: { shadow: {}, role: {}, scores: [] }, saved: false }; lesson(); }
+function startLesson(ep) { stopSpeech(); lastPct = 0; L = { ep, step: 0, sub: 0, score: { quiz: 0, story: 0, grammar: 0 }, mistakes: [], marks: {}, speaking: { shadow: {}, role: {}, scores: [] }, saved: false }; lesson(); }
 
 // ---- resume: the lesson is saved at every step, on this device and on the server ----
 const RKEY = () => "ysaTrip.resume." + (ME ? ME.id : "x");
@@ -219,7 +219,7 @@ let resumeTimer = null;
 function snapshot() {
   if (!L || STEPS[L.step][0] === "finish") return null;
   return { key: epKey(L.ep), step: L.step, sub: L.sub, score: L.score, mistakes: L.mistakes, speaking: L.speaking,
-           order: L.order ? L.order.map((w) => w.w) : null, zh: !!L.zh, at: Date.now() };
+           order: L.order ? L.order.map((w) => w.w) : null, marks: L.marks, zh: !!L.zh, at: Date.now() };
 }
 function saveResume(now) {
   const snap = snapshot(); if (!snap) return;
@@ -243,7 +243,7 @@ function getResume() {
 function resumeLesson(r) {
   const ep = EPISODES.find((e) => epKey(e) === r.key); stopSpeech();
   L = { ep, step: r.step, sub: r.sub, score: r.score || { quiz: 0, story: 0, grammar: 0 }, mistakes: r.mistakes || [],
-        speaking: Object.assign({ shadow: {}, role: {}, scores: [] }, r.speaking || {}), saved: false, zh: r.zh,
+        speaking: Object.assign({ shadow: {}, role: {}, scores: [] }, r.speaking || {}), marks: r.marks || {}, saved: false, zh: r.zh,
         order: r.order ? r.order.map((w) => ep.words.find((x) => x.w === w)).filter(Boolean) : null };
   if (L.order && !L.order.length) L.order = null;
   lesson();
@@ -276,8 +276,10 @@ function lesson() {
     h = `<div class="card"><div class="label">${d.review ? "Review word 本周复习词" : "New word"} ${L.sub + 1}/${d.words.length} · 点句子可以听</div>
      <div class="row" style="margin-top:6px"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button></div>
      <div class="ipa">${esc(w.ipa)} · ${esc(w.pos)}</div>
-     ${L.reveal ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>` : `<div class="hidden-ans" id="rv">先猜猜什么意思，再点这里看答案</div>`}
-     <div class="row"><button class="btn" id="nx" ${L.reveal ? "" : "disabled"}>${L.sub < d.words.length - 1 ? "下一个" : "去小测"}</button></div></div>`;
+     ${L.reveal ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>
+       <div class="label" style="margin-top:16px">刚才你认识这个词吗？</div>
+       <div class="row" style="margin-top:6px"><button class="btn mark-no ${L.marks[w.w] === false ? "on" : ""}" data-mark="0">😕 不认识</button><button class="btn mark-yes ${L.marks[w.w] === true ? "on" : ""}" data-mark="1">✅ 认识</button></div>`
+       : `<div class="hidden-ans" id="rv">先猜猜什么意思，再点这里看答案</div>`}</div>`;
   }
   if (k === "check") {
     if (!L.order) { L.order = shuffle(d.words).slice(0, 5); }
@@ -332,11 +334,15 @@ function lesson() {
     if (!L.saved) {
       L.saved = true;
       const sc = L.score;
-      send("lesson", { today: today(), week: d.week, day_id: d.id, scores: { quiz: sc.quiz, quiz_n: 5, story: sc.story, story_n: d.story.length, grammar: sc.grammar, grammar_n: d.grammar.ex.length }, speaking: L.speaking, words: d.words.map((w) => w.w), mistakes: L.mistakes });
+      send("lesson", { today: today(), week: d.week, day_id: d.id, scores: { quiz: sc.quiz, quiz_n: 5, story: sc.story, story_n: d.story.length, grammar: sc.grammar, grammar_n: d.grammar.ex.length }, speaking: L.speaking, words: d.words.map((w) => w.w), marks: L.marks, mistakes: L.mistakes });
       // update local copy right away so the header is correct even before reloading
       S.lessons.push({ week: d.week, day_id: d.id, quiz: sc.quiz, story: sc.story, grammar: sc.grammar, day: today() });
       const have = new Set(S.words.map((w) => w.word));
-      d.words.forEach((w) => { if (!have.has(w.w)) S.words.push({ word: w.w, stage: 0, due: addDays(today(), 1), first_learned: today(), lapses: 0 }); });
+      d.words.forEach((w) => {
+        const k = L.marks[w.w]; const kn = k === undefined ? null : k ? 1 : 0;
+        if (!have.has(w.w)) S.words.push({ word: w.w, stage: kn === 1 ? 1 : 0, due: addDays(today(), kn === 1 ? 2 : 1), first_learned: today(), lapses: 0, known: kn });
+        else if (kn !== null) { const x = S.words.find((v) => v.word === w.w); if (x) x.known = kn; }
+      });
       if (!S.studyDays.some((x) => x.day === today())) S.studyDays.push({ day: today(), lessons: 1, reviews: 0 });
       setTimeout(confetti, 350);
       L.mistakes.forEach((m) => S.mistakes.unshift({ ...m, id: null, week: d.week, day_id: d.id, day: today(), fixed: 0 }));
@@ -347,7 +353,7 @@ function lesson() {
     h = `<div class="card" style="text-align:center"><div class="stamp">${d.emoji}<br>DAY ${d.id}<br>DONE</div>
      <h2 style="font-size:30px;margin-top:8px">Episode complete!</h2>
      <p>小测 ${sc.quiz}/5 · 故事题 ${sc.story}/${d.story.length} · 语法 ${sc.grammar}/${d.grammar.ex.length}${L.speaking.scores && L.speaking.scores.length ? ` · 发音平均 ${Math.round(L.speaking.scores.reduce((a, b) => a + b.score, 0) / L.speaking.scores.length)} 分` : ""}</p>
-     <p class="note">${L.mistakes.length ? `这一集有 ${L.mistakes.length} 道错题，已经放进"我的进度 → 错题本"。` : "全对！👏"} ${d.review ? "这周的单词会继续按遗忘曲线复习。" : `新学的 ${d.words.length} 个单词明天开始复习。`}</p>
+     <p class="note">${L.mistakes.length ? `这一集有 ${L.mistakes.length} 道错题，已经放进"我的进度 → 错题本"。` : "全对！👏"} ${d.review ? "这周的单词会继续按遗忘曲线复习。" : `新学的 ${d.words.length} 个单词明天开始复习。`}${Object.values(L.marks).some((v) => v === false) ? ` 不认识的 ${Object.values(L.marks).filter((v) => v === false).length} 个已标记在"我的进度 → 单词 → 不认识"里。` : ""}</p>
      <div class="gram" style="text-align:left">${lastOfWeek ? "🏁" : "🔒"} ${esc(d.next)}</div>
      ${lastOfWeek ? `<h3 style="margin-top:22px;font-size:22px">最后，花 30 秒告诉 Yuxuan 你的感受：</h3>${FEEDBACK.map(([k2, q, o]) => `<div style="margin-top:14px;text-align:left"><div style="font-weight:700">${q}</div><div class="row" style="margin-top:6px">${o.map((t) => `<button class="btn small ${fb[k2] === t ? "teal" : "ghost"}" data-fb="${k2}" data-v="${esc(t)}">${esc(t)}</button>`).join("")}</div></div>`).join("")}<p class="note" id="fbmsg"></p>` : ""}
      <div class="row" style="justify-content:center"><button class="btn" id="home">回主页</button></div></div>`;
@@ -366,7 +372,11 @@ function wireLesson(k) {
     if ($("rv")) $("rv").onclick = () => { L.reveal = true; lesson(); say(w.ex, $("exs")); };
     if ($("exs")) $("exs").onclick = (e) => say(w.ex, e.currentTarget);
     if (L.sub === 0 && !L.reveal && !L.heard) { L.heard = 1; say(w.w); }
-    nx.onclick = () => { L.reveal = false; L.heard = 0; if (L.sub < d.words.length - 1) { L.sub++; lesson(); say(d.words[L.sub].w); } else nextStep(); };
+    app.querySelectorAll("[data-mark]").forEach((b) => (b.onclick = () => {
+      L.marks[w.w] = b.dataset.mark === "1";
+      L.reveal = false; L.heard = 0;
+      if (L.sub < d.words.length - 1) { L.sub++; lesson(); say(d.words[L.sub].w); } else nextStep();
+    }));
   }
   if (k === "check") {
     const w = L.order[L.sub]; say(w.w);
@@ -553,6 +563,7 @@ function progress(other) {
   const daysSet = new Map(st.studyDays.map((d) => [d.day, d.lessons + d.reviews]));
   const mastered = st.words.filter((w) => w.stage >= 3).length;
   const weak = st.words.filter((w) => w.lapses > 0).length;
+  const unknownN = st.words.filter((w) => w.known === 0).length;
   const r7 = st.reviews7 || {}; const acc = r7.n ? Math.round(((r7.ok || 0) / r7.n) * 100) : null;
   const sAll = (() => { const set = new Set(st.studyDays.map((d) => d.day)); let n = 0, d = t; if (!set.has(d)) d = addDays(d, -1); while (set.has(d)) { n++; d = addDays(d, -1); } return n; })();
   // calendar: last 8 weeks, Monday first
@@ -562,6 +573,8 @@ function progress(other) {
   const kindName = { quiz: "单词小测", story: "故事题", grammar: "语法", review: "复习忘了" };
   let list = st.words.slice();
   if (P.filter === "weak") list = list.filter((w) => w.lapses > 0);
+  if (P.filter === "unknown") list = list.filter((w) => w.known === 0);
+  if (P.filter === "known") list = list.filter((w) => w.known === 1);
   if (P.filter === "master") list = list.filter((w) => w.stage >= 3);
   if (P.filter === "due") list = list.filter((w) => w.due <= t);
   const fmtDue = (d) => (d <= t ? "今天复习" : d === addDays(t, 1) ? "明天" : d.slice(5).replace("-", "/"));
@@ -573,7 +586,7 @@ function progress(other) {
      <div class="grid4" style="margin-top:14px">
        <div class="kpi"><b>${st.studyDays.length}</b><span>学习天数</span></div>
        <div class="kpi"><b>${sAll}</b><span>🔥 连续天数</span></div>
-       <div class="kpi"><b>${st.words.length}</b><span>已学单词 · ${mastered} 个已掌握</span></div>
+       <div class="kpi"><b>${st.words.length}</b><span>已学单词 · ${unknownN} 个不认识 · ${mastered} 个已掌握</span></div>
        <div class="kpi"><b>${acc == null ? "–" : acc + "%"}</b><span>近 7 天复习记得率</span></div>
      </div>
      <div style="margin-top:18px"><div class="label" style="margin-bottom:6px">学习日历（最近 8 周）</div>
@@ -583,9 +596,9 @@ function progress(other) {
    <div class="tabs">${[["words", `单词 (${st.words.length})`], ["mistakes", `错题本 (${openM.length})`], ["episodes", "每集成绩"]].map(([k, x]) => `<button class="btn small ${P.tab === k ? "" : "ghost"}" data-tab="${k}">${x}</button>`).join("")}</div>
    <div class="card">
    ${P.tab === "words" ? `
-     <div class="tabs" style="margin-top:0">${[["all", "全部"], ["due", "今天要复习"], ["weak", `需要加强 (${weak})`], ["master", "已掌握"]].map(([k, x]) => `<button class="btn small ${P.filter === k ? "teal" : "ghost"}" data-f="${k}">${x}</button>`).join("")}</div>
-     <p class="note">圆点 = 记忆等级（共 7 级），复习时选"记得"会升级，"忘了"会回到第 1 级。点单词可以听发音。</p>
-     ${list.length ? list.map((w) => { const c = W[w.word] || {}; return `<div class="wrow"><div><span class="w" data-say="${esc(w.word)}">${esc(w.word)}</span>${w.lapses ? ` <span class="tag">忘过 ${w.lapses} 次</span>` : ""}</div><div class="m">${esc(c.zh || "")}</div><div><div class="dots">${Array.from({ length: STAGES }, (_, i) => `<i class="${i <= w.stage ? "on" : ""}"></i>`).join("")}</div><div class="due">${fmtDue(w.due)}</div></div></div>`; }).join("") : `<p class="note">这里还没有单词。</p>`}` : ""}
+     <div class="tabs" style="margin-top:0">${[["all", "全部"], ["unknown", `不认识 (${unknownN})`], ["known", "认识"], ["due", "今天要复习"], ["weak", `复习忘过 (${weak})`], ["master", "已掌握"]].map(([k, x]) => `<button class="btn small ${P.filter === k ? "teal" : "ghost"}" data-f="${k}">${x}</button>`).join("")}</div>
+     <p class="note">"不认识 / 认识"是第一次学这个词时你自己标的，学会了可以点它改过来。圆点 = 记忆等级（共 7 级），复习时选"记得"会升级，"忘了"会回到第 1 级。点单词可以听发音。</p>
+     ${list.length ? list.map((w) => { const c = W[w.word] || {}; return `<div class="wrow"><div><span class="w" data-say="${esc(w.word)}">${esc(w.word)}</span> ${w.known == null ? "" : other ? `<span class="tag ${w.known ? "tag-yes" : "tag-no"}">${w.known ? "认识" : "不认识"}</span>` : `<button class="tag tag-btn ${w.known ? "tag-yes" : "tag-no"}" data-toggle="${esc(w.word)}" title="点一下切换">${w.known ? "认识" : "不认识"}</button>`}${w.lapses ? ` <span class="tag">忘过 ${w.lapses} 次</span>` : ""}</div><div class="m">${esc(c.zh || "")}</div><div><div class="dots">${Array.from({ length: STAGES }, (_, i) => `<i class="${i <= w.stage ? "on" : ""}"></i>`).join("")}</div><div class="due">${fmtDue(w.due)}</div></div></div>`; }).join("") : `<p class="note">这里还没有单词。</p>`}` : ""}
    ${P.tab === "mistakes" ? `
      <p class="note">做错的题都在这里。复习时记住了的单词会自动划掉；其他的，看懂了就点"我记住了"。</p>
      ${openM.length ? openM.map((m) => `<div class="mrow"><span class="tag">${kindName[m.kind] || m.kind}</span><span class="tag">${esc(m.day)}</span>
@@ -603,6 +616,11 @@ function progress(other) {
   app.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { P.tab = b.dataset.tab; progress(other); }));
   app.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { P.filter = b.dataset.f; progress(other); }));
   app.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => say(b.dataset.say)));
+  app.querySelectorAll("[data-toggle]").forEach((b) => (b.onclick = async () => {
+    const x = S.words.find((v) => v.word === b.dataset.toggle); if (!x) return;
+    const to = x.known ? 0 : 1;
+    if (await send("words/mark", { word: x.word, known: to })) { x.known = to; progress(); }
+  }));
   app.querySelectorAll("[data-fix]").forEach((b) => (b.onclick = async () => { const id = +b.dataset.fix; if (await send("mistakes/fix", { id })) { const m = S.mistakes.find((x) => x.id === id); if (m) m.fixed = 1; progress(); } }));
 }
 
@@ -613,8 +631,8 @@ async function coach() {
   try {
     const { learners } = await api("coach?today=" + today());
     app.innerHTML = `<div class="card"><h2 style="font-size:28px">学员</h2>
-      ${learners.length ? `<div class="scroll"><table><thead><tr><th>学员</th><th>学习天数</th><th>最近学习</th><th>完成集数</th><th>单词</th><th>今天要复习</th><th>未改错题</th><th></th></tr></thead><tbody>
-      ${learners.map((l) => `<tr><td><b>${esc(l.username)}</b></td><td>${l.days}</td><td>${esc(l.last_day || "–")}</td><td>${l.episodes}</td><td>${l.words}</td><td>${l.due}</td><td>${l.open_mistakes}</td><td><button class="btn small" data-uid="${l.id}">查看</button></td></tr>`).join("")}
+      ${learners.length ? `<div class="scroll"><table><thead><tr><th>学员</th><th>学习天数</th><th>最近学习</th><th>完成集数</th><th>单词</th><th>不认识</th><th>今天要复习</th><th>未改错题</th><th></th></tr></thead><tbody>
+      ${learners.map((l) => `<tr><td><b>${esc(l.username)}</b></td><td>${l.days}</td><td>${esc(l.last_day || "–")}</td><td>${l.episodes}</td><td>${l.words}</td><td>${l.unknown}</td><td>${l.due}</td><td>${l.open_mistakes}</td><td><button class="btn small" data-uid="${l.id}">查看</button></td></tr>`).join("")}
       </tbody></table></div>` : `<p class="note">还没有学员注册。把网址和邀请码发给 Ysa 吧。</p>`}</div>`;
     anim("coach");
     app.querySelectorAll("[data-uid]").forEach((b) => (b.onclick = async () => { const st = await api(`state?uid=${b.dataset.uid}&today=${today()}`); P = { tab: "words", filter: "all" }; progress(st); }));

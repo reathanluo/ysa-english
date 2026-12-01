@@ -126,7 +126,7 @@ const routes = {
     const today = isDay(url.searchParams.get("today")) ? url.searchParams.get("today") : new Date().toISOString().slice(0, 10);
     const [owner, words, lessons, days, mistakes, settings, feedback, reviewStats] = await env.DB.batch([
       env.DB.prepare("SELECT id, username, role, created_at FROM users WHERE id = ?").bind(uid),
-      env.DB.prepare("SELECT word, stage, due, first_learned, lapses FROM words WHERE user_id = ? ORDER BY first_learned, word").bind(uid),
+      env.DB.prepare("SELECT word, stage, due, first_learned, lapses, known FROM words WHERE user_id = ? ORDER BY first_learned, word").bind(uid),
       env.DB.prepare("SELECT week, day_id, quiz, story, grammar, quiz_n, story_n, grammar_n, speaking, day, at FROM lessons WHERE user_id = ? ORDER BY at").bind(uid),
       env.DB.prepare("SELECT day, lessons, reviews FROM study_days WHERE user_id = ? ORDER BY day").bind(uid),
       env.DB.prepare("SELECT id, week, day_id, kind, prompt, answer, correct, day, fixed FROM mistakes WHERE user_id = ? ORDER BY at DESC LIMIT 300").bind(uid),
@@ -159,9 +159,16 @@ const routes = {
         .bind(user.id, week, dayId, int(s.quiz), int(s.story), int(s.grammar), int(s.quiz_n), int(s.story_n), int(s.grammar_n),
               JSON.stringify(b.speaking || {}).slice(0, 2000), b.today, now()),
     ];
+    // New words go into review. A word she already knew (认识) starts one level higher.
+    const marks = b.marks && typeof b.marks === "object" ? b.marks : {};
     for (const w of (b.words || []).slice(0, 60)) {
-      stmts.push(env.DB.prepare("INSERT OR IGNORE INTO words (user_id, word, stage, due, first_learned) VALUES (?, ?, 0, ?, ?)")
-        .bind(user.id, str(w, 80), addDays(b.today, INTERVALS[0]), b.today));
+      const word = str(w, 80);
+      const k = marks[word] === true || marks[word] === 1 ? 1 : marks[word] === false || marks[word] === 0 ? 0 : null;
+      const stage = k === 1 ? 1 : 0;
+      stmts.push(env.DB.prepare(`INSERT INTO words (user_id, word, stage, due, first_learned, known, marked_at) VALUES (?, ?, ?, ?, ?, ?, ?)
+                                 ON CONFLICT(user_id, word) DO UPDATE SET known = COALESCE(excluded.known, words.known),
+                                   marked_at = CASE WHEN excluded.known IS NULL THEN words.marked_at ELSE excluded.marked_at END`)
+        .bind(user.id, word, stage, addDays(b.today, INTERVALS[stage]), b.today, k, k == null ? null : now()));
     }
     for (const m of (b.mistakes || []).slice(0, 60)) {
       stmts.push(env.DB.prepare(`INSERT INTO mistakes (user_id, week, day_id, kind, prompt, answer, correct, day, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`)
@@ -201,6 +208,15 @@ const routes = {
     }
     await env.DB.batch(stmts);
     return json({ ok: true, stage, due });
+  },
+
+  // Change a word's 认识 / 不认识 mark later (from the progress page).
+  async "POST words/mark"({ env, user, request }) {
+    const b = await readBody(request);
+    const known = b.known ? 1 : 0;
+    const r = await env.DB.prepare("UPDATE words SET known = ?, marked_at = ? WHERE user_id = ? AND word = ?").bind(known, now(), user.id, str(b.word, 80)).run();
+    if (!r.meta.changes) throw new HttpError(404, "Unknown word");
+    return json({ ok: true });
   },
 
   async "POST mistakes/fix"({ env, user, request }) {
@@ -265,6 +281,7 @@ const routes = {
       SELECT u.id, u.username,
         (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id) AS words,
         (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id AND w.due <= ?) AS due,
+        (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id AND w.known = 0) AS unknown,
         (SELECT COUNT(*) FROM study_days d WHERE d.user_id = u.id) AS days,
         (SELECT MAX(day) FROM study_days d WHERE d.user_id = u.id) AS last_day,
         (SELECT COUNT(DISTINCT week || '-' || day_id) FROM lessons l WHERE l.user_id = u.id) AS episodes,
