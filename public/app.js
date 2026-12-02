@@ -108,6 +108,18 @@ function streak() {
 }
 function nextEpisode() { const done = doneMap(); return EPISODES.find((e) => !done[epKey(e)]); }
 
+// ================= word forms, roots, related words =================
+let WI = {};
+function wordInfoHTML(word) {
+  const x = WI[word]; if (!x) return "";
+  let h = `<div class="winfo">`;
+  if (x.f && x.f.length) h += `<div class="wi-row"><span class="wi-k">变形</span><div class="wi-forms">${x.f.map(([k, v]) => `<button class="wi-chip" data-sayw="${esc(v)}"><small>${esc(k)}</small>${esc(v)}</button>`).join("")}</div></div>`;
+  if (x.r) h += `<div class="wi-row"><span class="wi-k">词根</span><div>${esc(x.r)}</div></div>`;
+  if (x.fam && x.fam.length) h += `<div class="wi-row"><span class="wi-k">相关词</span><div class="wi-fam">${x.fam.map(([w, zh]) => `<div><button class="wi-w" data-sayw="${esc(w)}">${esc(w)}</button> <span class="note">${esc(zh)}</span></div>`).join("")}</div></div>`;
+  return h + `</div>`;
+}
+document.addEventListener("click", (ev) => { const b = ev.target.closest && ev.target.closest("[data-sayw]"); if (b) say(b.dataset.sayw); });
+
 // ================= tap-a-word dictionary =================
 let G = null;               // glossary: {e: entries, f: forms, p: phrases}
 const PH = new Map();       // first base word -> phrases (as arrays), longest first
@@ -190,6 +202,7 @@ async function loadContent() {
   WEEKS = await Promise.all(idx.weeks.map(async (w) => (await fetch("/content/" + w.file, { cache: "no-cache" })).json()));
   EPISODES = WEEKS.flatMap((w) => w.days.map((d) => ({ ...d, week: w.week })));
   try { G = await (await fetch("/content/glossary.json", { cache: "no-cache" })).json(); buildPhraseIndex(); } catch { G = null; }
+  try { WI = await (await fetch("/content/wordinfo.json", { cache: "no-cache" })).json(); } catch { WI = {}; }
 }
 async function loadState() { S = await api("state?today=" + today()); S.settings = S.settings || {}; }
 
@@ -365,6 +378,7 @@ function lesson() {
      <div class="row" style="margin-top:6px"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button></div>
      <div class="ipa">${esc(w.ipa)} · ${esc(w.pos)}</div>
      ${L.reveal ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>
+       ${wordInfoHTML(w.w)}
        <div class="label" style="margin-top:16px">刚才你认识这个词吗？</div>
        <div class="row" style="margin-top:6px"><button class="btn mark-no ${L.marks[w.w] === false ? "on" : ""}" data-mark="0">😕 不认识</button><button class="btn mark-yes ${L.marks[w.w] === true ? "on" : ""}" data-mark="1">✅ 认识</button></div>`
        : `<div class="hidden-ans" id="rv">先猜猜什么意思，再点这里看答案</div>`}</div>`;
@@ -658,7 +672,7 @@ function review() {
   app.innerHTML = `<div class="row" style="margin-top:0;justify-content:space-between"><button class="btn ghost small" id="exit">← 回主页</button><span class="label">Review ${R.i + 1}/${R.list.length}${R.round ? " · 再练一次" : ""}</span></div>
    <div class="bar"><div id="pbar" data-to="${(R.i / R.list.length) * 100}" style="width:${lastPct}%"></div></div>
    <div class="card"><div class="row" style="margin-top:0"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button></div><div class="ipa">${esc(w.ipa)}</div>
-   ${R.show ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>
+   ${R.show ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>${wordInfoHTML(word)}
      <div class="row">${[[0, "😵 忘了"], [1, "🤔 模糊"], [2, "😎 记得"]].map(([g, t]) => `<button class="btn ${g === 2 ? "teal" : "ghost"}" data-g="${g}">${t}</button>`).join("")}</div>`
      : `<div class="hidden-ans" id="rv">想一想它的意思，然后点这里</div>`}</div>`;
   anim("review-" + R.round + "-" + R.i); animateBar();

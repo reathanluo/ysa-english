@@ -161,3 +161,13 @@ th{color:var(--soft);font-weight:500}
 .cal-d i{font-style:normal;font-size:10px;line-height:1;margin-top:1px}
 .cal-d.today{outline:2px solid var(--red);outline-offset:-2px}
 .cal-d.future{color:var(--soft);opacity:.5}
+
+/* word forms / roots / related words */
+.winfo{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:10px;font-size:15px}
+.wi-row{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:10px;align-items:start}
+.wi-k{font-size:13px;color:var(--soft);padding-top:4px}
+.wi-forms{display:flex;flex-wrap:wrap;gap:6px}
+.wi-chip{font:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:4px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;line-height:1.25}
+.wi-chip small{font-size:11px;font-weight:400;color:var(--soft)}
+.wi-fam{display:grid;gap:4px}
+.wi-w{font:inherit;font-weight:700;border:0;background:none;color:var(--teal);padding:0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
