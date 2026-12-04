@@ -69,7 +69,7 @@ npm run db:local
 npm run dev        # http://localhost:8788
 ```
 
-The pronunciation check uses Workers AI, which always runs on Cloudflare, so `npm run dev` needs you to be logged in (`npx wrangler login`). It uses a little of the free daily allowance (10,000 neurons/day, about 3.5 hours of audio).
+The pronunciation check and the role-play answer check use Workers AI, which always runs on Cloudflare, so `npm run dev` needs you to be logged in (`npx wrangler login`). It uses a little of the free daily allowance (10,000 neurons/day, about 3.5 hours of audio).
 
 ## China access
 
@@ -78,6 +78,10 @@ The pronunciation check uses Workers AI, which always runs on Cloudflare, so `np
 ## Pronunciation check
 
 The learner records a sentence, the browser uploads it to `POST /api/transcribe`, and Workers AI (`@cf/openai/whisper-large-v3-turbo`) writes down what it heard. The app compares that with the target sentence word by word. If the AI binding isn't available, the app falls back to the browser's own speech recognition. The binding is the `[ai]` section in `wrangler.toml`.
+
+## Role-play check
+
+In 对话, Ysa types what she would say. The app sends it to `POST /api/check`, and Workers AI (`@cf/meta/llama-3.3-70b-instruct-fp8-fast`) says whether it is good, nearly right, or needs fixing, with a corrected sentence and a short tip in Chinese. One check uses a few neurons, well inside the free 10,000 a day. If she taps 我不会, or the answer needs fixing, the turn goes into 错题本. If the AI is unavailable, she sees the model answer to compare.
 
 ## API
 
@@ -95,6 +99,8 @@ All routes are under `/api`. They take and return JSON, and are authenticated wi
 | `POST import` | Import progress from the offline file. |
 | `POST transcribe` | Raw audio in, `{text}` out (Workers AI Whisper). |
 | `POST words/mark` | `{word, known}`: change a word's 认识/不认识 mark. |
+| `POST words/star` | `{word, starred, today}`: add a word to or remove it from 生词本. A word she only looked up joins the review schedule. |
+| `POST check` | `{scene, agent, intent, model, answer}` in, `{verdict, corrected, tip}` out (Workers AI Llama). |
 | `GET coach` | Summary of every learner (coach only). |
 
 Passwords are hashed with PBKDF2-SHA256 (100k iterations). Only a hash of each session token is stored.

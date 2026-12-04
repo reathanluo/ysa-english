@@ -126,7 +126,7 @@ const routes = {
     const today = isDay(url.searchParams.get("today")) ? url.searchParams.get("today") : new Date().toISOString().slice(0, 10);
     const [owner, words, lessons, days, mistakes, settings, feedback, reviewStats] = await env.DB.batch([
       env.DB.prepare("SELECT id, username, role, created_at FROM users WHERE id = ?").bind(uid),
-      env.DB.prepare("SELECT word, stage, due, first_learned, lapses, known FROM words WHERE user_id = ? ORDER BY first_learned, word").bind(uid),
+      env.DB.prepare("SELECT word, stage, due, first_learned, lapses, known, starred, source FROM words WHERE user_id = ? ORDER BY first_learned, word").bind(uid),
       env.DB.prepare("SELECT week, day_id, quiz, story, grammar, quiz_n, story_n, grammar_n, speaking, day, at FROM lessons WHERE user_id = ? ORDER BY at").bind(uid),
       env.DB.prepare("SELECT day, lessons, reviews FROM study_days WHERE user_id = ? ORDER BY day").bind(uid),
       env.DB.prepare("SELECT id, week, day_id, kind, prompt, answer, correct, day, fixed FROM mistakes WHERE user_id = ? ORDER BY at DESC LIMIT 300").bind(uid),
@@ -166,7 +166,7 @@ const routes = {
       const k = marks[word] === true || marks[word] === 1 ? 1 : marks[word] === false || marks[word] === 0 ? 0 : null;
       const stage = k === 1 ? 1 : 0;
       stmts.push(env.DB.prepare(`INSERT INTO words (user_id, word, stage, due, first_learned, known, marked_at) VALUES (?, ?, ?, ?, ?, ?, ?)
-                                 ON CONFLICT(user_id, word) DO UPDATE SET known = COALESCE(excluded.known, words.known),
+                                 ON CONFLICT(user_id, word) DO UPDATE SET known = COALESCE(excluded.known, words.known), source = 'lesson',
                                    marked_at = CASE WHEN excluded.known IS NULL THEN words.marked_at ELSE excluded.marked_at END`)
         .bind(user.id, word, stage, addDays(b.today, INTERVALS[stage]), b.today, k, k == null ? null : now()));
     }
@@ -219,6 +219,24 @@ const routes = {
     return json({ ok: true });
   },
 
+  // 生词本: save or remove a word. A word she only looked up (not taught yet) is added to review too.
+  async "POST words/star"({ env, user, request }) {
+    const b = await readBody(request);
+    const word = str(b.word, 80);
+    if (!word) throw new HttpError(400, "word required");
+    const day = isDay(b.today) ? b.today : new Date().toISOString().slice(0, 10);
+    if (b.starred) {
+      await env.DB.prepare(`INSERT INTO words (user_id, word, stage, due, first_learned, known, marked_at, starred, source) VALUES (?, ?, 0, ?, ?, 0, ?, 1, 'lookup')
+                            ON CONFLICT(user_id, word) DO UPDATE SET starred = 1`).bind(user.id, word, addDays(day, 1), day, now()).run();
+    } else {
+      await env.DB.batch([
+        env.DB.prepare("DELETE FROM words WHERE user_id = ? AND word = ? AND source = 'lookup'").bind(user.id, word),
+        env.DB.prepare("UPDATE words SET starred = 0 WHERE user_id = ? AND word = ?").bind(user.id, word),
+      ]);
+    }
+    return json({ ok: true });
+  },
+
   // Pronunciation check: the browser uploads a short recording, Workers AI (Whisper) writes down what it heard.
   async "POST transcribe"({ env, request }) {
     if (!env.AI) throw new HttpError(501, "Speech recognition not configured");
@@ -238,6 +256,36 @@ const routes = {
       text = (r && r.text) || "";
     }
     return json({ text: text.trim() });
+  },
+
+  // Role-play: AI checks the sentence she typed. Returns {verdict: good|ok|fix, corrected, tip}.
+  async "POST check"({ env, request }) {
+    if (!env.AI) throw new HttpError(501, "AI not configured");
+    const b = await readBody(request);
+    const answer = str(b.answer, 400);
+    if (!answer) throw new HttpError(400, "answer required");
+    const sys = `You are a friendly English teacher for a Chinese learner at B1 level. She is doing a role-play and typed what she would say.
+Judge it: does it do what the task asks, and is it correct, natural English? Small spelling or capital-letter slips count as "ok", not "fix".
+Reply with JSON only, no other text:
+{"verdict":"good|ok|fix","corrected":"her sentence with the fewest changes that make it correct and natural","tip":"one short tip in simple Chinese (under 40 characters)"}
+"good" = correct and natural. "ok" = meaning is right but there are small mistakes or it sounds a bit unnatural. "fix" = grammar mistakes, or it does not do what the task asks.
+If it is already good, "corrected" is her sentence unchanged and "tip" praises one thing she did well.`;
+    const usr = `Scene: ${str(b.scene, 300)}
+The other person says: "${str(b.agent, 300)}"
+Her task (in Chinese): ${str(b.intent, 200)}
+A model answer: "${str(b.model, 300)}"
+What she typed: "${answer}"`;
+    const r = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
+      messages: [{ role: "system", content: sys }, { role: "user", content: usr }], max_tokens: 220, temperature: 0.2,
+    });
+    // The model usually returns text; some versions hand back the JSON already parsed.
+    let out = r && typeof r.response === "object" ? r.response : null;
+    if (!out) {
+      const m = String((r && r.response) || "").match(/\{[\s\S]*\}/);
+      try { out = m && JSON.parse(m[0]); } catch {}
+    }
+    if (!out || !["good", "ok", "fix"].includes(out.verdict)) throw new HttpError(502, "AI 没有给出结果，请再试一次");
+    return json({ verdict: out.verdict, corrected: String(out.corrected || "").slice(0, 400), tip: String(out.tip || "").slice(0, 120) });
   },
 
   async "POST mistakes/fix"({ env, user, request }) {
@@ -303,6 +351,7 @@ const routes = {
         (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id) AS words,
         (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id AND w.due <= ?) AS due,
         (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id AND w.known = 0) AS unknown,
+        (SELECT COUNT(*) FROM words w WHERE w.user_id = u.id AND w.starred = 1) AS starred,
         (SELECT COUNT(*) FROM study_days d WHERE d.user_id = u.id) AS days,
         (SELECT MAX(day) FROM study_days d WHERE d.user_id = u.id) AS last_day,
         (SELECT COUNT(DISTINCT week || '-' || day_id) FROM lessons l WHERE l.user_id = u.id) AS episodes,

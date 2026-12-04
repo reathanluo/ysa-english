@@ -171,3 +171,20 @@ th{color:var(--soft);font-weight:500}
 .wi-chip small{font-size:11px;font-weight:400;color:var(--soft)}
 .wi-fam{display:grid;gap:4px}
 .wi-w{font:inherit;font-weight:700;border:0;background:none;color:var(--teal);padding:0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+
+/* sticky action bar: 认识/不认识 and review grades stay at the bottom of the phone screen */
+.actbar{position:sticky;bottom:0;z-index:5;background:var(--card);margin:16px calc(-1*clamp(18px,4vw,32px)) calc(-1*clamp(18px,4vw,32px));padding:12px clamp(18px,4vw,32px) calc(14px + env(safe-area-inset-bottom,0px));border-top:1.5px solid var(--line);border-radius:0 0 18px 18px}
+
+/* 生词本 star */
+.star{font:600 14px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:7px 12px;min-height:38px;cursor:pointer}
+.star.on{background:var(--sunbg);border-color:#d9a800;color:var(--ink)}
+
+/* role-play: typed answer and AI check */
+.ans{display:block;width:100%;margin-top:14px;font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;resize:vertical}
+.ans:focus{outline:none;border-color:var(--teal)}
+.mine-ans{margin-top:14px;padding:10px 14px;border-radius:12px;border:1.5px dashed var(--line)}
+.verdict{margin-top:10px;padding:12px 14px;border-radius:12px}
+.verdict.v-good{background:var(--tealbg)}
+.verdict.v-ok{background:var(--sunbg)}
+.verdict.v-fix{background:var(--redbg)}
+.fixed-ans{font-weight:700;cursor:pointer}

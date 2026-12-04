@@ -26,10 +26,13 @@ async function api(path, body) {
 let lastScreen = "";
 function render(html, screenKey) { closeGloss(); app.innerHTML = html; anim(screenKey); }
 function anim(screenKey) {
-  if (screenKey !== lastScreen) {
-    lastScreen = screenKey;
-    window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
-  }
+  if (screenKey === lastScreen) return;
+  lastScreen = screenKey;
+  // In a lesson or review, go to the top of the card (just under the slim header), not the top of the page.
+  const inStudy = /^(lesson|review)-/.test(screenKey);
+  const top = inStudy ? Math.max(0, app.getBoundingClientRect().top + window.scrollY - 8) : 0;
+  if (inStudy && window.scrollY <= top) return;   // already showing the card's top: don't move
+  window.scrollTo({ top, behavior: "instant" in window ? "instant" : "auto" });
 }
 function confetti() { return;
   if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -98,6 +101,12 @@ let EPISODES = [];     // flattened [{week, ...day}]
 let view = "loading";
 const epKey = (e) => e.week + "-" + e.id;
 function wordMap() { const m = {}; EPISODES.forEach((e) => (e.words || []).forEach((w) => { if (!m[w.w]) m[w.w] = w; })); return m; }
+// Meaning of any saved word: lesson words have a full card; looked-up words come from the glossary.
+function meaningOf(word) {
+  const W = wordMap(); if (W[word]) return W[word];
+  const e = G && G.e[word.toLowerCase()];
+  return { w: word, ipa: (e && e.i) || "", zh: e ? e.m.split("\n").slice(0, 2).join("；") : "", ex: "", exzh: "" };
+}
 function doneMap() { const m = {}; (S.lessons || []).forEach((l) => { const k = l.week + "-" + l.day_id; if (!m[k]) m[k] = l.day; }); return m; }
 function dueList() { const t = today(); return S.words.filter((w) => w.due <= t).map((w) => w.word); }
 function streak() {
@@ -119,6 +128,24 @@ function wordInfoHTML(word) {
   return h + `</div>`;
 }
 document.addEventListener("click", (ev) => { const b = ev.target.closest && ev.target.closest("[data-sayw]"); if (b) say(b.dataset.sayw); });
+
+// ================= 生词本 (word notebook) =================
+const isStarred = (word) => S && S.words.some((w) => w.word === word && w.starred);
+function starBtn(word) { const on = isStarred(word); return `<button class="star ${on ? "on" : ""}" data-star="${esc(word)}">${on ? "★ 已在生词本" : "☆ 加入生词本"}</button>`; }
+function toggleStar(word) {
+  const on = !isStarred(word);
+  let x = S.words.find((w) => w.word === word);
+  if (on && !x) { x = { word, stage: 0, due: addDays(today(), 1), first_learned: today(), lapses: 0, known: 0, starred: 1, source: "lookup" }; S.words.push(x); }
+  else if (x) {
+    x.starred = on ? 1 : 0;
+    if (!on && x.source === "lookup") S.words = S.words.filter((w) => w !== x);   // only looked up, never learned in a lesson: remove it
+  }
+  send("words/star", { word, starred: on, today: today() });
+  document.querySelectorAll("[data-star]").forEach((b) => { if (b.dataset.star === word) { b.classList.toggle("on", on); b.textContent = on ? "★ 已在生词本" : "☆ 加入生词本"; } });
+  toast(on ? "已加入生词本，会按遗忘曲线复习" : "已从生词本移除");
+  return on;
+}
+document.addEventListener("click", (ev) => { const b = ev.target.closest && ev.target.closest("[data-star]"); if (b && S && ME && ME.role !== "coach") { ev.stopPropagation(); toggleStar(b.dataset.star); if (view === "progress" && P.tab === "notebook") progress(); } });
 
 // ================= tap-a-word dictionary =================
 let G = null;               // glossary: {e: entries, f: forms, p: phrases}
@@ -171,6 +198,8 @@ function rich(text) {
   }
   return out + esc(text.slice(last));
 }
+// The word saved to 生词本 from the pop-up: the lesson word if it is one, otherwise the dictionary form.
+function glossWord(key) { const lw = Object.keys(wordMap()).find((w) => w.toLowerCase() === key); return lw || key; }
 function closeGloss() { const g = $("gloss"); if (g) g.hidden = true; document.querySelectorAll(".wd.sel").forEach((x) => x.classList.remove("sel")); }
 function openGloss(el) {
   const key = el.dataset.k, e = G && G.e[key]; if (!e) return;
@@ -182,7 +211,7 @@ function openGloss(el) {
   const baseWord = e.b || (key !== low && !key.includes(" ") ? key : null);
   g.innerHTML = `<div class="gl-top"><div><span class="gl-word">${esc(surface)}</span> <button class="btn teal small" id="glsay">🔊</button></div><button class="gl-x" id="glx" aria-label="关闭">✕</button></div>
     ${baseWord && baseWord !== low ? `<div class="note" style="margin-top:2px">原形 <b>${esc(baseWord)}</b> <span class="ipa">${esc(e.b ? "" : e.i || "")}</span></div>` : `<div class="ipa">${esc(e.i || "")}</div>`}
-    ${e.l ? `<span class="tag tag-yes" style="margin-top:6px">课程单词</span>` : ""}
+    <div class="row" style="margin-top:8px">${e.l ? `<span class="tag tag-yes">课程单词</span>` : ""}${S && ME && ME.role !== "coach" ? starBtn(glossWord(key)) : ""}</div>
     <div class="gl-m">${esc(e.m).replace(/\n/g, "<br>")}</div>
     ${e.x ? `<details style="margin-top:8px"><summary class="note" style="cursor:pointer">更多释义</summary><div class="gl-m note">${esc(e.x).replace(/\n/g, "<br>")}</div></details>` : ""}`;
   g.hidden = false;
@@ -212,7 +241,7 @@ function header() {
   if (!ME) { top.innerHTML = `<div class="wrap"><h1>Ysa's English Trip</h1></div>`; return; }
   const navs = ME.role === "coach" ? [["coach", "学员"]] : [["home", "今天"], ["progress", "我的进度"]];
   let inner = `<div class="wrap"><div class="bar-top"><h1>Ysa's English Trip</h1><div class="nav">${navs.map(([k, t]) => `<button data-nav="${k}" class="${view === k ? "on" : ""}">${t}</button>`).join("")}<button data-nav="logout">退出</button></div></div>`;
-  if (ME.role !== "coach" && S) {
+  if (ME.role !== "coach" && S && view !== "lesson" && view !== "review") {
     const done = doneMap(); const next = nextEpisode();
     inner += `<div class="stats"><div class="stat"><b>${streak()}</b><span>🔥 连续天数</span></div><div class="stat"><b>${S.words.length}</b><span>📚 已学单词</span></div><div class="stat"><b>${dueList().length}</b><span>🔁 今天要复习</span></div></div>`;
     const wk = (next || EPISODES[EPISODES.length - 1] || {}).week || 1;
@@ -287,7 +316,7 @@ function home() {
   anim("home");
   const g = $("go"); if (g) g.onclick = () => startLesson(next);
   if (res) { $("resgo").onclick = () => resumeLesson(res); $("resnew").onclick = () => { clearResume(); startLesson(resEp); }; }
-  const r = $("rev"); if (r) r.onclick = startReview;
+  const r = $("rev"); if (r) r.onclick = () => startReview();
   const setSettings = (patch) => { S.settings = { ...S.settings, ...patch }; send("settings", { data: S.settings }); };
   const vs = $("vsel"); if (vs) vs.onchange = () => { setSettings({ voice: vs.value }); say("Hi Ysa! Flight MU541 now leaves from Gate 23."); };
   const vt = $("vtry"); if (vt) vt.onclick = () => say("Hi Ysa! Flight MU541 now leaves from Gate 23.");
@@ -369,18 +398,26 @@ function frame(inner) {
    <div class="steps" style="margin-top:12px">${STEPS.map((s, i) => `<span class="${i === L.step ? "on" : ""}">${i < L.step ? "✓" : ""}${s[1]}</span>`).join("<span>›</span>")}</div>
    <div class="bar"><div id="pbar" data-to="${pct}" style="width:${lastPct}%"></div></div>${inner}`;
 }
+// Result of the AI check on a typed role-play answer.
+function roleVerdictHTML() {
+  const r = L.res; if (!r) return "";
+  if (!r.verdict) return `<p class="note" style="margin-top:8px">${r.err ? esc(r.err) + " · " : ""}AI 老师暂时检查不了，和下面的参考答案对比一下吧。</p>`;
+  const head = { good: "✅ 很好！", ok: "👍 意思对了，可以更好", fix: "✏️ 有小错误，看看怎么改" }[r.verdict];
+  const changed = r.corrected && r.corrected.trim().toLowerCase().replace(/[.!?]$/, "") !== L.typed.trim().toLowerCase().replace(/[.!?]$/, "");
+  return `<div class="verdict v-${r.verdict}"><b>${head}</b>${changed ? `<div style="margin-top:6px">改一改：<span class="fixed-ans" data-sayw="${esc(r.corrected)}">${esc(r.corrected)} 🔊</span></div>` : ""}${r.tip ? `<div class="note" style="margin-top:4px">${esc(r.tip)}</div>` : ""}</div>`;
+}
 function nextStep() { L.step++; L.sub = 0; lesson(); }
 function lesson() {
   view = "lesson"; header(); const d = L.ep; const k = STEPS[L.step][0]; let h = "";
   if (k === "words") {
     const w = d.words[L.sub];
     h = `<div class="card"><div class="label">${d.review ? "Review word 本周复习词" : "New word"} ${L.sub + 1}/${d.words.length} · 点句子可以听</div>
-     <div class="row" style="margin-top:6px"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button></div>
+     <div class="row" style="margin-top:6px"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button>${starBtn(w.w)}</div>
      <div class="ipa">${esc(w.ipa)} · ${esc(w.pos)}</div>
      ${L.reveal ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>
        ${wordInfoHTML(w.w)}
-       <div class="label" style="margin-top:16px">刚才你认识这个词吗？</div>
-       <div class="row" style="margin-top:6px"><button class="btn mark-no ${L.marks[w.w] === false ? "on" : ""}" data-mark="0">😕 不认识</button><button class="btn mark-yes ${L.marks[w.w] === true ? "on" : ""}" data-mark="1">✅ 认识</button></div>`
+       <div class="actbar"><div class="label">刚才你认识这个词吗？</div>
+       <div class="row" style="margin-top:6px"><button class="btn mark-no ${L.marks[w.w] === false ? "on" : ""}" data-mark="0">😕 不认识</button><button class="btn mark-yes ${L.marks[w.w] === true ? "on" : ""}" data-mark="1">✅ 认识</button></div></div>`
        : `<div class="hidden-ans" id="rv">先猜猜什么意思，再点这里看答案</div>`}</div>`;
   }
   if (k === "check") {
@@ -440,10 +477,13 @@ function lesson() {
     const r = d.role; const t = r.turns[L.sub];
     h = `<div class="card"><div class="label">Role-play 情景对话 · ${L.sub + 1}/${r.turns.length}</div><p class="note" style="margin:4px 0 12px">${esc(r.scene)}</p>
      <div class="agent" id="ag"><button class="say1" id="agsay" aria-label="听">▶</button> 🧑‍✈️ ${rich(t.agent)}</div>
-     <div class="intent"><div class="label">你要说 Your turn</div><div style="font-weight:700">${esc(t.intent)}</div><div class="note">先用英语大声说出来，再看参考答案。说得不一样也没关系！</div></div>
-     ${L.reveal ? `<div class="me" id="md">🙋‍♀️ ${rich(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button><button class="btn ghost small" id="mine" hidden>▶ 听我的</button></div><div id="pronout"></div>
-      <div class="label" style="margin-top:14px">你刚才说出来了吗？</div><div class="row" style="margin-top:6px">${[["yes", "说出来了"], ["part", "说了一部分"], ["no", "没说出来"]].map(([k2, tt]) => `<button class="btn ghost small" data-rr="${k2}">${tt}</button>`).join("")}</div>`
-      : `<div class="row"><button class="btn" id="rv">我说完了，看参考答案</button></div>`}</div>`;
+     <div class="intent"><div class="label">你要说 Your turn</div><div style="font-weight:700">${esc(t.intent)}</div>${L.reveal ? "" : `<div class="note">用英语打出你会怎么说，AI 老师会帮你检查。不会也没关系，点"我不会"看参考答案。</div>`}</div>
+     ${!L.reveal ? `<textarea id="ans" class="ans" rows="3" placeholder="Type your answer in English…" autocapitalize="sentences" autocomplete="off" autocorrect="off" spellcheck="false">${esc(L.typed || "")}</textarea>
+       <div class="row" style="margin-top:10px"><button class="btn" id="sub">提交</button><button class="btn ghost" id="idk">🤷 我不会</button><span class="note" id="chk"></span></div>`
+      : `${L.typed ? `<div class="mine-ans"><div class="label">你写的</div>${esc(L.typed)}</div>${roleVerdictHTML()}` : ""}
+       <div class="label" style="margin-top:14px">参考答案（也可以这样说）</div>
+       <div class="me" id="md">🙋‍♀️ ${rich(t.model)}</div><div class="row"><button class="btn teal small" id="hm">▶ 听参考答案</button><button class="btn small" id="pron">🎯 跟读测发音</button><button class="btn ghost small" id="mine" hidden>▶ 听我的</button></div><div id="pronout"></div>
+       <div class="actbar"><div class="row" style="margin-top:0"><button class="btn" id="nxr">${L.sub < r.turns.length - 1 ? "下一句 →" : "完成对话 →"}</button></div></div>`}</div>`;
   }
   if (k === "finish") {
     if (!L.saved) {
@@ -456,7 +496,7 @@ function lesson() {
       d.words.forEach((w) => {
         const k = L.marks[w.w]; const kn = k === undefined ? null : k ? 1 : 0;
         if (!have.has(w.w)) S.words.push({ word: w.w, stage: kn === 1 ? 1 : 0, due: addDays(today(), kn === 1 ? 2 : 1), first_learned: today(), lapses: 0, known: kn });
-        else if (kn !== null) { const x = S.words.find((v) => v.word === w.w); if (x) x.known = kn; }
+        else { const x = S.words.find((v) => v.word === w.w); if (x) { x.source = "lesson"; if (kn !== null) x.known = kn; } }
       });
       if (!S.studyDays.some((x) => x.day === today())) S.studyDays.push({ day: today(), lessons: 1, reviews: 0 });
       setTimeout(confetti, 350);
@@ -550,10 +590,26 @@ function wireLesson(k) {
   if (k === "role") {
     const t = d.role.turns[L.sub]; $("agsay").onclick = () => say(t.agent, $("ag"));
     if (!L.reveal && !L.heard) { L.heard = 1; say(t.agent, $("ag")); }
-    if ($("rv")) $("rv").onclick = () => { L.reveal = true; lesson(); say(t.model, $("md")); };
+    const rec = (k2) => { const r = L.speaking.role; r[k2] = (r[k2] || 0) + 1; };
+    const prompt = `${t.agent} → 你要说：${t.intent}`;
+    if ($("ans")) $("ans").oninput = (e) => { L.typed = e.target.value; };
+    if ($("idk")) $("idk").onclick = () => {
+      L.typed = ""; L.res = null; L.reveal = true; rec("idk");
+      addMistake("role", prompt, null, t.model); lesson(); say(t.model, $("md"));
+    };
+    if ($("sub")) $("sub").onclick = async () => {
+      const v = $("ans").value.trim();
+      if (!v) { toast("先用英语写一句，或者点「我不会」"); $("ans").focus(); return; }
+      L.typed = v; $("sub").disabled = $("idk").disabled = true; $("chk").textContent = "AI 老师在看…";
+      try { L.res = await api("check", { scene: d.role.scene, agent: t.agent, intent: t.intent, model: t.model, answer: v }); }
+      catch (e) { L.res = { verdict: null, err: e.status === 501 ? "" : e.message }; }
+      const vd = L.res.verdict; rec(vd || "unchecked");
+      if (vd === "fix") addMistake("role", prompt, v, L.res.corrected || t.model);
+      L.reveal = true; if (view === "lesson" && STEPS[L.step][0] === "role") lesson();
+    };
+    if ($("nxr")) $("nxr").onclick = () => { L.reveal = false; L.typed = ""; L.res = null; L.heard = 0; if (L.sub < d.role.turns.length - 1) { L.sub++; lesson(); } else nextStep(); };
     if ($("hm")) $("hm").onclick = () => say(t.model, $("md"));
     if ($("pron")) wirePron(t.model, true, (sc) => { const a = L.speaking.scores; const ex = a.find((x) => x.t === t.model); if (ex) ex.score = Math.max(ex.score, sc); else a.push({ t: t.model, score: sc, kind: "role" }); saveResume(); });
-    app.querySelectorAll("[data-rr]").forEach((b) => (b.onclick = () => { const r = L.speaking.role; r[b.dataset.rr] = (r[b.dataset.rr] || 0) + 1; L.reveal = false; L.heard = 0; if (L.sub < d.role.turns.length - 1) { L.sub++; lesson(); } else nextStep(); }));
   }
   if (k === "finish") {
     $("home").onclick = async () => { await loadState().catch(() => {}); home(); };
@@ -659,29 +715,35 @@ function browserPron(target, isRole, onScore, btn, out, idle) {
 
 // ================= review =================
 let R = null;
-function startReview() { lastPct = 0; R = { list: shuffle(dueList()), i: 0, show: false, again: [], round: 0 }; review(); }
+function startReview(practice) {
+  lastPct = 0;
+  const list = practice ? S.words.filter((w) => w.starred).map((w) => w.word) : dueList();
+  R = { list: shuffle(list), i: 0, show: false, again: [], round: 0, practice: !!practice }; review();
+}
 function review() {
-  view = "review"; header(); const W = wordMap();
+  view = "review"; header();
   if (R.i >= R.list.length) {
     if (R.again.length) { R.list = R.again; R.again = []; R.i = 0; R.round++; return review(); }
-    app.innerHTML = `<div class="card" style="text-align:center"><div class="big">✅ 复习完成！</div><p class="note">忘掉的词明天会再出现，也记在了错题本里。</p><div class="row" style="justify-content:center"><button class="btn" id="home">回主页</button></div></div>`;
+    app.innerHTML = `<div class="card" style="text-align:center"><div class="big">✅ ${R.practice ? "生词本练习完成！" : "复习完成！"}</div><p class="note">${R.practice ? "练习不会改变复习日期。想再练就再点一次「练习生词本」。" : "忘掉的词明天会再出现，也记在了错题本里。"}</p><div class="row" style="justify-content:center">${R.practice ? `<button class="btn ghost" id="nb">回生词本</button>` : ""}<button class="btn" id="home">回主页</button></div></div>`;
     anim("review-done"); confetti();
+    if ($("nb")) $("nb").onclick = () => { P.tab = "notebook"; progress(); };
     $("home").onclick = async () => { await loadState().catch(() => {}); home(); }; return;
   }
-  const word = R.list[R.i]; const w = W[word] || { w: word, ipa: "", zh: "", ex: "", exzh: "" };
-  app.innerHTML = `<div class="row" style="margin-top:0;justify-content:space-between"><button class="btn ghost small" id="exit">← 回主页</button><span class="label">Review ${R.i + 1}/${R.list.length}${R.round ? " · 再练一次" : ""}</span></div>
+  const word = R.list[R.i]; const w = meaningOf(word);
+  app.innerHTML = `<div class="row" style="margin-top:0;justify-content:space-between"><button class="btn ghost small" id="exit">← ${R.practice ? "回生词本" : "回主页"}</button><span class="label">${R.practice ? "生词本练习" : "Review"} ${R.i + 1}/${R.list.length}${R.round ? " · 再练一次" : ""}</span></div>
    <div class="bar"><div id="pbar" data-to="${(R.i / R.list.length) * 100}" style="width:${lastPct}%"></div></div>
-   <div class="card"><div class="row" style="margin-top:0"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button></div><div class="ipa">${esc(w.ipa)}</div>
-   ${R.show ? `<div class="zh">${esc(w.zh)}</div><div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>${wordInfoHTML(word)}
-     <div class="row">${[[0, "😵 忘了"], [1, "🤔 模糊"], [2, "😎 记得"]].map(([g, t]) => `<button class="btn ${g === 2 ? "teal" : "ghost"}" data-g="${g}">${t}</button>`).join("")}</div>`
+   <div class="card"><div class="row" style="margin-top:0"><span class="word">${esc(w.w)}</span><button class="btn teal small" id="hear">🔊</button>${starBtn(word)}</div><div class="ipa">${esc(w.ipa)}</div>
+   ${R.show ? `<div class="zh">${esc(w.zh)}</div>${w.ex ? `<div class="ex" id="exs"><div>${esc(w.ex)}</div><div class="zhs">${esc(w.exzh)}</div></div>` : ""}${wordInfoHTML(word)}
+     <div class="actbar"><div class="row" style="margin-top:0">${[[0, "😵 忘了"], [1, "🤔 模糊"], [2, "😎 记得"]].map(([g, t]) => `<button class="btn ${g === 2 ? "teal" : "ghost"}" data-g="${g}">${t}</button>`).join("")}</div></div>`
      : `<div class="hidden-ans" id="rv">想一想它的意思，然后点这里</div>`}</div>`;
   anim("review-" + R.round + "-" + R.i); animateBar();
-  $("exit").onclick = home; $("hear").onclick = () => say(w.w);
+  $("exit").onclick = R.practice ? () => { P.tab = "notebook"; progress(); } : home; $("hear").onclick = () => say(w.w);
   if (!R.show) say(w.w);
   if ($("rv")) $("rv").onclick = () => { R.show = true; review(); };
   if ($("exs")) $("exs").onclick = (e) => say(w.ex, e.currentTarget);
   app.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => {
     const g = +b.dataset.g; const first = R.round === 0;
+    if (R.practice) { if (g === 0) R.again.push(word); R.show = false; R.i++; return review(); }
     send("review", { today: today(), word, grade: g, firstRound: first, meaning: w.zh });
     if (first) {
       const x = S.words.find((v) => v.word === word);
@@ -701,7 +763,7 @@ function pronAvg(ls) {
 let P = { tab: "words", filter: "all" };
 function progress(other) {
   view = "progress"; header();
-  const st = other || S; const W = wordMap(); const t = today();
+  const st = other || S; const t = today();
   const mastered = st.words.filter((w) => w.stage >= 3).length;
   const weak = st.words.filter((w) => w.lapses > 0).length;
   const unknownN = st.words.filter((w) => w.known === 0).length;
@@ -725,7 +787,8 @@ function progress(other) {
     cal.push(`<div class="cal-d ${x ? "done" : ""} ${day === t ? "today" : ""} ${day > t ? "future" : ""}" title="${esc(tip)}"><span>${n}</span>${x ? `<i>${x.lessons ? "📖" : "🔁"}</i>` : ""}</div>`);
   }
   const openM = st.mistakes.filter((m) => !m.fixed);
-  const kindName = { quiz: "单词小测", story: "故事题", grammar: "语法", review: "复习忘了" };
+  const kindName = { quiz: "单词小测", story: "故事题", grammar: "语法", review: "复习忘了", role: "对话" };
+  const starred = st.words.filter((w) => w.starred);
   let list = st.words.slice();
   if (P.filter === "weak") list = list.filter((w) => w.lapses > 0);
   if (P.filter === "unknown") list = list.filter((w) => w.known === 0);
@@ -751,12 +814,16 @@ function progress(other) {
        <p class="note" style="margin:10px 0 0">本月学习 <b>${mDays}</b> 天 · 学了 <b>${mLessons}</b> 集 · 复习 <b>${mReviews}</b> 个词</p><p class="note" style="margin:2px 0 0">📖 学了新课　🔁 只做了复习　红框 = 今天</p>
      </div>
    </div>
-   <div class="tabs">${[["words", `单词 (${st.words.length})`], ["mistakes", `错题本 (${openM.length})`], ["episodes", "每集成绩"]].map(([k, x]) => `<button class="btn small ${P.tab === k ? "" : "ghost"}" data-tab="${k}">${x}</button>`).join("")}</div>
+   <div class="tabs">${[["words", `单词 (${st.words.length})`], ["notebook", `生词本 (${starred.length})`], ["mistakes", `错题本 (${openM.length})`], ["episodes", "每集成绩"]].map(([k, x]) => `<button class="btn small ${P.tab === k ? "" : "ghost"}" data-tab="${k}">${x}</button>`).join("")}</div>
    <div class="card">
    ${P.tab === "words" ? `
      <div class="tabs" style="margin-top:0">${[["all", "全部"], ["unknown", `不认识 (${unknownN})`], ["known", "认识"], ["due", "今天要复习"], ["weak", `复习忘过 (${weak})`], ["master", "已掌握"]].map(([k, x]) => `<button class="btn small ${P.filter === k ? "teal" : "ghost"}" data-f="${k}">${x}</button>`).join("")}</div>
      <p class="note">"不认识 / 认识"是第一次学这个词时你自己标的，学会了可以点它改过来。圆点 = 记忆等级（共 7 级），复习时选"记得"会升级，"忘了"会回到第 1 级。点单词可以听发音。</p>
-     ${list.length ? list.map((w) => { const c = W[w.word] || {}; return `<div class="wrow"><div><span class="w" data-say="${esc(w.word)}">${esc(w.word)}</span> ${w.known == null ? "" : other ? `<span class="tag ${w.known ? "tag-yes" : "tag-no"}">${w.known ? "认识" : "不认识"}</span>` : `<button class="tag tag-btn ${w.known ? "tag-yes" : "tag-no"}" data-toggle="${esc(w.word)}" title="点一下切换">${w.known ? "认识" : "不认识"}</button>`}${w.lapses ? ` <span class="tag">忘过 ${w.lapses} 次</span>` : ""}</div><div class="m">${esc(c.zh || "")}</div><div><div class="dots">${Array.from({ length: STAGES }, (_, i) => `<i class="${i <= w.stage ? "on" : ""}"></i>`).join("")}</div><div class="due">${fmtDue(w.due)}</div></div></div>`; }).join("") : `<p class="note">这里还没有单词。</p>`}` : ""}
+     ${list.length ? list.map((w) => { const c = meaningOf(w.word); return `<div class="wrow"><div><span class="w" data-say="${esc(w.word)}">${esc(w.word)}</span> ${w.known == null ? "" : other ? `<span class="tag ${w.known ? "tag-yes" : "tag-no"}">${w.known ? "认识" : "不认识"}</span>` : `<button class="tag tag-btn ${w.known ? "tag-yes" : "tag-no"}" data-toggle="${esc(w.word)}" title="点一下切换">${w.known ? "认识" : "不认识"}</button>`}${w.lapses ? ` <span class="tag">忘过 ${w.lapses} 次</span>` : ""}</div><div class="m">${esc(c.zh || "")}</div><div><div class="dots">${Array.from({ length: STAGES }, (_, i) => `<i class="${i <= w.stage ? "on" : ""}"></i>`).join("")}</div><div class="due">${fmtDue(w.due)}</div></div></div>`; }).join("") : `<p class="note">这里还没有单词。</p>`}` : ""}
+   ${P.tab === "notebook" ? `
+     <p class="note">学习时点 ☆ 加入生词本的词都在这里，包括故事里点开查过的词。它们也会按遗忘曲线出现在每天的复习里。</p>
+     ${starred.length && !other ? `<div class="row" style="margin-top:0"><button class="btn teal" id="nbgo">🃏 练习生词本 (${starred.length})</button></div>` : ""}
+     ${starred.length ? starred.map((w) => { const c = meaningOf(w.word); return `<div class="wrow"><div><span class="w" data-say="${esc(w.word)}">${esc(w.word)}</span> <span class="ipa" style="display:inline">${esc(c.ipa || "")}</span></div><div class="m">${esc(c.zh || "")}</div><div>${other ? "" : `<button class="tag tag-btn" data-star="${esc(w.word)}" title="移出生词本">移出</button>`}<div class="due">${fmtDue(w.due)}</div></div></div>`; }).join("") : `<p class="note">生词本还是空的。学单词、复习，或者在故事里点开一个词时，点 ☆ 就能加进来。</p>`}` : ""}
    ${P.tab === "mistakes" ? `
      <p class="note">做错的题都在这里。复习时记住了的单词会自动划掉；其他的，看懂了就点"我记住了"。</p>
      ${openM.length ? openM.map((m) => `<div class="mrow"><span class="tag">${kindName[m.kind] || m.kind}</span><span class="tag">${esc(m.day)}</span>
@@ -771,6 +838,7 @@ function progress(other) {
    </div>`;
   anim("progress-" + (other ? other.user.id : "me") + "-" + P.tab + "-" + P.filter);
   if ($("back")) $("back").onclick = coach;
+  if ($("nbgo")) $("nbgo").onclick = () => startReview(true);
   app.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { P.tab = b.dataset.tab; progress(other); }));
   const shiftMonth = (k) => { const d = new Date(cy, cm - 1 + k, 1); P.month = `${d.getFullYear()}-${pad(d.getMonth() + 1)}`; progress(other); };
   if ($("calprev")) $("calprev").onclick = () => shiftMonth(-1);
@@ -792,8 +860,8 @@ async function coach() {
   try {
     const { learners } = await api("coach?today=" + today());
     app.innerHTML = `<div class="card"><h2 style="font-size:28px">学员</h2>
-      ${learners.length ? `<div class="scroll"><table><thead><tr><th>学员</th><th>学习天数</th><th>最近学习</th><th>完成集数</th><th>单词</th><th>不认识</th><th>今天要复习</th><th>未改错题</th><th></th></tr></thead><tbody>
-      ${learners.map((l) => `<tr><td><b>${esc(l.username)}</b></td><td>${l.days}</td><td>${esc(l.last_day || "–")}</td><td>${l.episodes}</td><td>${l.words}</td><td>${l.unknown}</td><td>${l.due}</td><td>${l.open_mistakes}</td><td><button class="btn small" data-uid="${l.id}">查看</button></td></tr>`).join("")}
+      ${learners.length ? `<div class="scroll"><table><thead><tr><th>学员</th><th>学习天数</th><th>最近学习</th><th>完成集数</th><th>单词</th><th>不认识</th><th>生词本</th><th>今天要复习</th><th>未改错题</th><th></th></tr></thead><tbody>
+      ${learners.map((l) => `<tr><td><b>${esc(l.username)}</b></td><td>${l.days}</td><td>${esc(l.last_day || "–")}</td><td>${l.episodes}</td><td>${l.words}</td><td>${l.unknown}</td><td>${l.starred}</td><td>${l.due}</td><td>${l.open_mistakes}</td><td><button class="btn small" data-uid="${l.id}">查看</button></td></tr>`).join("")}
       </tbody></table></div>` : `<p class="note">还没有学员注册。把网址和邀请码发给 Ysa 吧。</p>`}</div>`;
     anim("coach");
     app.querySelectorAll("[data-uid]").forEach((b) => (b.onclick = async () => { const st = await api(`state?uid=${b.dataset.uid}&today=${today()}`); P = { tab: "words", filter: "all" }; progress(st); }));
